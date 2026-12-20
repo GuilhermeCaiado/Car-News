@@ -1,0 +1,106 @@
+name: Daily Car News Edition (Cloud)
+
+on:
+  schedule:
+    # 10:00 UTC = 07:00 BRT (Segunda a Sexta)
+    - cron: "0 10 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Usar janela ampliada de 30 dias (útil para testes em fim de semana)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  curate:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install cloud curator SDK
+        run: pip install -r requirements-cloud.txt
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+
+      - name: Fetch and rank news
+        run: |
+          if [ "${{ inputs.seed }}" = "true" ]; then
+            python scripts/fetch_news.py --seed
+          else
+            python scripts/fetch_news.py
+          fi
+
+      - name: Curate full-depth edition with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/curate_gemini.py
+
+      - name: Merge, validate, and write site data
+        run: |
+          if [ -f data/daily_delta.json ]; then
+            python scripts/publish_edition.py
+          else
+            echo "No daily_delta.json generated; skipping publish."
+          fi
+
+      - name: Commit and push updated edition
+        id: commit
+        run: |
+          git config user.name "Car News Bot"
+          git config user.email "actions@github.com"
+          git add site/data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes in site/data."
+          else
+            EDITION_DATE=$(python -c "import json; print(json.load(open('site/data/newsletter.json', encoding='utf-8'))['meta']['edition_date'])")
+            git commit -m "chore(edition): publish Car News ${EDITION_DATE}"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: curate
+    if: needs.curate.outputs.changed == 'true'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout updated main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
