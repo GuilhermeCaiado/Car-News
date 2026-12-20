@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "brand": "Car News",
+    "edition_date": "2026-12-20",
+    "edition_number": 1,
+    "generated_at": "2026-12-20T00:28:35-03:00",
+    "window_label": "Últimas 36 horas",
+    "sources_checked": 13,
+    "sources_failed": 0
+  },
+  "daily_briefing": {
+    "headline": "Expansão do Seguro Auto em SP, governança de IA e riscos cibernéticos pautam o setor",
+    "summary_paragraphs": [
+      "A edição do dia destaca o avanço comercial no seguro automotivo e no gerenciamento de riscos, com a Allianz registrando alta de 21% no faturamento do Seguro Auto em São Paulo entre janeiro e agosto e capacitando 230 corretores, enquanto a Global5 soma 92 milhões de km monitorados com R$ 76,28 bilhões em cargas declaradas em 2026 visando expansão em 2027.",
+      "Na frente tecnológica e operacional, o mercado acompanha tanto a evolução da adoção e governança de inteligência artificial pelas seguradoras quanto o alerta do fundador do CQCS sobre a escalada de ataques cibernéticos apoiados por IA contra seguradoras e corretores, além de reconhecimentos institucionais à Generali Brasil e à trajetória de Antônio Cássio dos Santos."
+    ],
+    "key_takeaways": [
+      "Seguro Auto e Residência da Allianz cresceram 21% e 22% em SP no acumulado até agosto, reforçando investimentos na rede de corretores.",
+      "Ameaças cibernéticas potencializadas por IA aumentam a exposição operacional de seguradoras e corretores no Brasil.",
+      "Seguradoras avançam na estruturação de governança de IA, enquanto operadoras de risco de carga como a Global5 preparam expansão para 2027.",
+      "Generali Brasil mantém posição entre as três mais bem avaliadas no Prêmio Reclame Aqui 2026 pelo segundo ano seguido."
+    ],
+    "radar_alert": null
+  },
+  "weekly_briefing": {
+    "headline": "Qualificação de oficinas, balanço do aftermarket e demanda por vidros marcam a semana no setor",
+    "summary_paragraphs": [
+      "Nos últimos sete dias, o eixo operacional ganhou destaque no pós-venda automotivo e no mercado segurador. A Aliança Aftermarket Automotivo Brasil divulgou o balanço de 2026 com planos de ampliação para 2027, enquanto fabricantes brasileiros de autopeças avaliam novas oportunidades de exportação para os Estados Unidos.",
+      "Na ponta de reparação, a Tokio Marine intensificou a formação de funileiros no Paraná para reduzir gargalos de mão de obra na rede credenciada, em paralelo à liderança de São Paulo nas trocas de vidros automotivos e ao avanço comercial do Seguro Auto."
+    ],
+    "key_takeaways": [
+      "Escassez de mão de obra técnica leva seguradoras a investir diretamente na formação de funileiros e reparadores.",
+      "Entidades do aftermarket consolidam balanço de 2026 e estruturam agenda setorial mais coordenada para 2027.",
+      "Pressão de furtos em centros urbanos mantém alto giro no segmento de vidros automotivos, especialmente em São Paulo.",
+      "Cibersegurança e conformidade regulatória (Resolução 493) entram na pauta prioritária de preparação para o próximo ciclo."
+    ],
+    "radar_alert": null
+  },
+  "monthly_briefing": {
+    "headline": "Agentes de IA em sinistros, chegada de insurtech europeia e novos entrantes no varejo agitam o mês",
+    "summary_paragraphs": [
+      "Os últimos 30 dias evidenciaram uma aceleração prática da automação de sinistros e da diversificação de canais de distribuição de seguros no Brasil. A Tokio Marine apresentou um agente de IA dedicado à análise de sinistros de invalidez, enquanto a insurtech espanhola Insurama desembarcou no país trazendo uma base global superior a 1 milhão de clientes e a Fast Shop estreou no segmento de seguros.",
+      "Na infraestrutura de serviços e pós-venda, debates do setor apontam a integração entre atendimento ao cliente e gestão de sinistros como principal gargalo competitivo, enquanto a indústria de autopeças propôs um plano de desenvolvimento industrial e o Grupo Autoglass se destacou no Employer Branding Awards 2026 na categoria varejo."
+    ],
+    "key_takeaways": [
+      "IA generativa e agentes autônomos passam a atuar diretamente na esteira de regulação de sinistros, mirando ganho de escala e redução de custo operacional.",
+      "Novos entrantes internacionais (Insurama) e varejistas (Fast Shop) ampliam a competição por seguros massificados e embutidos.",
+      "Integração ponta a ponta entre central de atendimento e gestão de sinistros segue como diferencial crítico em assistências e BPO.",
+      "Cadeia de autopeças e aftermarket busca políticas industriais e qualificação técnica para sustentar o ciclo de 2027."
+    ],
+    "radar_alert": {
+      "label": "Movimento de Mercado",
+      "text": "A entrada de varejistas e insurtechs estrangeiras no seguro massificado aumenta a relevância de plataformas integradas de assistência e sinistros B2B2C."
+    }
+  },
+  "yearly_briefing": {
+    "headline": "2026 consolida IA na jornada de sinistros, escrutínio da SUSEP e expansão de assistências integradas",
+    "summary_paragraphs": [
+      "Ao longo dos últimos 12 meses, o mercado brasileiro de seguros, assistências e aftermarket automotivo atravessou três inflexões estruturais: a entrada definitiva da inteligência artificial generativa na abertura e regulação de sinistros (com casos como Porto Seguro no WhatsApp e agentes de IA em grandes seguradoras), o endurecimento da supervisão regulatória da SUSEP sobre emissão de apólices, registro de dados e MGAs, e o avanço da pauta legislativa sobre livre escolha de oficinas.",
+      "No ecossistema de serviços e players, assistências 24h expandiram fronteiras com ofertas B2B automotivas e pacotes integrados residencial + pet em parcerias bancárias (Zurich/Carrefour, Mapfre), enquanto a gestão de dados e FinOps em nuvem ganhou maturidade em grandes redes do setor, como no caso do Grupo Autoglass na AWS."
+    ],
+    "key_takeaways": [
+      "IA generativa deixou o discurso e entrou em produção na automação de sinistros automotivos e atendimento via WhatsApp.",
+      "Aprovação em comissão da Câmara da livre escolha de oficina em contratos de seguro auto coloca a rede credenciada no centro do debate regulatório.",
+      "SUSEP elevou rigor de supervisão (suspensão da Facta Seguradora, foco em MGAs e registro de dados) e expôs lacuna de proteção de 91% em desastres.",
+      "Assistência pet, pacotes residenciais modulares e soluções B2B de mobilidade se consolidam como vetores de retenção e fidelização.",
+      "Governança de dados em nuvem e economia circular em sinistros (como reciclagem em escala na Bradesco Seguros) ganham peso estratégico."
+    ],
+    "radar_alert": {
+      "label": "Marco Regulatório do Ano",
+      "text": "O avanço do projeto de livre escolha de oficinas na Câmara e a fiscalização reforçada da SUSEP sobre dados e MGAs são os dois temas legislativos/regulatórios mais sensíveis para redes de reparação e seguradoras."
+    }
+  },
+  "top_day": [
+    {
+      "id": "c5_cc5a5d",
+      "title": "Seguro Auto da Allianz cresce 21% em SP e a empresa treina 230 corretores",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-auto-da-allianz-cresce-21-em-sp-e-a-empresa-treina-230-corretores",
+      "published_at": "2026-12-18T16:31:18-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Allianz registrou crescimento de 21% no faturamento do Seguro Auto e de 22% no Residencial em São Paulo entre janeiro e agosto. A seguradora também realizou dois encontros na capital paulista para treinar 230 corretores sobre essas carteiras.",
+      "sector_impact": "Sinaliza demanda aquecida no maior mercado automotivo do país e reforça a disputa por distribuição qualificada via corretores."
+    },
+    {
+      "id": "c2_4a311f",
+      "title": "Guerra cibernética chega ao mercado de seguros no Brasil, alerta fundador do CQCS",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/guerra-cibernetica-chega-ao-mercado-de-seguros-no-brasil-alerta-fundador-do-cqcs",
+      "published_at": "2026-12-18T13:50:48-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Gustavo Doria Filho, fundador do CQCS, alertou para o avanço de ataques hackers apoiados por inteligência artificial contra o mercado segurador brasileiro. O posicionamento destaca a vulnerabilidade tanto de seguradoras quanto de corretores.",
+      "sector_impact": "Eleva a prioridade de investimentos em cibersegurança, proteção de dados de segurados e resposta a incidentes na cadeia de distribuição."
+    },
+    {
+      "id": "c7_59a195",
+      "title": "Seguradoras avançam na adoção e governança de IA",
+      "source": "Amazônia Sem Fronteira",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVVFX0djanZkNDh1YzdsNW1LVTJWaVJ4emhNRmF2ZVZkVTBiMG5HVHlfS1BBaS05YXFmaEM3Q2NfLU5GZENHZHFWVThqX1lWQW5VV3Z5Z3dDcVpaUmVKMGVWeWN6Z0xGQTlJNkZaZHUyZm9EQVYtenpYS1NBdnk1Mk5WWXE3QS0ydlJyclJOcFVHSEVoclk0?oc=5",
+      "published_at": "2026-12-18T15:17:20-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "medio",
+      "summary": "O setor segurador vem ampliando iniciativas voltadas tanto à adoção prática quanto à governança de inteligência artificial nas operações.",
+      "sector_impact": "Indica amadurecimento institucional para escalar modelos de IA com maior controle regulatório, ético e operacional."
+    },
+    {
+      "id": "c1_bd7a2c",
+      "title": "Global5 monitora 92 milhões de km e mira expansão em 2027",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/global5-monitora-92-milhoes-de-km-e-mira-expansao-em-2027",
+      "published_at": "2026-12-18T15:04:55-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A Global5 atingiu a marca de 92 milhões de quilômetros monitorados e R$ 76,28 bilhões em cargas declaradas ao longo de 2026. Para 2027, a empresa planeja ampliar o relacionamento comercial com seguradoras e corretores especializados em transportes.",
+      "sector_impact": "Reforça a integração entre telemetria, prevenção de perdas e subscrição de risco no transporte rodoviário."
+    },
+    {
+      "id": "c3_693996",
+      "title": "Generali Brasil fica no Top 3 do Prêmio Reclame Aqui pelo segundo ano consecutivo",
+      "source": "Sonho Seguro",
+      "url": "https://www.sonhoseguro.com.br/2026/12/generali-brasil-fica-no-top-3-do-premio-reclame-aqui-pelo-segundo-ano-consecutivo",
+      "published_at": "2026-12-18T12:47:36-03:00",
+      "pillar": "players",
+      "impact_level": "monitorar",
+      "summary": "A Generali Brasil ficou entre as três melhores empresas da categoria Seguradoras no Prêmio Reclame Aqui 2026. É o segundo ano consecutivo em que a companhia figura no Top 3 da premiação.",
+      "sector_impact": "Consolida a experiência de atendimento e resolução de demandas como diferencial competitivo na retenção de clientes."
+    },
+    {
+      "id": "c6_f18962",
+      "title": "De office-boy a líder de grandes grupos internacionais, Antônio Cássio dos Santos recebe homenagem da CNseg",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/de-office-boy-a-lider-de-grandes-grupos-internacionais-antonio-cassio-dos-santos-recebe-homenagem-da-cnseg",
+      "published_at": "2026-12-18T12:28:20-03:00",
+      "pillar": "players",
+      "impact_level": "monitorar",
+      "summary": "O executivo Antônio Cássio dos Santos foi homenageado pela CNseg por sua contribuição aos mercados de seguros, previdência e capitalização ao longo de quase cinco décadas de atuação.",
+      "sector_impact": "Registro institucional que destaca lideranças históricas na consolidação e profissionalização do mercado segurador brasileiro."
+    }
+  ],
+  "top_week": [
+    {
+      "id": "c6_cc5a5d",
+      "title": "Seguro Auto da Allianz cresce 21% em SP e a empresa treina 230 corretores",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-auto-da-allianz-cresce-21-em-sp-e-a-empresa-treina-230-corretores",
+      "published_at": "2026-12-18T16:31:18-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Allianz registrou crescimento de 21% no faturamento de Seguro Auto e 22% no Residencial em São Paulo entre janeiro e agosto, reunindo 230 corretores em encontros técnicos na capital.",
+      "highlight_reason": "Crescimento acima de 20% em Auto e Residencial da Allianz em SP serve de termômetro forte de demanda para seguradoras e redes de assistência."
+    },
+    {
+      "id": "c2_4a311f",
+      "title": "Guerra cibernética chega ao mercado de seguros no Brasil, alerta fundador do CQCS",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/guerra-cibernetica-chega-ao-mercado-de-seguros-no-brasil-alerta-fundador-do-cqcs",
+      "published_at": "2026-12-18T13:50:48-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Fundador do CQCS alerta para a escalada de ataques cibernéticos potencializados por IA contra seguradoras e corretoras no Brasil, elevando a exposição operacional do setor.",
+      "highlight_reason": "Alerta setorial sobre guerra cibernética com IA eleva prioridade de cibersegurança em operações de seguros e BPO."
+    },
+    {
+      "id": "c8_0cfd91",
+      "title": "São Paulo lidera ranking de trocas de vidros automotivos",
+      "source": "R7",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVURWNUJjZHhia0l0d3V0VXZvTnBfejQ4WG84eGliY0Itd210c2FBY0dJcWxFbllsRlRsSnZCU3dtdnp0VFIxMjVpZy1kLUNkNUswRUktQmZaZVdTN0FvaU9zdmxlbzRXdHIzbmVGdGljRXdzSlBYa3RvLUI4RzFoOFc5dDBxVUdzUVJuTkwxdy1xOG1vcV9kZWNZSFdhVllGUWZDaTQtdzctZw?oc=5",
+      "published_at": "2026-12-18T09:59:01-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "Levantamento divulgado pelo R7 mostra São Paulo na liderança nacional do ranking de trocas de vidros automotivos, com forte peso de ocorrências urbanas de furtos e roubos.",
+      "highlight_reason": "Dado concreto de liderança de São Paulo nas trocas de vidros automotivos reforça tendência de frequência elevada no aftermarket."
+    },
+    {
+      "id": "c1_bd7a2c",
+      "title": "Global5 monitora 92 milhões de km e mira expansão em 2027",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/global5-monitora-92-milhoes-de-km-e-mira-expansao-em-2027",
+      "published_at": "2026-12-18T15:04:55-03:00",
+      "pillar": "assistencias",
+      "impact_level": "medio",
+      "summary": "A Global5 encerra 2026 com 92 milhões de km monitorados e R$ 76,28 bilhões em cargas declaradas, mirando expansão do relacionamento com seguradoras e corretores em 2027.",
+      "highlight_reason": "Escala de 92 milhões de km monitorados pela Global5 destaca tração da telemetria no ecossistema de seguros e frotas."
+    },
+    {
+      "id": "c16_cde570",
+      "title": "Aliança Aftermarket Automotivo Brasil apresenta balanço do ano e amplia atuação para 2027​​",
+      "source": "Sincopeças-SP",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlM4OUFCSGZRbGg5czEzcEQzMFNYbjYxWWJUOFNDdFJvRThDNTBXanRtb3VldjBMY0piVTN5ZkJfS1pUZ2o5X1FwX1lMaVNwUS1yZmw3Q0J5RFd3MEttQlJUMnp6N1lncmVnTnRzUy1qUGFhX0JnWHljQVFtRmZvSWVwaGtZZ2RkUDZ6S3FjZGoxOVpBRkw2R3pjZXRaRlJfRW1uNDBINUZXZ2syY2RZS1BVanJYMFNsbTBOVlhvOUtDNE8wUDA4TUF6akVaQV9JR0ZB?oc=5",
+      "published_at": "2026-12-15T15:24:38-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "medio",
+      "summary": "A Aliança Aftermarket Automotivo Brasil divulgou o balanço das entregas de 2026 e detalhou o plano de ampliação da atuação institucional em 2027.",
+      "highlight_reason": "Consolida a agenda coordenada das entidades do aftermarket de reposição automotiva para o próximo ano."
+    },
+    {
+      "id": "c14_afdd83",
+      "title": "Foco na qualificação : TOKIO MARINE forma funileiros no Paraná para fortalecer rede de oficinas | SEGS...",
+      "source": "SEGS Portal Nacional",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUERLZ1pvZ2dzQzRWT3pHMk1SRXdoQzJmal9CQVkxbzQyeGFTZmt6YXFsUVQzME94OXo1bmtWYzdfX3JZQW1zZXFrVlp3Ym9lSmRoVVVuLXg1bm93OUtsSExUc0c1V3pWUEwwVDZNTVlRcElabnVjcDZkSkNNQ2FEVmE2Vy1Ycmd1QXJHQ0trYmFCNVR5VHRsWEJCZzBJOVJjdFNlWTdwLXhvdGpBdVdOSEpjZ3JLMS1TYVRuMFJuSXhDZy14UE5FZ0pleFbSAdIBQVVfeXFMTWJJT3JsMm1odkNqbUhpbHhlLTMwV1VaQk9TV1JVR2hIZFdGOTFyTjc2QWtoYlI5UVVJZWxhdUpvQTVvOHFJV0lOci1QVTdNQmZjNVNyaG0tM0p5SU9WSjhTU3pONy1ULS1mLURpTGdIemZLRkVLZFgwMHFJWi1vaUpsbDNQSzJjT01aZnE5MWp2dWhmTFg2UzQwOUZ1c0V5VEVHWnIteFZ1QzBBVXl5SmdPX2t4X3pCR09ZX2pCZjdQd3daV25xRF92LUhDQzNMX1RB?oc=5",
+      "published_at": "2026-12-14T17:05:24-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "medio",
+      "summary": "A Tokio Marine formou turma de funileiros no Paraná em parceria com o SENAI para fortalecer a capacidade técnica da rede de oficinas credenciadas.",
+      "highlight_reason": "Evidencia o gargalo estrutural de mão de obra na reparação automotiva e a resposta direta de grandes seguradoras."
+    },
+    {
+      "id": "c12_bf1c5a",
+      "title": "Estados Unidos — Brasil: fabricantes de autopeças veem espaço nos EUA com a busca por novos fornecedores",
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHBUc1BrelcyaDBscHBuUmdpeVhzcUpoYXNuODVhMGxZNWFnQ0RhbkJuMzNsSF9tYTEyTlJvdVZZLU9Wd0sxVzcwNXkyMS1SemdUTTBjOWUyVzNQRnpzN1d6X3FVbHJpR2JjUHZjZTdOUzFpTkNseWIyY3lTVUttRUVmZEJSSEtucFd3RjJOOGs2ZUVLbmZUbDJUNzlna25Dd0ZhX0JuNFFOWjdNc3pELVphYm9rVHg0YmV4bXdsakprUFFadlN1TExRMzhxQUJLT09qaHNlNA?oc=5",
+      "published_at": "2026-12-17T20:21:51-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "monitorar",
+      "summary": "Fabricantes brasileiros de autopeças enxergam janela de expansão nas exportações para os EUA diante da reconfiguração de cadeias de suprimento.",
+      "highlight_reason": "Movimentos na cadeia exportadora de autopeças podem influenciar disponibilidade e custos de reposição no mercado doméstico."
+    }
+  ],
+  "top_month": [
+    {
+      "id": "c6_cc5a5d",
+      "title": "Seguro Auto da Allianz cresce 21% em SP e a empresa treina 230 corretores",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-auto-da-allianz-cresce-21-em-sp-e-a-empresa-treina-230-corretores",
+      "published_at": "2026-12-18T16:31:18-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Allianz registrou crescimento de 21% no faturamento de Seguro Auto e 22% no Residencial em São Paulo entre janeiro e agosto, reunindo 230 corretores em encontros técnicos na capital.",
+      "highlight_reason": "Avanço de 21% no Seguro Auto e 22% no Residencial da Allianz em SP marca um dos resultados regionais mais fortes do mês."
+    },
+    {
+      "id": "c8_0cfd91",
+      "title": "São Paulo lidera ranking de trocas de vidros automotivos",
+      "source": "R7",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVURWNUJjZHhia0l0d3V0VXZvTnBfejQ4WG84eGliY0Itd210c2FBY0dJcWxFbllsRlRsSnZCU3dtdnp0VFIxMjVpZy1kLUNkNUswRUktQmZaZVdTN0FvaU9zdmxlbzRXdHIzbmVGdGljRXdzSlBYa3RvLUI4RzFoOFc5dDBxVUdzUVJuTkwxdy1xOG1vcV9kZWNZSFdhVllGUWZDaTQtdzctZw?oc=5",
+      "published_at": "2026-12-18T09:59:01-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "Levantamento divulgado pelo R7 mostra São Paulo na liderança nacional do ranking de trocas de vidros automotivos, com forte peso de ocorrências urbanas de furtos e roubos.",
+      "highlight_reason": "Liderança de São Paulo nas trocas de vidros automotivos reforça alerta operacional sobre roubos e sinistralidade no fechamento do ano."
+    },
+    {
+      "id": "c15_c25cc0",
+      "title": "TOKIO MARINE desenvolve agente de IA para análise de sinistros de invalidez e projeta economia de R$ 570...",
+      "source": "SEGS Portal Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM2NTQkRJTmZIR0NCeFc1OTMySmVoOTVpZGQtN3VDUDFGdGgtRjVxXzZGbjFueXVYdjJERG9SUTZ0ZkVEeF95WTg4dWVjSVlTejBXV1I5TVpjTHFjREVTMEZHa0NPeXRXWUFhMExDbU5PcGUyYnl2VnowcDRJOEpUYjFBcnJzb2FGbzd3NFRzSUg1eEtvcUtuR29ieU1yZ0x2SjFWaElLbFJmVXRlLWNILTAtdXpLd1IzM1FORTNEX0QtbDI3czVzWjJrU000aGExOHdPOTlHcWZMelNxRTdF0gHkAUFVX3lxTE5kdkZWYXRkaWxIQnhITGx3SF9KNWE4bDhpUnJsa21BOUs3R0lVeVRjTGRQb2RQUk81TS1KeTZScENrbEVOOWswZDJOYkZlazFqS0RPZVl1ZVZlLW5KNFVvYWdqTDJJYWRUcFFyUzRQVkF4clQ0cHBtY2NFYk9sQXJLQmJ2NnZQeWJ5RjRsejM5UElHcWF4Nm5jMW9LODhHUnh3NzZaeVlvVk1CT1JUclplb2FSWW5qRWRkVVkxajZ2QXVJQ1RQaEFQZW9CQlg0VFR5ZkNFSVpHLU1MYldTaE9aOWNMNw?oc=5",
+      "published_at": "2026-12-02T20:00:38-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Tokio Marine desenvolveu um agente de inteligência artificial para análise de sinistros de invalidez, projetando ganhos relevantes de eficiência e economia operacional.",
+      "highlight_reason": "Caso concreto de agente de IA aplicado diretamente à análise técnica de sinistros em grande seguradora brasileira."
+    },
+    {
+      "id": "c18_a4b93a",
+      "title": "Insurama, insurtech espanhola com mais de 1 milhão de clientes, chega ao Brasil com Tatiany Martins à frente da operação",
+      "source": "Sonho Seguro",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbzNqckZ1SUdrOUw3d1BGSTkwbTBPZEY0WkhDNlVwOFRIZS1fa2dMemdrTGY3SEI0aWxhcW9xRW9VX1NRZl9SMFRVTzdVemRDTTdQam1oYkk2RTN1QUtLYk0zTEVwQjZHQUxROHJESjlwRF9kaHdxU20xQ2luRGVxeG9mSS1vaEh0SnU5Z0JHUnJ0Y3RjZko3VDFRODNsUlF4ZHFvYzFVNWlLOTZVYTV5el9VNFZmQVFuMGhScDJid29uQ3p4SWJ6UmdlR3p1cmZ3QXRNSzcwS01Uay1qNDUyelhLOENXRDBIZExDd1h5UQ?oc=5",
+      "published_at": "2026-12-02T12:24:01-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A insurtech espanhola Insurama, que supera 1 milhão de clientes na Europa e América Latina, iniciou operação no Brasil sob liderança de Tatiany Martins.",
+      "highlight_reason": "Entrada de insurtech internacional de grande porte aumenta o ritmo de inovação em seguros digitais e assistências embarcadas."
+    },
+    {
+      "id": "c21_cce7af",
+      "title": "Integração entre atendimento e gestão de sinistros é desafio para o mercado de seguros",
+      "source": "CQCS",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQazE0UlhzM29Tbkx4aGc1SXB0a0ZIN002ZmZJR3pzc3JJMGttMkhBYVVjTDY2YnJqNUdOLWtuUlRaUkh4THFCdFRWSUw4UGd5ejRqSmZHVG00aUgzc2hmNEpoRnFWd2VXOVYxRXpqNnFIUEk1ejFqUXlGTUN2SlZaU05Qb2JiNDczdmZIMDBKN0szZXJPUjNKVHZYc2ZValFUT0hLdkNGSUpJNHhNbGVnTkZ2ZGp3Zw?oc=5",
+      "published_at": "2026-11-30T08:22:03-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "Especialistas ouvidos pelo CQCS apontam a integração fluida entre central de atendimento e gestão de sinistros como um dos maiores desafios operacionais das seguradoras.",
+      "highlight_reason": "Sintetiza o principal ponto de dor operacional em BPO de sinistros e jornada de assistência 24h."
+    },
+    {
+      "id": "c16_cde570",
+      "title": "Aliança Aftermarket Automotivo Brasil apresenta balanço do ano e amplia atuação para 2027​​",
+      "source": "Sincopeças-SP",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlM4OUFCSGZRbGg5czEzcEQzMFNYbjYxWWJUOFNDdFJvRThDNTBXanRtb3VldjBMY0piVTN5ZkJfS1pUZ2o5X1FwX1lMaVNwUS1yZmw3Q0J5RFd3MEttQlJUMnp6N1lncmVnTnRzUy1qUGFhX0JnWHljQVFtRmZvSWVwaGtZZ2RkUDZ6S3FjZGoxOVpBRkw2R3pjZXRaRlJfRW1uNDBINUZXZ2syY2RZS1BVanJYMFNsbTBOVlhvOUtDNE8wUDA4TUF6akVaQV9JR0ZB?oc=5",
+      "published_at": "2026-12-15T15:24:38-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "medio",
+      "summary": "A Aliança Aftermarket Automotivo Brasil apresentou o balanço de 2026 e anunciou ampliação de agenda para 2027.",
+      "highlight_reason": "Define prioridades estratégicas do aftermarket automotivo brasileiro para o próximo exercício."
+    },
+    {
+      "id": "c17_cb5d8b",
+      "title": "Indústria de autopeças propõe plano de desenvolvimento industrial",
+      "source": "AutoData Editora",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmVuQkFvTFVBbUgzYmM4cExkMU4yRHEwU1JXNS1vMkkxM0ZHYkFpaFNvb1VVYkV5UFZ0WHN3c0c2cWJTZ1BoMmlFZVNIcTN3czRYMDVTcGlnalRGaGo0eEMwOTc3RkVzLXB6VC1ua0JLbWJlc0V3MkhZaFJQRENZQXBPTmhUSHN0czhabXRidFlSeV9vMEFKQ2VUbENCaWZBRTlHRjNCZ0RiS296b1Q0MmpmQTkxMUlyMDFjVzhB?oc=5",
+      "published_at": "2026-12-01T05:00:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "medio",
+      "summary": "Entidades da indústria de autopeças apresentaram proposta de plano de desenvolvimento industrial focada em competitividade e fornecimento local.",
+      "highlight_reason": "Pauta estrutural que impacta oferta de peças e custos de reparação no médio prazo."
+    },
+    {
+      "id": "c24_82ca5f",
+      "title": "Fast Shop entra no segmento de seguros",
+      "source": "Meio e Mensagem",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVM3RVUtR0I2MGh4ZmRrZHB5T25OMjhscER6MVA4dExWSkpJOGRlc3FBNGhocWJOUVZHdnRnbng5Z282a1VpNGZvc0U5akhvcE4tMzZnVEpfSXo3WDBqUnREaERvQTBQdnU3OWZCTFdKLVFacWxUUjBtRlFkWllhaVBrYTUxdUZp?oc=5",
+      "published_at": "2026-11-27T11:50:00-03:00",
+      "pillar": "assistencias",
+      "impact_level": "medio",
+      "summary": "A Fast Shop anunciou entrada oficial no segmento de seguros, ampliando a presença do varejo na oferta de proteção e assistências ao consumidor.",
+      "highlight_reason": "Confirma a expansão do canal varejista como distribuidor relevante de seguros massificados e serviços agregados."
+    },
+    {
+      "id": "c11_e4fe73",
+      "title": "Grupo Autoglass lidera categoria de varejo no Employer Branding Awards 2026 após avanço na retenção de talentos",
+      "source": "Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDYwSGRUcEg2SHBFSUxsMGFuNkpfbW96SjhWQm1xY1Q2bm5XLVFMaGh6cmxjQm00RDhfYVVkN0hTNGlsdXc0c2tuNllNN01sZG9YVU9KajVORzl1RFNCMmE5WVZpeHJvaFNaOFhGaWw4QUR6NVFUaDB1Q3o4TGQ1SXBsdE5pN2RhOFFnaEhMdFViUkdTUUxVYldOWllubzFrcE5EWkQxUElzWUFXOFJVdG5XTWtZVXRpWldmUjA1UWxUZWIzd2Y1bElJWG00V3NxaXd6SnhxRVYtQQ?oc=5",
+      "published_at": "2026-11-21T05:00:00-03:00",
+      "pillar": "players",
+      "impact_level": "medio",
+      "summary": "O Grupo Autoglass liderou a categoria varejo no Employer Branding Awards 2026 após registrar avanços consistentes nos indicadores de retenção de talentos.",
+      "highlight_reason": "Destaque de gestão de pessoas e retenção em um dos maiores grupos nacionais de vidros automotivos e serviços."
+    }
+  ],
+  "top_year": [
+    {
+      "id": "yr_2026_autoglass_aws_dados",
+      "title": "Grupo Autoglass ganha controle sobre onde seus dados ficam na AWS e quanto cada unidade de negócio gasta",
+      "source": "Revista Cobertura",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcW9yd0RvNlk2SHZOaVBMTWhHeTNyS0tyejJoUVhjYUZZbW43ODV6aU54QnhHNEw2WlNvbGRUVzFEZzFhMEdKZENTeEJkZXNPRzhaX3lGZkFmTm5ReTRwRlE1ajFvbTZ1ZGVBR0ZBQTRocnVac3JPejE5azNMOUtDQm1mTGt6WElxTmtsandRWmpDWms1R3dfeHRmMEFuVEo0RHFTMEFxN09HQk04QVU5WkhBOWluV3otNUlqT3BfdlhFZFRabnJzVnB1QW1UeG5uX3NQSXdDSExaZ19BQ0NmMFk4M08waFpfSFY1RXRINDg5Ui1sLUhrUzJaTnR5NjA?oc=5",
+      "published_at": "2026-10-16T10:00:00-03:00",
+      "pillar": "players",
+      "impact_level": "alto",
+      "summary": "O Grupo Autoglass estruturou governança de dados e visibilidade de custos em nuvem na AWS segmentada por unidade de negócio.",
+      "highlight_reason": "Referência de maturidade em engenharia de dados e FinOps dentro de um grande grupo brasileiro do ecossistema automotivo e de serviços."
+    },
+    {
+      "id": "yr_2026_susep_desastres_9pct",
+      "title": "Seguro cobre apenas 9% das perdas causadas por desastres no Brasil, segundo relatório da Susep",
+      "source": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjZyWEdGVWdQZ2J1MGE4RV9OOWRWVThqTFlodXFJQy03VFc0ZGt3cDY3UU5zMmpMa1EtRkdyNUFoU1FOTDVBZElzV2NUU28zOEZza3JIcnBoTlgydUh4bWtDM3F6T3pFdzhSLU8zUWNweTUzRlJYUTdwQVdLcU5fcFIyX1FvR0JLU1poXzJwNUE3RDB6QTFRNjZCSENlWVVIcDJvSVN4UEhUY19JZUlWS2JpcG9OLWFHYWZYZjNHMkpydw?oc=5",
+      "published_at": "2026-10-06T10:00:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Relatório oficial da SUSEP evidenciou que apenas 9% das perdas econômicas ligadas a desastres climáticos no país contam com cobertura securitária.",
+      "highlight_reason": "Expõe o tamanho do gap de proteção no país e impulsiona modelagem de risco climático em seguros patrimoniais e auto."
+    },
+    {
+      "id": "yr_2026_porto_ia_sinistros",
+      "title": "Porto Seguro implementa inteligência artificial generativa no WhatsApp para automação de sinistros automotivos",
+      "source": "Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjFLNlpEWmZYQWFMckZVTkxJUmJBQm9jVkxsM3FiOGliSzVYbWY5MGFtUTI2ZHVKSnZNajQwcXMxUXcyRmdabFEwNl9aRndSNnZRcGdxRnlKek0wY3oxdlZDZ05VaFNOaTNwdG1NVmwxamg5Ymd0bDRpTUpjWDVGdjZJTzFrRDVxSkhEU2RZeGhPN0wwZHhPV3BhalZBTGtXWjN0S0MtNWFQZ3BvNzJVc2ZaZUx0SE5IVzhKTTZjS1FZUy12R1FfTVVBSWw1R0tmemcyeHJLMUE?oc=5",
+      "published_at": "2026-09-30T10:00:00-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Porto Seguro colocou IA generativa em produção no WhatsApp para automatizar etapas do atendimento e da abertura de sinistros automotivos.",
+      "highlight_reason": "Marco de adoção de IA generativa em larga escala na jornada de sinistro auto no Brasil, elevando a régua de SLA e autoatendimento."
+    },
+    {
+      "id": "yr_2026_porto_assistencia_b2b",
+      "title": "Porto Seguro inova ao oferecer assistência automotiva para clientes de empresas seguradas",
+      "source": "Revista Cobertura",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdjJvclpOUFVLWktSb1plSmZOY2I3VGJ1S0QwbTQtZDBIWmU0RjNtSWlfUXRwV3NvQjk0UXd3UE8ySUMyTzVHS2R4Y1RranJwMW4xU210ODU1SG5uTnp6RDc2TTlqOEtyQUs1bUFRQ0lkcVNVZTVTakJibUM2VnBfYUwtQTkzakplRlhaR1VVSTgtR3BvMDFBWU5tQmQxekFpdnhaTWhhcjhLSFRWTzhZM1hVSlNHWDBud1lEVDhWYXRGczk3UlFVc3FxQkliaVlQMVJuOEdRMjJZbE1LY1dVZ213OA?oc=5",
+      "published_at": "2026-09-15T10:00:00-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "A Porto Seguro lançou modelo de assistência automotiva estendida aos clientes finais de empresas seguradas, ampliando o alcance B2B2C de serviços emergenciais.",
+      "highlight_reason": "Reforça a tendência de usar assistências veiculares como ferramenta de fidelização corporativa além da apólice tradicional."
+    },
+    {
+      "id": "yr_2026_susep_suspende_facta",
+      "title": "Susep suspende Facta Seguradora por falhas na emissão de apólices",
+      "source": "Finsiders Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFNZemczaHFGcVZjZFA4TjBrM29uNUpyMERoS0ZveXJvLXhxYUxIdEFmSWlEdS1VVnRsZFd4aVphREVybXh5eld2dnVMd2RnRlZTZFFIOE00XzYxZGFVUllodTdxeEpqOFZFenRpOUtHV1hnNWNwNC14NDV5dmJ3Q0NUUUpYc0g5UG5CM2xWRHJUZnJmSXV3NW9wdFhpOGpsZldhcU9TVzdHSlJnSjhEMTByOHJrcm9YazJpdjdBcHBBQQ?oc=5",
+      "published_at": "2026-09-10T10:00:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A SUSEP determinou a suspensão temporária de operações da Facta Seguradora após identificar inconsistências na emissão de apólices.",
+      "highlight_reason": "Sinalizou endurecimento real da fiscalização operacional e de qualidade de dados regulatórios no mercado segurador em 2026."
+    },
+    {
+      "id": "yr_2026_camara_livre_oficina",
+      "title": "Comissão da Câmara aprova livre escolha de oficina para contrato com seguradora de carro",
+      "source": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORUZLZUNCUDJseXZFWmxCemFlRTlOcndwV2ttaTBnSmgtVy1ic0ZuajYzNGZJUnlCejVBQ0pFem00SURXUlBkQWVZZ3VkWlB6UUR5dnhDRTlaOWtfcVdJSkcxNFhoSnNuT3haRllhbTVTcHM3amVreUVTUEFBbXVnUHE4UEd6NURrV085bWxXVkpCNTNoOEtRZzJiaXN5MGhrb2hlNUlUREZkOVJHZG1KVkFaT2RtZGhaSzJlWV83bkdDUXZjZVVFZC1MMXVYcTNsUkREYlhnUk9BZw?oc=5",
+      "published_at": "2026-07-05T10:00:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "Comissão legislativa na Câmara dos Deputados aprovou proposta garantindo ao segurado o direito de livre escolha de oficina mecânica em sinistros automotivos.",
+      "highlight_reason": "Um dos debates legislativos mais sensíveis de 2026 para controle de custo de reparo, redes credenciadas e dinâmica de oficinas."
+    },
+    {
+      "id": "yr_2026_susep_mgas",
+      "title": "Insurtech Brasil: Susep reforça supervisão sobre MGAs",
+      "source": "Revista Apólice",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3pDeWtGNlhOX3ZqeFg5RjhaeHQ3WmswRDkxQTNkZXdWMlJQY0hUUncyT0tBelI2MnM3TFJoQmNEVHhuRXpLbDNrSzVUbzI1bGxvdmp0aU1kLU5YRFNvWDdhVkRjdVktNVdSZDQ3dXJORWhiTmhmZjZDRXN0MXl4WlYteDRPdktva2kwc2VSYThmeDNvRkE?oc=5",
+      "published_at": "2026-05-28T10:00:00-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "Durante o Insurtech Brasil 2026, a SUSEP sinalizou maior acompanhamento regulatório sobre Managing General Agents (MGAs) e modelos digitais de distribuição.",
+      "highlight_reason": "Redefine o padrão de governança e compliance para insurtechs e parcerias B2B2C que operam subscrição e sinistros."
+    },
+    {
+      "id": "yr_2026_zurich_carrefour_pet",
+      "title": "Zurich cria seguro residencial com assistência pet em parceria com Banco Carrefour",
+      "source": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSi1WRHVQTnJWaDl5cjVJZ0h1cjJzdlJuMU1rb0Z2LTJUY2U2bFRCYnh3Y01kU2p0aG1Mb2hwaDkzREg2UlBFRFlINTRERV81YWFDSjhCZk96TXl0Vnp6QldJUmlGY2tjR1h0TGJLbUt2T2dqV25ydk5DeUI5ZFJDY1BvQlM5Q3ZHUTJBU3ZhWXVpOHZnZ2dSSjJnZnd6T2d4MC1xMlJSRHdpYkpSS0VpbnVXOUNJeFJpWFVjcVhzbWR3VmZuMHFEZE44a2l4aTA4RUd5SGxB0gHkAUFVX3lxTE5Xb3ZzZU1Ec251aTZvRUU2Q01aVFdGVU5faWpnX2E1WXp5dGo2Y0NHb2FTY3Q2UHhTMEVjWUl0N2Vnblc1dlZMczRDZjVhUTNIYkoxRzE4TWxsSjV5SS1HNGkyalBaaENZeGJlMnZmRExPN01zeExMemotTmNNZjJaTVBnbnV5eUpRcFdMb280aXlKaGN5S2ZPX3FJLVRMcjMweDlyZ3NGX1RPSXMtV3piMndaVUdYTG4zYXloS2VBMmdrUVZLTjRycFI0bFh5UlVKMDg0Qi1GYWlsdU9CRGdwckQ0Vw?oc=5",
+      "published_at": "2026-10-30T10:00:00-03:00",
+      "pillar": "assistencias",
+      "impact_level": "medio",
+      "summary": "Zurich e Banco Carrefour firmaram parceria para oferecer seguro residencial combinado com cobertura de assistência pet em escala de varejo.",
+      "highlight_reason": "Consolida a convergência entre seguro patrimonial, assistência pet e distribuição bancária/varejista em 2026."
+    },
+    {
+      "id": "yr_2026_susep_registro_dados",
+      "title": "Susep propõe ampliar prazo para registro de dados e avança em novas regras para resseguro",
+      "source": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakxrV2hnZ2ZTdjFnUXRzQ01HYkw0OWY4NmlnUFFlRlVmNlVBeUR4Q0U5LVF2NERQSm5COFdyWXJwWWRGNnJlTXV0YS1RYVR3cXl5WHBFaXhKQ2oyVC1xd0dKa25SLV92QUduUkxHQm5jZ2dkQjJycFJHR3dTX2hETkZtUEZNVHR4ZHU0NEdTUjIzTTZTWHJoUEdJM0J5M3o0b1NWNEtUR0VCRmx1b3B2V3lYdGJHbHFteXZBb3Fn?oc=5",
+      "published_at": "2026-04-07T10:00:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Regulador abriu ajustes de cronograma para o Sistema de Registro de Operações (SRO) e modernização normativa do mercado de resseguro.",
+      "highlight_reason": "Impacta diretamente pipelines de dados regulatórios e arquiteturas de reporting de seguradoras e prestadores integrados."
+    },
+    {
+      "id": "yr_2026_bradesco_reciclagem",
+      "title": "Bradesco Seguros transforma sinistros em mil toneladas recicladas",
+      "source": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzg0YlNmMGFscURnZC1zc0hYOHQxS2Mta0NMV3lMX1UyWnVqQWJrZGNMNXd1VmVXQXFaT0JkWGZVNVlQdmdPU3puVUZGYmM1M2dGYnZKVkl6elpnVDVKR0gzaDJNallENEJOSzNScV82RWFpRE9kR0tsMENqTjlValpMaFVWMFFxbVpNMHctUWdyMEk2YTAxdW03NUE5Q2ZiZnhOWHpDVlR1aVMyanppQWFR?oc=5",
+      "published_at": "2026-02-24T10:00:00-03:00",
+      "pillar": "players",
+      "impact_level": "medio",
+      "summary": "Programa de logística reversa da Bradesco Seguros destinou mil toneladas de peças e materiais provenientes de sinistros automotivos para reciclagem.",
+      "highlight_reason": "Aponta o avanço de metas ESG e rastreabilidade de descarte em peças, vidros e sucatas na cadeia de sinistros."
+    }
+  ]
+}
