@@ -113,6 +113,22 @@ def validate_news_item(item: Any, section: str, index: int) -> list[str]:
         if not _is_non_empty_str(item.get(req)):
             errors.append(f"{prefix}.{req}: must be a non-empty string")
 
+    body_paragraphs = item.get("body_paragraphs")
+    if body_paragraphs is not None:
+        if not isinstance(body_paragraphs, list) or not body_paragraphs or not all(
+            _is_non_empty_str(p) for p in body_paragraphs
+        ):
+            errors.append(
+                f"{prefix}.body_paragraphs: must be a non-empty list of strings when provided"
+            )
+
+    key_facts = item.get("key_facts")
+    if key_facts is not None:
+        if not isinstance(key_facts, list) or not all(
+            _is_non_empty_str(f) for f in key_facts
+        ):
+            errors.append(f"{prefix}.key_facts: must be a list of strings when provided")
+
     if not is_valid_http_url(item.get("url")):
         errors.append(f"{prefix}.url: must be a valid http(s) URL")
 

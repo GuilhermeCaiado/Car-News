@@ -82,8 +82,8 @@ class TestFetchNews(unittest.TestCase):
     def test_window_hours_monday_vs_weekday_vs_seed(self):
         monday = datetime(2026, 12, 21, 7, 0, tzinfo=BRT)
         tuesday = datetime(2026, 12, 22, 7, 0, tzinfo=BRT)
-        self.assertEqual(compute_window_hours(monday)[0], 84)
-        self.assertEqual(compute_window_hours(tuesday)[0], 36)
+        self.assertEqual(compute_window_hours(monday)[0], 96)
+        self.assertEqual(compute_window_hours(tuesday)[0], 48)
         self.assertEqual(compute_window_hours(tuesday, seed=True)[0], 720)
 
     def test_dedup_and_balanced_caps(self):
@@ -170,14 +170,29 @@ class TestFetchNews(unittest.TestCase):
             candidates=candidates,
             existing_newsletter=existing,
             edition_date="2026-12-20",
-            window_label="Últimas 36 horas",
-            sources_checked=13,
+            window_label="Últimas 48 horas",
+            sources_checked=18,
             sources_failed=0,
+            snippet_limit=180,
         )
         self.assertNotIn("url", payload["candidates"][0])
         self.assertLessEqual(len(payload["candidates"][0]["snippet"]), 180)
         self.assertEqual(payload["current_briefings"]["weekly_headline"], "Semana forte")
         self.assertEqual(len(payload["current_year_titles"]), 1)
+
+    def test_extract_paragraphs_from_html_filters_boilerplate(self):
+        from scripts.fetch_news import extract_paragraphs_from_html
+
+        sample_html = (
+            "<html><body><nav><p>Menu curto</p></nav>"
+            "<article><p>A SUSEP divulgou dados consolidados sobre sinistralidade no seguro auto brasileiro ao longo do último trimestre.</p>"
+            "<p>Segundo o relatório, o volume de indenizações cresceu nas regiões metropolitanas com destaque para vidros e reparos rápidos.</p>"
+            "<p>Utilizamos cookies e política de privacidade para melhorar sua navegação neste portal.</p></article></body></html>"
+        )
+        excerpt = extract_paragraphs_from_html(sample_html, max_chars=500)
+        self.assertIn("SUSEP divulgou dados", excerpt)
+        self.assertIn("volume de indenizações", excerpt)
+        self.assertNotIn("cookies", excerpt)
 
 
 if __name__ == "__main__":

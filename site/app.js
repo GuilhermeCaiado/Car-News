@@ -11,22 +11,22 @@
 
   const IMPACT_LABELS = {
     alto: "Alto Impacto",
-    medio: "Médio",
+    medio: "Relevante",
     monitorar: "Monitorar",
   };
 
   const TAB_CONFIG = {
     day: {
       eyebrow: "RESUMO EXECUTIVO · ÚLTIMO DIA",
-      sectionTitle: "Melhores do Último Dia",
+      sectionTitle: "Edição do Último Dia",
       briefingKey: "daily_briefing",
       itemsKey: "top_day",
-      insightLabel: "Impacto no Setor",
+      insightLabel: "Análise do Setor",
       insightField: "sector_impact",
     },
     week: {
       eyebrow: "RESUMO EXECUTIVO · ÚLTIMA SEMANA",
-      sectionTitle: "Maiores da Última Semana",
+      sectionTitle: "Maiores Reportagens da Semana",
       briefingKey: "weekly_briefing",
       itemsKey: "top_week",
       insightLabel: "Por que marcou a semana",
@@ -34,7 +34,7 @@
     },
     month: {
       eyebrow: "RESUMO EXECUTIVO · ÚLTIMO MÊS",
-      sectionTitle: "Maiores do Último Mês",
+      sectionTitle: "Maiores Fatos do Último Mês",
       briefingKey: "monthly_briefing",
       itemsKey: "top_month",
       insightLabel: "Por que marcou o mês",
@@ -42,7 +42,7 @@
     },
     year: {
       eyebrow: "RESUMO EXECUTIVO · ÚLTIMO ANO",
-      sectionTitle: "Maiores Marcos do Último Ano",
+      sectionTitle: "Grandes Marcos do Último Ano",
       briefingKey: "yearly_briefing",
       itemsKey: "top_year",
       insightLabel: "Por que marcou o ano",
@@ -55,10 +55,13 @@
     activeTab: "day",
     activePillar: "all",
     highImpactOnly: false,
+    fullReadingMode: true,
     query: "",
   };
 
   const els = {
+    mastheadDate: document.getElementById("mastheadDate"),
+    mastheadSub: document.getElementById("mastheadSub"),
     editionBadge: document.getElementById("editionBadge"),
     editionSelect: document.getElementById("editionSelect"),
     searchInput: document.getElementById("searchInput"),
@@ -81,10 +84,13 @@
     telemetryUpdated: document.getElementById("telemetryUpdated"),
     telemetrySources: document.getElementById("telemetrySources"),
     telemetryCount: document.getElementById("telemetryCount"),
-    pillarChips: Array.from(document.querySelectorAll("#pillarChips .chip")),
+    telemetryReadTime: document.getElementById("telemetryReadTime"),
+    pillarChips: Array.from(document.querySelectorAll("#pillarChips .desk-tab")),
     highImpactToggle: document.getElementById("highImpactToggle"),
+    readingModeToggle: document.getElementById("readingModeToggle"),
     sectionTitle: document.getElementById("sectionTitle"),
     resultsMeta: document.getElementById("resultsMeta"),
+    leadStorySlot: document.getElementById("leadStorySlot"),
     newsGrid: document.getElementById("newsGrid"),
     emptyState: document.getElementById("emptyState"),
     emptyTitle: document.getElementById("emptyTitle"),
@@ -98,6 +104,19 @@
     } catch {
       return false;
     }
+  }
+
+  function formatDateLong(isoString) {
+    if (!isoString) return "";
+    const parsed = new Date(isoString.length === 10 ? isoString + "T12:00:00-03:00" : isoString);
+    if (Number.isNaN(parsed.getTime())) return isoString.slice(0, 10);
+    const formatted = new Intl.DateTimeFormat("pt-BR", {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+    }).format(parsed);
+    return formatted.charAt(0).toUpperCase() + formatted.slice(1);
   }
 
   function formatDateShort(isoString) {
@@ -128,7 +147,28 @@
       minute: "2-digit",
       hour12: false,
     }).format(parsed);
-    return `${datePart} · ${timePart} BRT`;
+    return `Atualizado ${datePart} · ${timePart} BRT`;
+  }
+
+  function estimateReadingMinutes(items, briefing) {
+    let words = 0;
+    const countWords = function (s) {
+      return s ? String(s).trim().split(/\s+/).length : 0;
+    };
+    (briefing.summary_paragraphs || []).forEach(function (p) {
+      words += countWords(p);
+    });
+    (briefing.key_takeaways || []).forEach(function (k) {
+      words += countWords(k);
+    });
+    items.forEach(function (it) {
+      words += countWords(it.title) + countWords(it.summary);
+      (it.body_paragraphs || []).forEach(function (p) {
+        words += countWords(p);
+      });
+      words += countWords(it.sector_impact || it.highlight_reason);
+    });
+    return Math.max(2, Math.round(words / 210));
   }
 
   function clearNode(node) {
@@ -140,9 +180,11 @@
   function renderEditionMeta() {
     const meta = state.edition.meta || {};
     const num = String(meta.edition_number || 1).padStart(2, "0");
-    const dateStr = formatDateShort(meta.edition_date);
-    els.editionBadge.textContent = `Edição #${num} · ${dateStr}`;
+    els.mastheadDate.textContent = formatDateLong(meta.edition_date);
+    els.mastheadSub.textContent = meta.window_label || "Edição do Dia · Brasil";
+    els.editionBadge.textContent = `Edição nº ${num}`;
     els.telemetryUpdated.textContent = formatTimestampBRT(meta.generated_at);
+
     const checked = meta.sources_checked || 0;
     els.telemetrySources.textContent = checked > 0 ? `${checked} feeds` : "Curadoria";
 
@@ -163,10 +205,10 @@
       state.activeTab === "day"
         ? meta.window_label || "Último dia útil"
         : state.activeTab === "week"
-        ? "Janela móvel · 7 dias"
+        ? "Janela móvel · últimos 7 dias"
         : state.activeTab === "month"
-        ? "Janela móvel · 30 dias"
-        : "Janela móvel · 12 meses";
+        ? "Janela móvel · últimos 30 dias"
+        : "Retrospectiva · últimos 12 meses";
 
     els.briefingHeadline.textContent = briefing.headline || "Síntese indisponível";
 
@@ -192,89 +234,202 @@
       els.takeawaysList.appendChild(li);
     });
 
-    els.telemetryCount.textContent = `${items.length} notícias`;
+    els.telemetryCount.textContent = `${items.length} matérias`;
+    els.telemetryReadTime.textContent = `${estimateReadingMinutes(items, briefing)} min`;
   }
 
-  function buildNewsCard(item, cfg) {
-    const article = document.createElement("article");
-    article.className = "news-card";
+  function buildKickerRow(item) {
+    const row = document.createElement("div");
+    row.className = "story-kicker-line";
 
-    const topBlock = document.createElement("div");
+    const left = document.createElement("div");
+    left.className = "story-kicker-group";
 
-    const metaTop = document.createElement("div");
-    metaTop.className = "card-meta-top";
-
-    const badgeRow = document.createElement("div");
-    badgeRow.className = "badge-row";
-
-    const pillarBadge = document.createElement("span");
     const pillarSlug = PILLAR_LABELS[item.pillar] ? item.pillar : "seguros";
-    pillarBadge.className = `pillar-badge pillar-${pillarSlug}`;
-    pillarBadge.textContent = PILLAR_LABELS[pillarSlug];
-    badgeRow.appendChild(pillarBadge);
+    const desk = document.createElement("span");
+    desk.className = "story-desk";
+    desk.textContent = PILLAR_LABELS[pillarSlug];
+    left.appendChild(desk);
 
     const impactSlug = IMPACT_LABELS[item.impact_level] ? item.impact_level : "medio";
-    const impactBadge = document.createElement("span");
-    impactBadge.className = `impact-badge impact-${impactSlug}`;
-    impactBadge.textContent = IMPACT_LABELS[impactSlug];
-    badgeRow.appendChild(impactBadge);
+    const sep = document.createElement("span");
+    sep.className = "story-byline";
+    sep.textContent = "·";
+    left.appendChild(sep);
 
-    metaTop.appendChild(badgeRow);
+    const impact = document.createElement("span");
+    impact.className = `story-impact impact-${impactSlug}`;
+    impact.textContent = IMPACT_LABELS[impactSlug];
+    left.appendChild(impact);
 
-    const sourceDate = document.createElement("span");
-    sourceDate.className = "card-source-date";
-    sourceDate.textContent = `${item.source || "Fonte"} · ${formatDateShort(item.published_at)}`;
-    metaTop.appendChild(sourceDate);
+    row.appendChild(left);
 
-    topBlock.appendChild(metaTop);
+    const byline = document.createElement("span");
+    byline.className = "story-byline";
+    byline.textContent = `${item.source || "Fonte"} · ${formatDateShort(item.published_at)}`;
+    row.appendChild(byline);
 
+    return row;
+  }
+
+  function buildTitle(item) {
     const h3 = document.createElement("h3");
-    h3.className = "card-title";
+    h3.className = "story-title";
     if (isSafeHttpUrl(item.url)) {
-      const link = document.createElement("a");
-      link.className = "card-title-link";
-      link.href = item.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = item.title || "Sem título";
-
-      const arrow = document.createElement("span");
-      arrow.className = "external-arrow";
-      arrow.setAttribute("aria-hidden", "true");
-      arrow.textContent = "↗";
-      link.appendChild(arrow);
-
-      h3.appendChild(link);
+      const a = document.createElement("a");
+      a.href = item.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = item.title || "Sem título";
+      h3.appendChild(a);
     } else {
       h3.textContent = item.title || "Sem título";
     }
-    topBlock.appendChild(h3);
+    return h3;
+  }
 
-    const summary = document.createElement("p");
-    summary.className = "card-summary";
-    summary.textContent = item.summary || "";
-    topBlock.appendChild(summary);
+  function buildFactsBlock(item) {
+    if (!Array.isArray(item.key_facts) || item.key_facts.length === 0) {
+      return null;
+    }
+    const box = document.createElement("div");
+    box.className = "story-facts";
 
-    article.appendChild(topBlock);
+    const label = document.createElement("span");
+    label.className = "story-facts-label";
+    label.textContent = "Dados & Números";
+    box.appendChild(label);
 
+    const ul = document.createElement("ul");
+    item.key_facts.forEach(function (fact) {
+      const li = document.createElement("li");
+      li.textContent = fact;
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+    return box;
+  }
+
+  function buildAnalysisBlock(item, cfg) {
     const insightText = item[cfg.insightField] || item.sector_impact || item.highlight_reason;
-    if (insightText) {
-      const insight = document.createElement("div");
-      insight.className = "card-insight";
+    if (!insightText) return null;
 
-      const label = document.createElement("span");
-      label.className = "card-insight-label";
-      label.textContent = cfg.insightLabel;
+    const box = document.createElement("div");
+    box.className = "story-analysis";
 
-      const text = document.createElement("p");
-      text.className = "card-insight-text";
-      text.textContent = insightText;
+    const label = document.createElement("span");
+    label.className = "story-analysis-label";
+    label.textContent = cfg.insightLabel;
 
-      insight.appendChild(label);
-      insight.appendChild(text);
-      article.appendChild(insight);
+    const p = document.createElement("p");
+    p.className = "story-analysis-text";
+    p.textContent = insightText;
+
+    box.appendChild(label);
+    box.appendChild(p);
+    return box;
+  }
+
+  function buildStoryFooter(item, containerEl, hasBody) {
+    const footer = document.createElement("div");
+    footer.className = "story-footer";
+
+    if (isSafeHttpUrl(item.url)) {
+      const link = document.createElement("a");
+      link.className = "source-link";
+      link.href = item.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = `Fonte original: ${item.source || "Abrir"} ↗`;
+      footer.appendChild(link);
+    } else {
+      const span = document.createElement("span");
+      span.className = "story-byline";
+      span.textContent = item.source || "";
+      footer.appendChild(span);
     }
 
+    if (hasBody && !state.fullReadingMode) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "expand-btn";
+      btn.textContent = "Ler matéria completa";
+      btn.addEventListener("click", function () {
+        const expanded = containerEl.classList.toggle("is-expanded");
+        btn.textContent = expanded ? "Recolher texto" : "Ler matéria completa";
+      });
+      footer.appendChild(btn);
+    }
+
+    return footer;
+  }
+
+  function buildBodyDiv(item) {
+    const paragraphs = Array.isArray(item.body_paragraphs) ? item.body_paragraphs : [];
+    if (paragraphs.length === 0) return null;
+
+    const div = document.createElement("div");
+    div.className = "story-body";
+    paragraphs.forEach(function (text) {
+      const p = document.createElement("p");
+      p.textContent = text;
+      div.appendChild(p);
+    });
+    return div;
+  }
+
+  function buildLeadStory(item, cfg) {
+    const article = document.createElement("article");
+    article.className = "story-lead";
+
+    const mainCol = document.createElement("div");
+    mainCol.appendChild(buildKickerRow(item));
+    mainCol.appendChild(buildTitle(item));
+
+    const deck = document.createElement("p");
+    deck.className = "story-deck";
+    deck.textContent = item.summary || "";
+    mainCol.appendChild(deck);
+
+    const bodyDiv = buildBodyDiv(item);
+    if (bodyDiv) mainCol.appendChild(bodyDiv);
+
+    article.appendChild(mainCol);
+
+    const sideCol = document.createElement("aside");
+    sideCol.className = "story-lead-aside";
+    const facts = buildFactsBlock(item);
+    if (facts) sideCol.appendChild(facts);
+    const analysis = buildAnalysisBlock(item, cfg);
+    if (analysis) sideCol.appendChild(analysis);
+    sideCol.appendChild(buildStoryFooter(item, article, Boolean(bodyDiv || facts)));
+
+    article.appendChild(sideCol);
+    return article;
+  }
+
+  function buildStoryItem(item, cfg) {
+    const article = document.createElement("article");
+    article.className = "story-item";
+
+    article.appendChild(buildKickerRow(item));
+    article.appendChild(buildTitle(item));
+
+    const deck = document.createElement("p");
+    deck.className = "story-deck";
+    deck.textContent = item.summary || "";
+    article.appendChild(deck);
+
+    const bodyDiv = buildBodyDiv(item);
+    if (bodyDiv) article.appendChild(bodyDiv);
+
+    const facts = buildFactsBlock(item);
+    if (facts) article.appendChild(facts);
+
+    const analysis = buildAnalysisBlock(item, cfg);
+    if (analysis) article.appendChild(analysis);
+
+    article.appendChild(buildStoryFooter(item, article, Boolean(bodyDiv || facts)));
     return article;
   }
 
@@ -294,6 +449,8 @@
         const blob = [
           item.title,
           item.summary,
+          (item.body_paragraphs || []).join(" "),
+          (item.key_facts || []).join(" "),
           item.source,
           item.sector_impact,
           item.highlight_reason,
@@ -312,23 +469,31 @@
     els.sectionTitle.textContent = cfg.sectionTitle;
     els.resultsMeta.textContent =
       filtered.length === allItems.length
-        ? `${allItems.length} notícias`
-        : `${filtered.length} de ${allItems.length} notícias`;
+        ? `${allItems.length} reportagens`
+        : `${filtered.length} de ${allItems.length} reportagens`;
 
+    document.body.classList.toggle("is-compact", !state.fullReadingMode);
+
+    clearNode(els.leadStorySlot);
     clearNode(els.newsGrid);
+
     if (filtered.length === 0) {
       els.emptyState.hidden = false;
       els.emptyTitle.textContent =
         allItems.length === 0
-          ? "Ainda não há notícias registradas neste período."
-          : "Nenhuma notícia encontrada com os filtros atuais.";
+          ? "Ainda não há reportagens registradas neste período."
+          : "Nenhuma matéria encontrada com os filtros atuais.";
       return;
     }
 
     els.emptyState.hidden = true;
+
+    const leadItem = filtered[0];
+    els.leadStorySlot.appendChild(buildLeadStory(leadItem, cfg));
+
     const frag = document.createDocumentFragment();
-    filtered.forEach(function (item) {
-      frag.appendChild(buildNewsCard(item, cfg));
+    filtered.slice(1).forEach(function (item) {
+      frag.appendChild(buildStoryItem(item, cfg));
     });
     els.newsGrid.appendChild(frag);
   }
@@ -369,11 +534,11 @@
         const opt = document.createElement("option");
         opt.value = ed.file;
         const num = String(ed.edition_number || 1).padStart(2, "0");
-        opt.textContent = `#${num} · ${formatDateShort(ed.edition_date)}`;
+        opt.textContent = `Nº ${num} · ${formatDateShort(ed.edition_date)}`;
         els.editionSelect.appendChild(opt);
       });
     } catch {
-      // Optional archive index — fail silently
+      // Optional archive index
     }
   }
 
@@ -405,6 +570,13 @@
       state.highImpactOnly = !state.highImpactOnly;
       els.highImpactToggle.classList.toggle("is-active", state.highImpactOnly);
       els.highImpactToggle.setAttribute("aria-pressed", String(state.highImpactOnly));
+      renderNewsList();
+    });
+
+    els.readingModeToggle.addEventListener("click", function () {
+      state.fullReadingMode = !state.fullReadingMode;
+      els.readingModeToggle.classList.toggle("is-active", state.fullReadingMode);
+      els.readingModeToggle.setAttribute("aria-pressed", String(state.fullReadingMode));
       renderNewsList();
     });
 

@@ -26,6 +26,13 @@ from scripts.schema import (  # noqa: E402
 IMPACT_RANK = {"alto": 3, "medio": 2, "monitorar": 1}
 
 
+def _clean_str_list(values: Any) -> list[str] | None:
+    if not isinstance(values, list):
+        return None
+    cleaned = [str(v).strip() for v in values if isinstance(v, str) and v.strip()]
+    return cleaned or None
+
+
 def _resolve_item(
     entry: dict[str, Any],
     candidates_by_id: dict[str, dict[str, Any]],
@@ -48,6 +55,8 @@ def _resolve_item(
             "impact_level": entry.get("impact_level") or day_ref.get("impact_level") or "medio",
             "summary": entry.get("summary") or day_ref.get("summary") or base.get("snippet", ""),
         }
+        body_paragraphs = _clean_str_list(entry.get("body_paragraphs")) or day_ref.get("body_paragraphs")
+        key_facts = _clean_str_list(entry.get("key_facts")) or day_ref.get("key_facts")
     else:
         url = canonicalize_url(str(entry.get("url", "")))
         item_id = entry.get("id") or f"cur_{hashlib.sha1(url.encode('utf-8')).hexdigest()[:8]}"
@@ -61,6 +70,13 @@ def _resolve_item(
             "impact_level": entry.get("impact_level", "medio"),
             "summary": str(entry.get("summary", "")).strip(),
         }
+        body_paragraphs = _clean_str_list(entry.get("body_paragraphs"))
+        key_facts = _clean_str_list(entry.get("key_facts"))
+
+    if body_paragraphs:
+        item["body_paragraphs"] = body_paragraphs
+    if key_facts:
+        item["key_facts"] = key_facts
 
     if item["pillar"] not in VALID_PILLARS:
         item["pillar"] = "seguros"
@@ -144,7 +160,6 @@ def merge_edition(
     else:
         edition_number = prev_num + 1
 
-    # Resolve top_day first so promotions can inherit pillar/impact/summary by candidate_id
     top_day: list[dict[str, Any]] = []
     day_items_by_cid: dict[str, dict[str, Any]] = {}
     seen_day_urls: set[str] = set()
@@ -176,21 +191,21 @@ def merge_edition(
         previous=list(prev.get("top_week") or []),
         edition_dt_utc=edition_dt_utc,
         max_age_days=7,
-        max_items=10,
+        max_items=15,
     )
     top_month = _merge_rolling_section(
         promoted=_resolve_promotions("promote_to_month", "top_month"),
         previous=list(prev.get("top_month") or []),
         edition_dt_utc=edition_dt_utc,
         max_age_days=30,
-        max_items=10,
+        max_items=16,
     )
     top_year = _merge_rolling_section(
         promoted=_resolve_promotions("promote_to_year", "top_year"),
         previous=list(prev.get("top_year") or []),
         edition_dt_utc=edition_dt_utc,
         max_age_days=365,
-        max_items=12,
+        max_items=16,
     )
 
     def _pick_briefing(key: str) -> dict[str, Any]:
@@ -212,7 +227,7 @@ def merge_edition(
                 delta.get("window_label")
                 or archive.get("window_label")
                 or prev_meta.get("window_label")
-                or "Últimas 36 horas"
+                or "Últimas 48 horas"
             ),
             "sources_checked": int(
                 archive.get("sources_checked") or prev_meta.get("sources_checked") or 0
@@ -249,7 +264,6 @@ def write_edition_files(newsletter: dict[str, Any], site_data_dir: Path) -> Path
     latest_path.write_text(serialized, encoding="utf-8")
     snapshot_path.write_text(serialized, encoding="utf-8")
 
-    # Rebuild editions index from snapshots directory
     editions: list[dict[str, Any]] = []
     for file in sorted(editions_dir.glob("*.json"), reverse=True):
         try:

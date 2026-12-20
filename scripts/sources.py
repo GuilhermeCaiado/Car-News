@@ -19,27 +19,43 @@ SOURCES: list[dict] = [
         "name": "Sonho Seguro",
         "url": "https://www.sonhoseguro.com.br/feed/",
         "pillar": "seguros",
-        "weight": 1.35,
+        "weight": 1.40,
     },
     {
         "id": "revista-apolice",
         "name": "Revista Apólice",
         "url": "https://www.revistaapolice.com.br/feed/",
         "pillar": "seguros",
-        "weight": 1.30,
+        "weight": 1.35,
     },
     {
         "id": "cqcs",
         "name": "CQCS",
         "url": "https://cqcs.com.br/feed/",
         "pillar": "seguros",
-        "weight": 1.25,
+        "weight": 1.30,
+    },
+    {
+        "id": "revista-cobertura",
+        "name": "Revista Cobertura",
+        "url": "https://www.revistacobertura.com.br/feed/",
+        "pillar": "seguros",
+        "weight": 1.30,
     },
     {
         "id": "gn-susep-seguros",
         "name": "Google News · Seguros & SUSEP",
         "url": google_news_rss(
             'SUSEP OR CNseg OR "seguro auto" OR sinistralidade seguros Brasil'
+        ),
+        "pillar": "seguros",
+        "weight": 1.15,
+    },
+    {
+        "id": "gn-seguro-residencial-vida",
+        "name": "Google News · Seguro Residencial, Vida & Corretores",
+        "url": google_news_rss(
+            '("seguro residencial" OR "seguro de vida" OR "seguro fiança" OR "roubo e furto de veículos") seguradoras Brasil'
         ),
         "pillar": "seguros",
         "weight": 1.15,
@@ -61,6 +77,15 @@ SOURCES: list[dict] = [
             '"gestão de sinistros" OR "carro por assinatura" OR "gestão de frotas" OR BPO seguros Brasil'
         ),
         "pillar": "assistencias",
+        "weight": 1.20,
+    },
+    {
+        "id": "gn-mobilidade-eletrificados",
+        "name": "Google News · Mobilidade, Locadoras & Eletrificados",
+        "url": google_news_rss(
+            '("carros elétricos" OR "veículos híbridos" OR "aluguel de carros" OR "rastreamento veicular") (seguro OR frota OR manutenção) Brasil'
+        ),
+        "pillar": "assistencias",
         "weight": 1.15,
     },
     # --- Aftermarket & Vidros ---
@@ -68,7 +93,7 @@ SOURCES: list[dict] = [
         "id": "gn-vidros-aftermarket",
         "name": "Google News · Vidros & Aftermarket",
         "url": google_news_rss(
-            '"vidros automotivos" OR "aftermarket automotivo" OR "autopeças" Brasil'
+            '"vidros automotivos" OR "aftermarket automotivo" OR "autopeças" OR "para-brisa" Brasil'
         ),
         "pillar": "aftermarket",
         "weight": 1.35,
@@ -77,7 +102,16 @@ SOURCES: list[dict] = [
         "id": "gn-reparacao-oficinas",
         "name": "Google News · Reparação & Oficinas",
         "url": google_news_rss(
-            '"reparação automotiva" OR "oficinas credenciadas" OR "funilaria e pintura" seguradoras Brasil'
+            '"reparação automotiva" OR "oficinas credenciadas" OR "funilaria e pintura" OR "calibração ADAS" Brasil'
+        ),
+        "pillar": "aftermarket",
+        "weight": 1.25,
+    },
+    {
+        "id": "gn-montadoras-emplacamentos",
+        "name": "Google News · Montadoras, Fenabrave & Anfavea",
+        "url": google_news_rss(
+            '(Fenabrave OR Anfavea OR Sindipeças) (emplacamentos OR vendas OR autopeças OR pós-venda) Brasil'
         ),
         "pillar": "aftermarket",
         "weight": 1.20,
@@ -94,12 +128,12 @@ SOURCES: list[dict] = [
     },
     {
         "id": "gn-analytics-fraude",
-        "name": "Google News · Analytics & Fraude",
+        "name": "Google News · Analytics, Open Insurance & Fraude",
         "url": google_news_rss(
-            '(analytics OR dados OR "fraude em seguros" OR telemetria) seguradoras Brasil'
+            '(analytics OR "Open Insurance" OR "fraude em seguros" OR telemetria OR "vistoria digital") seguradoras Brasil'
         ),
         "pillar": "dados-ia",
-        "weight": 1.20,
+        "weight": 1.25,
     },
     # --- Players & Mercado ---
     {
@@ -121,10 +155,19 @@ SOURCES: list[dict] = [
         "weight": 1.35,
     },
     {
-        "id": "gn-players-seguro-mobilidade",
-        "name": "Google News · Players Seguros & Mobilidade",
+        "id": "gn-players-seguradoras",
+        "name": "Google News · Grandes Seguradoras",
         "url": google_news_rss(
-            '("Porto Seguro" OR "Bradesco Seguros" OR "Tokio Marine" OR Localiza) (assistência OR sinistros OR frotas OR autopeças) Brasil'
+            '("Porto Seguro" OR "Bradesco Seguros" OR "Tokio Marine" OR "Allianz Seguros" OR "Zurich Seguros" OR Mapfre) (auto OR assistência OR sinistros OR resultado) Brasil'
+        ),
+        "pillar": "players",
+        "weight": 1.20,
+    },
+    {
+        "id": "gn-players-frotas",
+        "name": "Google News · Locadoras & Frotas",
+        "url": google_news_rss(
+            '(Localiza OR Movida OR Unidas) (frota OR seminovos OR manutenção OR assinatura) Brasil'
         ),
         "pillar": "players",
         "weight": 1.15,
@@ -143,6 +186,8 @@ PILLAR_KEYWORDS: dict[str, tuple[str, ...]] = {
         "prêmio de seguro",
         "resseguro",
         "seguro residencial",
+        "roubo",
+        "furto",
     ),
     "assistencias": (
         "assistência 24",
@@ -155,6 +200,7 @@ PILLAR_KEYWORDS: dict[str, tuple[str, ...]] = {
         "gestão de frotas",
         "bpo",
         "sinistro",
+        "rastreamento",
     ),
     "aftermarket": (
         "vidro automotivo",
@@ -168,6 +214,9 @@ PILLAR_KEYWORDS: dict[str, tuple[str, ...]] = {
         "funilaria",
         "retrovisor",
         "adas",
+        "fenabrave",
+        "anfavea",
+        "sindipeças",
     ),
     "dados-ia": (
         "insurtech",
@@ -180,6 +229,7 @@ PILLAR_KEYWORDS: dict[str, tuple[str, ...]] = {
         "precificação",
         "automação",
         "open insurance",
+        "vistoria digital",
     ),
     "players": (
         "autoglass",
@@ -192,7 +242,11 @@ PILLAR_KEYWORDS: dict[str, tuple[str, ...]] = {
         "porto seguro",
         "tokio marine",
         "bradesco seguros",
+        "allianz",
+        "zurich",
+        "mapfre",
         "localiza",
         "movida",
+        "unidas",
     ),
 }

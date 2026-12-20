@@ -91,6 +91,19 @@ class TestSchema(unittest.TestCase):
         errors = validate_newsletter(payload)
         self.assertTrue(any("radar_alert" in e for e in errors))
 
+    def test_body_paragraphs_and_key_facts_validation(self):
+        payload = make_valid_newsletter()
+        payload["top_day"][0]["body_paragraphs"] = [
+            "Primeiro parágrafo detalhado da matéria.",
+            "Segundo parágrafo com contexto e números.",
+        ]
+        payload["top_day"][0]["key_facts"] = ["Alta de 21% em SP", "230 corretores"]
+        self.assertEqual(validate_newsletter(payload), [])
+
+        payload["top_day"][0]["body_paragraphs"] = []
+        errors = validate_newsletter(payload)
+        self.assertTrue(any("body_paragraphs" in e for e in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
