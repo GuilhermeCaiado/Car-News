@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Car News — Radar Diário de Mobilidade, Seguros, Assistências & Aftermarket Automotivo." />
+  <title>Car News — Radar Diário · Mobilidade, Seguros &amp; Aftermarket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("car-news-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand-group">
+        <a href="#topo" class="brand-wordmark" id="brandHomeLink">
+          <span class="brand-mark" aria-hidden="true">CN</span>
+          <span class="brand-text">
+            <span class="brand-name">Car News</span>
+            <span class="brand-tagline">Radar Diário · Mobilidade, Seguros &amp; Aftermarket</span>
+          </span>
+        </a>
+        <span class="edition-badge" id="editionBadge">Carregando edição…</span>
+      </div>
+
+      <div class="masthead-controls">
+        <label class="control-select-wrap" aria-label="Selecionar edição anterior">
+          <span class="sr-only">Edições anteriores</span>
+          <select id="editionSelect" class="control-select" title="Edições anteriores">
+            <option value="latest">Edição mais recente</option>
+          </select>
+        </label>
+
+        <label class="search-wrap" aria-label="Buscar notícias">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M9 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm4.5-1.5L17 17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="Buscar tema, empresa ou fonte…"
+            autocomplete="off"
+          />
+        </label>
+
+        <button
+          id="themeToggle"
+          class="icon-button"
+          type="button"
+          aria-label="Alternar tema claro e escuro"
+          title="Alternar tema claro e escuro"
+        >
+          <svg class="icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.6" />
+            <path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M16.5 12.2A6.5 6.5 0 0 1 7.8 3.5a6.5 6.5 0 1 0 8.7 8.7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo" class="container main-content">
+    <nav class="timeframe-nav" role="tablist" aria-label="Recorte temporal da newsletter">
+      <button class="timeframe-tab is-active" role="tab" aria-selected="true" data-tab="day" type="button">
+        <span>Último Dia</span>
+        <span class="tab-count" id="count-day">0</span>
+      </button>
+      <button class="timeframe-tab" role="tab" aria-selected="false" data-tab="week" type="button">
+        <span>Última Semana</span>
+        <span class="tab-count" id="count-week">0</span>
+      </button>
+      <button class="timeframe-tab" role="tab" aria-selected="false" data-tab="month" type="button">
+        <span>Último Mês</span>
+        <span class="tab-count" id="count-month">0</span>
+      </button>
+      <button class="timeframe-tab" role="tab" aria-selected="false" data-tab="year" type="button">
+        <span>Último Ano</span>
+        <span class="tab-count" id="count-year">0</span>
+      </button>
+    </nav>
+
+    <section class="briefing-hero" id="briefingHero" aria-live="polite">
+      <div class="briefing-main">
+        <div class="briefing-eyebrow-row">
+          <span class="briefing-eyebrow" id="briefingEyebrow">RESUMO EXECUTIVO · ÚLTIMO DIA</span>
+          <span class="briefing-window" id="briefingWindow"></span>
+        </div>
+        <h1 class="briefing-headline" id="briefingHeadline">Carregando síntese editorial…</h1>
+        <div class="briefing-paragraphs" id="briefingParagraphs"></div>
+        <div class="radar-alert" id="radarAlert" hidden>
+          <span class="radar-alert-label" id="radarAlertLabel"></span>
+          <p class="radar-alert-text" id="radarAlertText"></p>
+        </div>
+      </div>
+
+      <aside class="briefing-side">
+        <div class="takeaways-box">
+          <h2 class="takeaways-title">Pontos-Chave</h2>
+          <ol class="takeaways-list" id="takeawaysList"></ol>
+        </div>
+        <dl class="telemetry-grid" id="telemetryGrid">
+          <div class="telemetry-item">
+            <dt>Atualização</dt>
+            <dd id="telemetryUpdated">—</dd>
+          </div>
+          <div class="telemetry-item">
+            <dt>Fontes monitoradas</dt>
+            <dd id="telemetrySources">—</dd>
+          </div>
+          <div class="telemetry-item">
+            <dt>Itens no período</dt>
+            <dd id="telemetryCount">—</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="filter-bar" aria-label="Filtros editoriais">
+      <div class="pillar-chips" id="pillarChips" role="group" aria-label="Filtrar por pilar">
+        <button class="chip is-active" type="button" data-pillar="all">Todos</button>
+        <button class="chip" type="button" data-pillar="seguros">Seguros &amp; Regulação</button>
+        <button class="chip" type="button" data-pillar="assistencias">Assistências &amp; Mobilidade</button>
+        <button class="chip" type="button" data-pillar="aftermarket">Aftermarket &amp; Vidros</button>
+        <button class="chip" type="button" data-pillar="dados-ia">Dados, IA &amp; Insurtech</button>
+        <button class="chip" type="button" data-pillar="players">Players &amp; Mercado</button>
+      </div>
+
+      <div class="filter-actions">
+        <button class="toggle-chip" id="highImpactToggle" type="button" aria-pressed="false">
+          <span class="toggle-dot" aria-hidden="true"></span>
+          <span>Apenas Alto Impacto</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="news-section" aria-label="Notícias selecionadas">
+      <div class="section-header">
+        <h2 class="section-title" id="sectionTitle">Melhores do Último Dia</h2>
+        <span class="section-meta" id="resultsMeta"></span>
+      </div>
+
+      <div class="news-grid" id="newsGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <p class="empty-title" id="emptyTitle">Nenhuma notícia encontrada com os filtros atuais.</p>
+        <button class="reset-button" id="resetFiltersBtn" type="button">Limpar filtros</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <strong>Car News</strong> · Curadoria editorial diária de mobilidade, seguros, assistências e aftermarket automotivo.
+      </p>
+      <p class="footer-note">Atualizado em dias úteis às 07:00 BRT · Links direcionam às fontes originais.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
