@@ -3,25 +3,26 @@
     "brand": "Car News",
     "edition_date": "2026-12-21",
     "edition_number": 2,
-    "generated_at": "2026-12-21T10:58:47-03:00",
+    "generated_at": "2026-12-21T16:46:49-03:00",
     "window_label": "Sexta a segunda (último dia útil + fim de semana)",
     "sources_checked": 18,
-    "sources_failed": 2
+    "sources_failed": 1
   },
   "daily_briefing": {
-    "headline": "Reforma Tributária e novas exigências da SUSEP mobilizam seguradoras e corretoras no Brasil",
+    "headline": "Regulamentação aperta cerco a irregularidades e seguradoras reforçam operação de verão",
     "summary_paragraphs": [
-      "O mercado segurador brasileiro inicia a semana com forte movimentação regulatória e fiscal, destacando-se a adequação à Resolução 496/26 do CNSP e os impactos da Reforma Tributária nas operações das corretoras de seguros. A Susep também emitiu novas diretrizes vedando reajustes unilaterais em decorrência da transição tributária, garantindo segurança jurídica aos segurados.",
-      "No campo corporativo, a Allianz Seguros celebrou a marca histórica de quatro milhões de clientes no país, enquanto a Allianz Trade firmou acordo para integrar suas operações brasileiras à plataforma da Solunion. Paralelamente, dados da Creditas Seguros apontam queda no preço médio do seguro auto para o perfil masculino em novembro."
+      "O Conselho Nacional de Seguros Privados (CNSP) e a Superintendência de Seguros Privados (Susep) intensificaram o arcabouço sancionador e de conformidade do setor, estabelecendo penalidades de até R$ 500 mil para o exercício da corretagem sem autorização legal e detalhando vinte cenários de alto risco para prevenção à lavagem de dinheiro. As novas diretrizes entram em vigor a partir de janeiro de 2027 e coincidem com o término da contagem regressiva para a implementação da Resolução CNSP 496/26, que reorganiza integralmente os contratos de seguros de danos.",
+      "No campo operacional e de mercado, as seguradoras antecipam uma forte escalada na sinistralidade e no uso de assistências 24 horas no pico de final de ano. A Zurich Seguros colocou em campo mais de 750 técnicos para absorver uma alta prevista de 20% nos acionamentos automotivos, enquanto levantamento da Creditas Seguros apontou deflação de 12,19% no valor do seguro auto para condutores masculinos em novembro, invertendo temporariamente o equilíbrio de custos em relação ao público feminino."
     ],
     "key_takeaways": [
-      "Faltam nove dias úteis para a adaptação obrigatória das seguradoras às regras da Resolução 496/26 do CNSP.",
-      "A Susep proibiu o reajuste unilateral de contratos vigentes devido à mudança tributária do consumo.",
-      "A Allianz Seguros alcançou a marca de quatro milhões de clientes no Brasil ao longo de 2026."
+      "O CNSP fixou multas que chegam a R$ 500 mil para pessoas jurídicas que operarem corretagem de seguros sem o devido credenciamento, com vigência em 1º de janeiro de 2027.",
+      "Seguradoras de danos têm menos de dez dias úteis para concluir a adequação de rotinas e apólices às exigências da Resolução CNSP 496/26, válida a partir de 5 de janeiro de 2027.",
+      "A Zurich Seguros ativou o Plano Integrado de Verão prevendo acréscimo de 20% em reboques e socorros veiculares entre dezembro de 2026 e janeiro de 2027.",
+      "Estudo da Creditas revelou queda média de 12,19% no seguro auto para homens nas 11 maiores capitais, tornando as cotações masculinas R$ 149,41 mais baratas que as femininas em novembro."
     ],
     "radar_alert": {
-      "label": "ATENÇÃO REGULATÓRIA",
-      "text": "Corretoras e seguradoras enfrentam prazos cruciais para adequação fiscal e normativa com o encerramento do ano de 2026 e a proximidade de 2027."
+      "label": "CONFORMIDADE E SANÇÕES",
+      "text": "A combinação da Resolução CNSP 498/2026, com multas pesadas sobre intermediação irregular e atrasos de repasses, e a lista de 20 situações de risco em PLD/FTP da Susep impõe revisão imediata nos fluxos de auditoria, pagamento e cadastro de parceiros comerciais."
     }
   },
   "weekly_briefing": {
@@ -79,310 +80,287 @@
   },
   "top_day": [
     {
-      "id": "c10_36d173",
-      "title": "Reforma Tributária: corretores podem pagar mais impostos que intermediários de planos de saúde?",
+      "id": "c10_7b632f",
+      "title": "Susep divulga lista de operações e situações de maior risco em PLD/FTP",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/reforma-tributaria-corretores-podem-pagar-mais-impostos-que-intermediarios-de-planos-de-saude",
-      "published_at": "2026-12-21T10:27:42-03:00",
+      "url": "https://cqcs.com.br/noticia/susep-divulga-lista-de-operacoes-e-situacoes-de-maior-risco-em-pld-ftp",
+      "published_at": "2026-12-21T14:16:47-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Reforma Tributária levanta debates sobre divergências na tributação entre corretores de seguros e intermediários de planos de saúde. O setor de seguros integra o regime financeiro geral.",
+      "summary": "A Susep publicou uma relação com vinte situações com indícios de lavagem de dinheiro no mercado segurador. O catálogo estabelece os parâmetros para adoção de diligência reforçada sob a Resolução 99/2026.",
       "body_paragraphs": [
-        "Conforme a Lei Complementar nº 214/2025, a corretagem de seguros seguirá a mesma alíquota aplicável aos serviços de seguros. Em contrapartida, intermediários de planos de saúde beneficiam-se de redução de 60% nas alíquotas de IBS e CBS.",
-        "Especialistas apontam que a assimetria tributária pode exigir estratégias diferenciadas de estruturação de negócios para os profissionais do ecossistema de distribuição."
+        "No âmbito das ações de combate à lavagem de dinheiro, ao financiamento do terrorismo e à proliferação de armas de destruição em massa (PLD/FTP), a Superintendência de Seguros Privados divulgou a tipificação oficial de operações consideradas de alto risco. A medida cumpre o previsto no artigo 51 da Resolução Susep nº 99/2026, orientando seguradoras, entidades abertas de previdência e corretoras sobre como tratar discrepâncias patrimoniais.",
+        "O documento lista vinte hipóteses objetivas que obrigam as instituições fiscalizadas a empregar procedimentos de diligência reforçada. Constam no rol casos de contratação e movimentação manifestamente incompatíveis com o perfil econômico e a capacidade declarada do cliente, além de liquidações financeiras efetuadas por terceiros sem relação contratual clara com a apólice."
       ],
       "key_facts": [
-        "Corretagem de seguros enquadrada no regime financeiro",
-        "Intermediação de saúde com redução de 60% nas alíquotas de IBS e CBS"
+        "Publicação reúne 20 cenários formais de alto risco sob a Resolução Susep nº 99/2026.",
+        "Diligência reforçada obrigatória para movimentações financeiras desconectadas da renda declarada.",
+        "Incidência direta sobre controles de pagamento e identificação de beneficiários finais."
       ],
-      "sector_impact": "Alerta estratégico sobre a competitividade das corretoras de seguros frente a outros segmentos de intermediação no novo cenário fiscal."
+      "sector_impact": "Obriga áreas de compliance e risco a atualizarem motores de monitoramento transacional para barrar fluxos suspeitos em emissões de vida individual, previdência e grandes riscos patrimoniais."
     },
     {
-      "id": "c2_5455a7",
-      "title": "SGCOR se antecipa às mudanças fiscais nas corretoras",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/sgcor-se-antecipa-as-mudancas-fiscais-nas-corretoras",
-      "published_at": "2026-12-21T09:20:00-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A SGCOR Tecnologia integrou a emissão de NFS-e ao Sistema Nacional por meio de API para atender às exigências fiscais de 2027. A mudança decorrente da Reforma Tributária exigirá notas individualizadas por apólice em diversas operações.",
-      "body_paragraphs": [
-        "Tradicionalmente estruturadas para emitir uma única nota fiscal mensal agregando as comissões de cada seguradora, as corretoras precisarão se reorganizar administrativamente e contábilmente com o novo modelo tributário. A alteração tende a ampliar expressivamente o volume de emissões documentais.",
-        "Para mitigar impactos operacionais, a tecnologia de gestão integrou-se diretamente ao padrão nacional via interface de programação de aplicações, antecipando as necessidades de adaptação dos corretores."
-      ],
-      "key_facts": [
-        "Migração para emissão de notas individualizadas por apólice a partir de 2027",
-        "Integração via API ao Sistema Nacional de NFS-e"
-      ],
-      "sector_impact": "Impacto direto na automação e rotina administrativa das corretoras de seguros frente às novas obrigações fiscais da Reforma Tributária."
-    },
-    {
-      "id": "c7_b0f774",
-      "title": "Susep veda reajuste unilateral por mudança tributária",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/susep-veda-reajuste-unilateral-por-mudanca-tributaria",
-      "published_at": "2026-12-21T09:04:00-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A Susep vedou a alteração unilateral das condições econômicas de contratos vigentes em razão da Reforma Tributária. A orientação disciplina a transição para o novo regime de IBS e CBS.",
-      "body_paragraphs": [
-        "O posicionamento regulatório detalha os efeitos da substituição de tributos como PIS, Cofins e IOF sobre contratos celebrados até dezembro de 2026 com parcelas vincendas em 2027. O órgão regulador ressalva apenas hipóteses de previsão contratual válida.",
-        "A manifestação complementa os trabalhos do Grupo de Trabalho instituído pela Portaria Susep nº 8.587 para monitorar a transição fiscal no setor."
-      ],
-      "key_facts": [
-        "Proibição de reajuste unilateral por mudança tributária sem previsão contratual válida",
-        "Acompanhamento da transição para o novo regime de CBS e IBS"
-      ],
-      "sector_impact": "Protege segurados contra repasses automáticos de carga tributária e exige conformidade rigorosa das companhias na gestão de carteiras vigentes."
-    },
-    {
-      "id": "c11_1d0daf",
-      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
+      "id": "c2_e109db",
+      "title": "Zurich prevê alta de até 20% nos acionamentos de assistência e reforça operação de verão",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
-      "published_at": "2026-12-21T08:45:13-03:00",
-      "pillar": "players",
+      "url": "https://cqcs.com.br/noticia/zurich-preve-alta-de-ate-20-nos-acionamentos-de-assistencia-e-reforca-operacao-de-verao",
+      "published_at": "2026-12-21T13:50:06-03:00",
+      "pillar": "assistencias",
       "impact_level": "alto",
-      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion. A transição consolida uma plataforma regional unificada em 16 mercados na América Latina.",
+      "summary": "A Zurich Seguros estruturou o Plano Integrado de Verão esperando salto de 20% nas chamadas de socorro automotivo. A ação envolve mais de 750 colaboradores dedicados e 19 mil prestadores parceiros.",
       "body_paragraphs": [
-        "A Solunion é uma joint venture de seguro de crédito e garantia detida igualitariamente com a Mapfre. O contrato de compra e venda de ações foi assinado e aguarda aprovações regulatórias e concorrenciais, com conclusão prevista para o final de 2027.",
-        "O movimento unifica a presença da marca na região, uma vez que o Brasil representava uma operação isolada estruturalmente."
+        "A Zurich Seguros projetou uma expansão de 20% nos atendimentos de assistência veicular e de 10% nos serviços residenciais ao longo do verão 2026/2027. Para suportar a concentração sazonal de viagens rodoviárias e intempéries climáticas, a companhia iniciou em 14 de dezembro a execução do Plano Integrado de Verão (PIV), mantendo prontidão estendida até 16 de janeiro de 2027 com um contingente de 750 profissionais.",
+        "O dimensionamento operacional ampliou a capacidade de atendimento em 20% no modal auto e 15% na carteira residencial, apoiando-se em uma malha nacional composta por mais de 19 mil parceiros credenciados. Historicamente, os dias compreendidos entre o Natal e o Ano-Novo concentram a maior densidade de acionamentos, com predominância para reboques de veículos avariados, socorros mecânicos emergenciais e consertos elétricos e hidráulicos."
       ],
       "key_facts": [
-        "Integração das operações brasileiras da Allianz Trade à Solunion",
-        "Joint venture com participação igualitária da Mapfre",
-        "Previsão de conclusão da transação até o final de 2027"
+        "Previsão de crescimento de 20% nos acionamentos de socorro automotivo e 10% no residencial.",
+        "Operação mobiliza mais de 750 profissionais e rede de 19 mil prestadores de 14 de dezembro a 16 de janeiro de 2027.",
+        "Capacidade operacional reforçada em 20% para a frota segurada e 15% para residências."
       ],
-      "sector_impact": "Movimentação corporativa de grande porte que redefine o mercado de seguro de crédito e garantia na América Latina."
+      "sector_impact": "Demonstra o estresse operacional sobre as redes credenciadas de guinchos e técnicos de campo nas semanas de pico, demandando coordenação logística fina para conter o tempo médio de atendimento (TMA)."
     },
     {
-      "id": "c3_652e43",
+      "id": "c3_a291f4",
+      "title": "CNSP fixa multa de até R$ 500 mil para corretagem sem registro a partir de 2027",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/cnsp-fixa-multa-de-ate-r-500-mil-para-corretagem-sem-registro-a-partir-de-2027",
+      "published_at": "2026-12-21T13:25:35-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "O CNSP estabeleceu multas administrativas de até R$ 500 mil para a prática de corretagem sem registro prévio na Susep. A penalidade faz parte da Resolução 498, que entra em vigor em janeiro de 2027.",
+      "body_paragraphs": [
+        "O Conselho Nacional de Seguros Privados publicou a Resolução nº 498, de 13 de novembro de 2026, instituindo o novo regime administrativo sancionador para os mercados supervisionados pela Superintendência de Seguros Privados (Susep). A nova regulamentação substitui formalmente a Resolução CNSP nº 393/2020 e regulamenta os dispositivos introduzidos pela Lei Complementar nº 213/2025 no Decreto-Lei nº 73/1966.",
+        "Para a intermediação de seguros, a norma tipificou sanções pecuniárias severas para agentes não autorizados. A punição máxima prevista atinge quem exercer a atividade sem registro, credenciamento ou autorização cabível, alcançando R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica. Irregularidades no repasse financeiro de prêmios à seguradora ou atrasos na prestação de contas acarretarão multas de R$ 100 mil para profissionais individuais e R$ 300 mil para corretoras constituídas como pessoas jurídicas."
+      ],
+      "key_facts": [
+        "Multa de R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica operando sem registro da Susep.",
+        "Penalidade de R$ 100 mil (PF) e R$ 300 mil (PJ) para falta ou atraso no repasse de prêmios às seguradoras.",
+        "Vigência estabelecida para 1º de janeiro de 2027, substituindo a Resolução CNSP nº 393/2020."
+      ],
+      "sector_impact": "Reduz drasticamente a tolerância a intermediários informais e associações irregulares de proteção veicular, forçando seguradoras e plataformas a blindarem seus canais de distribuição com checagens cadastrais automatizadas."
+    },
+    {
+      "id": "c4_652e43",
       "title": "Seguros de danos: seguradoras têm nove dias para adaptação às novas regras",
       "source": "CQCS",
       "url": "https://cqcs.com.br/noticia/seguros-de-danos-seguradoras-tem-nove-dias-para-adaptacao-as-novas-regras",
       "published_at": "2026-12-21T08:44:31-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "Restam apenas nove dias úteis para a adaptação total das seguradoras à Resolução 496/26 do CNSP. A norma regulamenta a Lei do Contrato de Seguro e passa a valer em 5 de janeiro de 2027.",
+      "summary": "O mercado segurador entra na reta final de adequação à Resolução CNSP 496/26 para seguros de danos. As novas regras tornam-se compulsórias a partir de 5 de janeiro de 2027.",
       "body_paragraphs": [
-        "Publicada originalmente em agosto, a resolução estabelece novas exigências de transparência e segurança jurídica para contratos de seguros de danos celebrados ou renovados. Corretores de seguros também devem revisar fluxos de atendimento e acompanhamento de sinistros.",
-        "A medida consolida as diretrizes da Lei 15.040/24, impondo um rito rigoroso para elaboração, comercialização e execução dos produtos comercializados no mercado brasileiro."
+        "Com a abertura das atividades no dia 21 de dezembro, restam apenas nove dias úteis para que seguradoras e corretoras finalizem os ajustes operacionais e jurídicos determinados pela Resolução 496/26 do CNSP. O normativo estabelece os parâmetros de cumprimento da Lei 15.040/24, conhecida como a nova Lei do Contrato de Seguro, incidindo sobre todas as apólices de ramos elementares e seguros patrimoniais contratadas ou renovadas a partir de 5 de janeiro de 2027.",
+        "A legislação impõe requisitos estritos de clareza contratual, reforçando a governança em processos de cotação, regulação e liquidação de sinistros. As companhias foram compelidas a reformular cláusulas de exclusão, limites indenizatórios e procedimentos de atendimento ao segurado, exigindo que redes de distribuição e corretores recalibrem seus protocolos de suporte consultivo."
       ],
       "key_facts": [
-        "Obrigação a partir de 5 de janeiro de 2027",
-        "Aplica-se aos contratos de seguros de danos celebrados ou renovados"
+        "Prazo final de nove dias úteis contados a partir de 21 de dezembro de 2026.",
+        "Exigência compulsória válida para apólices emitidas ou renovadas desde 5 de janeiro de 2027.",
+        "Regulamentação direta da Lei Federal 15.040/24 (Lei do Contrato de Seguro)."
       ],
-      "sector_impact": "Exige revisão imediata de processos operacionais e contratuais pelas seguradoras e intermediários para evitar riscos de não conformidade."
+      "sector_impact": "Exige revisão imediata de redação de cláusulas e sistemas emissores, com impacto direto no fluxo de liquidação de sinistros de automóvel, frotas e patrimoniais."
     },
     {
-      "id": "c16_37fb83",
-      "title": "Guerra cibernética chega ao mercado de seguros no Brasil, alerta fundador do CQCS",
+      "id": "c7_7430da",
+      "title": "Bradsaúde anuncia Ivan Gontijo como Presidente do Conselho de Administração",
       "source": "CQCS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkVVdllrOVdyejAzMzBqSS01c2szTGRydUtjd1pPQlo5VDBmTEhfMXdNbjVPbENNVDE2bWx2aTMtbF9hZnI0am05ZlFiVmdSWkRwLVFwdGlhenZuSUU4eVJZWjF6SE04SW5iblhPcTIwVU1Yd2s3MXZ4MkxBSERtMGN1NnpzQjZOWWFVZjFtUGFzbFNJLWxCM1M2eVBBcUY0REJ0U0pSZ2ZzYVhtLVE?oc=5",
-      "published_at": "2026-12-18T13:54:09-03:00",
+      "url": "https://cqcs.com.br/noticia/bradsaude-anuncia-ivan-gontijo-como-presidente-do-conselho-de-administracao",
+      "published_at": "2026-12-21T16:34:54-03:00",
+      "pillar": "players",
+      "impact_level": "medio",
+      "summary": "Ivan Gontijo foi anunciado como o novo Presidente do Conselho de Administração da Bradsaúde. Ele assume o colegiado em virtude da ida de Luiz Carlos Trabuco Cappi para o Ministério da Fazenda.",
+      "body_paragraphs": [
+        "A Bradsaúde (B3: SAUD3) comunicou aos acionistas mudanças estratégicas na liderança de seu Conselho de Administração. Ivan Gontijo, que ocupava a vice-presidência do órgão colegiado, assume a presidência executiva em substituição a Luiz Carlos Trabuco Cappi. O antigo presidente deixa o grupo corporativo para comandar o Ministério da Fazenda a partir de 2027.",
+        "Gontijo possui uma carreira de mais de quatro décadas na Organização Bradesco, tendo ingressado na divisão seguradora em 1985 e presidido o Grupo Bradesco Seguros entre 2021 e o início de 2026. A composição do colegiado traz ainda Mauricio Minas como novo vice-presidente, executivo que compõe a cúpula do banco desde 2009 e ingressou no conselho em 2018."
+      ],
+      "key_facts": [
+        "Ivan Gontijo ascende à presidência do Conselho de Administração da Bradsaúde.",
+        "Luiz Carlos Trabuco Cappi renuncia ao conselho corporativo para assumir a Fazenda em 2027.",
+        "Mauricio Minas, executivo histórico de tecnologia e negócios do Bradesco, assume a vice-presidência."
+      ],
+      "sector_impact": "Assegura estabilidade institucional e foco técnico na gestão da maior operadora de saúde suplementar do grupo, com forte interlocução regulatória perante as autoridades governamentais."
+    },
+    {
+      "id": "c9_ce5563",
+      "title": "Inteligência Artificial supera mudanças climáticas e lidera ranking de riscos globais, aponta AXA no Brasil",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/inteligencia-artificial-supera-mudancas-climaticas-e-lidera-ranking-de-riscos-globais-aponta-axa-no-brasil",
+      "published_at": "2026-12-21T14:24:31-03:00",
       "pillar": "dados-ia",
-      "impact_level": "alto",
-      "summary": "O fundador do CQCS alertou para a chegada definitiva da guerra cibernética ao mercado de seguros no Brasil. O cenário exige maior robustez na subscrição de riscos digitais.",
+      "impact_level": "medio",
+      "summary": "Riscos associados à Inteligência Artificial e Big Data superaram o clima no ranking global da AXA. É a primeira vez em 13 anos que as ameaças tecnológicas assumem a dianteira da pesquisa.",
       "body_paragraphs": [
-        "A crescente sofisticação de ataques virtuais contra corporações eleva a exposição a sinistros de grande magnitude, transformando o seguro cibernético em uma linha crítica de proteção.",
-        "As seguradoras precisam capacitar subscritores e utilizar análises avançadas de dados para mensurar vulnerabilidades em tempo real."
+        "Resultados do estudo Future Risks Report 2026, produzido pela seguradora francesa AXA em conjunto com o instituto de pesquisas Ipsos, revelaram uma alteração estrutural nas prioridades globais de subscrição. Os perigos decorrentes do avanço descontrolado da Inteligência Artificial e da utilização massiva de Big Data superaram os impactos das mudanças climáticas, assumindo o primeiro lugar nas preocupações dos analistas de risco.",
+        "O levantamento internacional entrevistou mais de 28 mil participantes, englobando gestores especializados e o público em geral em dezenove países, inclusive no Brasil. Dentre os dados em destaque, 85% dos pesquisados ressaltaram existir um fosso preocupante entre a consciência do perigo trazido pelos sistemas autônomos e o real preparo corporativo para conter ataques cibernéticos ou mitigar danos sistêmicos."
       ],
       "key_facts": [
-        "Alerta sobre expansão de riscos cibernéticos no setor de seguros brasileiro"
+        "IA e Big Data assumem a liderança de riscos globais pela primeira vez em 13 anos de estudo.",
+        "Future Risks Report 2026 consultou mais de 28 mil pessoas em 19 países, incluindo o Brasil.",
+        "85% dos entrevistados afirmam que as organizações não estão preparadas para lidar com os riscos da tecnologia."
       ],
-      "sector_impact": "Alerta estratégico para o desenvolvimento de produtos de cyber risk e reforço de cibersegurança nas operações das companhias."
+      "sector_impact": "Impulsiona a estruturação de seguros cibernéticos mais robustos e evidencia o desafio das seguradoras em modelar o risco operacional trazido pelo uso interno de IA generativa em sinistros."
     },
     {
-      "id": "c15_311d6c",
-      "title": "Sindipeças defende barreiras a veículos e peças da China",
-      "source": "AutoData Editora",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjhTRVpjN05tRm5zcHh0RnRIR19xZnVrNkMzdFVldlNYN1N1cnRsajVMVm40b09XYVpIVjkxS2dpa28yMWU4dUJOQmdVbldzdjJWRloxNktQNDlMNFZqWE9Kd2duT3pGdXBlUTlPMmZQQkpnbTE4TG9zVTllOXNDeVRmZ1dPelpwUzM4N1VVVXpYdFNsNE56RlZveVZjSjJnVDlGY1JYdkp5MGFtX3puOG1n?oc=5",
-      "published_at": "2026-12-17T14:00:00-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "alto",
-      "summary": "O Sindipeças defendeu a imposição de barreiras e medidas de proteção contra a importação de veículos e autopeças originários da China.",
-      "body_paragraphs": [
-        "A entidade argumenta que a entrada massiva de produtos asiáticos pressiona a competitividade da indústria nacional instalada e requer salvaguardas comerciais.",
-        "O tema mobiliza debates industriais e governamentais sobre políticas tarifárias e proteção ao parque fabril local."
-      ],
-      "key_facts": [
-        "Sindipeças cobra barreiras a peças e veículos chineses"
-      ],
-      "sector_impact": "Impacto direto na cadeia de suprimentos de reposição, custos de peças e prazos de reparação para o mercado segurador."
-    },
-    {
-      "id": "c6_28f1b1",
-      "title": "Capitalização arrecada R$ 26,24 bilhões até outubro",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/capitalizacao-arrecada-r-2624-bilhoes-ate-outubro",
-      "published_at": "2026-12-21T10:30:12-03:00",
+      "id": "c1_edeaed",
+      "title": "Zurich entra nos últimos dias da Vida Premia para o seguro Vida PME",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/zurich-entra-nos-ultimos-dias-da-vida-premia-para-o-seguro-vida-pme",
+      "published_at": "2026-12-21T14:17:44-03:00",
       "pillar": "seguros",
       "impact_level": "medio",
-      "summary": "O mercado de Capitalização arrecadou R$ 26,24 bilhões entre janeiro e outubro de 2026, impulsionado por altas nas modalidades Instrumento de Garantia e Incentivo.",
+      "summary": "A Zurich Seguros encerra nos próximos dias a campanha Vida Premia para o segmento PME. A estratégia paga até 200% de agenciamento e amplia limites para até R$ 2,5 milhões.",
       "body_paragraphs": [
-        "Dados da Susep analisados pela FenaCap mostram que o Instrumento de Garantia somou R$ 3,71 bilhões, com alta de 11,35% sobre 2025. O produto assegura contratos públicos, privados e locações imobiliárias.",
-        "A modalidade Incentivo atingiu R$ 1,11 bilhão, registrando crescimento de 10,80% para campanhas promocionais e ações corporativas de fidelização."
+        "Os corretores de seguros parceiros da Zurich têm até o dia 30 de dezembro de 2026 para registrar propostas na campanha promocional Vida Premia, voltada ao produto Zurich Vida Empresa PME. O plano prevê bonificações de agenciamento escalonadas: contratos de até R$ 1 mil pagam 100%, apólices de R$ 1 mil a R$ 5 mil alcançam 150% e emissões acima de R$ 5 mil garantem comissão extraordinária de 200%.",
+        "A aceleração comercial reflete a reestruturação dos parâmetros de aceitação realizada pela companhia em novembro. O limite de idade para admissão em apólices coletivas com mais de 25 segurados foi estendido de 75 para 80 anos. Paralelamente, o teto de capital segurado passou a atingir R$ 2,5 milhões em grupos corporativos entre 251 e 1.000 vidas, facilitando a portabilidade de contratos oriundos de concorrentes."
       ],
       "key_facts": [
-        "R$ 26,24 bilhões arrecadados até outubro de 2026",
-        "Alta de 11,35% na modalidade Instrumento de Garantia",
-        "Crescimento de 10,80% na modalidade Incentivo"
+        "Campanha nacional encerra-se em 30 de dezembro com agenciamento de até 200%.",
+        "Idade máxima de entrada elevada de 75 para 80 anos em apólices a partir de 25 vidas.",
+        "Capital segurado máximo fixado em R$ 2,5 milhões para grupos entre 251 e 1.000 vidas."
       ],
-      "sector_impact": "Evidencia a relevância dos títulos de capitalização como ferramentas financeiras e de garantia corporativa."
+      "sector_impact": "Estimula o canal corretor a fechar contratos corporativos na virada de ano fiscal, ampliando o apetite da seguradora em grupos corporativos médios historicamente restritos por travas atuariais de idade."
     },
     {
-      "id": "c5_07e65a",
+      "id": "c5_d484e1",
+      "title": "Seguro auto fica 12,19% mais barato para homens e inverte diferença com mulheres",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-auto-fica-1219-mais-barato-para-homens-e-inverte-diferenca-com-mulheres",
+      "published_at": "2026-12-21T13:26:37-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "O custo médio do seguro de automóvel para homens caiu 12,19% em novembro e ficou abaixo da média feminina. Os dados decorrem de índice apurado pela Creditas Seguros nas principais praças do país.",
+      "body_paragraphs": [
+        "Um estudo de preços conduzido pela Creditas Seguros apontou que as apólices dos dez veículos mais comercializados no Brasil apresentaram recuo de 12,19% para o segmento masculino em novembro de 2026. A tarifa média para homens baixou de R$ 2.078,02 no mês de outubro para R$ 1.824,75. Entre as mulheres, as cotações registraram relativa estabilidade, oscilando 0,25% para cima, de R$ 1.969,32 para R$ 1.974,16.",
+        "Com o descolamento nas tabelas tarifárias das seguradoras, o prêmio médio masculino fechou o mês R$ 149,41 mais em conta que o feminino. O resultado subverte o quadro registrado em outubro, quando os condutores homens desembolsavam em média R$ 108,70 a mais que as motoristas. O levantamento estatístico compila dados de cotações nas onze capitais com maior peso automotivo segundo o ranking da Fenabrave."
+      ],
+      "key_facts": [
+        "Deflação de 12,19% nas apólices masculinas dos dez veículos mais vendidos em novembro.",
+        "Preço médio masculino caiu para R$ 1.824,75, ante R$ 1.974,16 do perfil feminino.",
+        "Diferença favorável aos homens chegou a R$ 149,41, invertendo a defasagem anterior de R$ 108,70."
+      ],
+      "sector_impact": "Sinaliza reprecificação agressiva e concorrência acirrada nas faixas de entrada de seguro auto, com modelos atuariais recalibrando volatilidades regionais de sinistro e roubo."
+    },
+    {
+      "id": "c6_07e65a",
       "title": "Retrospectiva 2026: Allianz chega a 4 milhões de clientes e avança em negócios, inovação e relacionamento",
       "source": "Revista Cobertura",
       "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/retrospectiva-2026-allianz-chega-a-4-milhoes-de-clientes-e-avanca-em-negocios-inovacao-e-relacionamento",
       "published_at": "2026-12-21T10:22:09-03:00",
-      "pillar": "seguros",
+      "pillar": "players",
       "impact_level": "medio",
-      "summary": "A Allianz Seguros atingiu a marca de quatro milhões de clientes no Brasil em 2026. O resultado reflete investimentos contínuos em tecnologia e o fortalecimento comercial com corretores.",
+      "summary": "A Allianz Seguros superou a marca de quatro milhões de segurados em território brasileiro no encerramento de 2026. A seguradora destacou expansão comercial em diferentes linhas e aportes de tecnologia.",
       "body_paragraphs": [
-        "O marco histórico consolida a estratégia de expansão da companhia no mercado brasileiro, marcada por lançamentos em diferentes ramos de seguros e ampliação do acesso à proteção. A gestão destacou a consistência na parceria com a rede de corretores.",
-        "A empresa estruturou avanços em sua jornada de transformação digital e relacionamento ao longo dos últimos doze meses."
+        "No fechamento das demonstrações e balanços de 2026, a Allianz Seguros anunciou ter atingido a carteira de quatro milhões de segurados ativos no país. A fabricante e distribuidora de proteção patrimonial atribuiu o desempenho à renovação do portfólio de ramos elementares e à ampliação dos programas de proximidade técnica e capacitação desenvolvidos junto à rede de corretoras.",
+        "Em pronunciamento oficial de balanço anual, Eduard Folch, presidente da Allianz Brasil, pontuou que o volume consolida o plano estratégico traçado para os últimos doze meses. A companhia enfatizou a transformação digital das plataformas de subscrição e a consolidação de novas ofertas multiproduto destinadas ao varejo e pequenas empresas."
       ],
       "key_facts": [
-        "4 milhões de clientes alcançados no Brasil",
-        "Balanço positivo ao longo do ano de 2026"
+        "Allianz Brasil alcança formalmente a marca de 4 milhões de clientes no país.",
+        "Estratégia anual envolveu lançamentos em ramos elementares e tecnologia comercial.",
+        "Balanço operacional apresentado pelo presidente da subsidiária, Eduard Folch."
       ],
-      "sector_impact": "Indica forte consolidação de grandes players e expansão contínua da base de segurados no ecossistema nacional."
+      "sector_impact": "Reafirma a força das seguradoras multinacionais no mercado nacional, consolidando escala para negociar custos em redes credenciadas de oficinas, vidros e prestadores 24h."
     },
     {
-      "id": "c4_15ebf0",
-      "title": "Preço do seguro auto cai 12,19% para homens em novembro",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/preco-do-seguro-auto-cai-1219-para-homens-em-novembro",
-      "published_at": "2026-12-21T08:49:36-03:00",
-      "pillar": "seguros",
+      "id": "c12_1d0daf",
+      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
+      "published_at": "2026-12-21T08:45:13-03:00",
+      "pillar": "players",
       "impact_level": "medio",
-      "summary": "O preço médio do seguro para os dez carros mais vendidos caiu 12,19% para homens em novembro de 2026. Para as mulheres, as cotações mantiveram-se estáveis, com leve alta de 0,25%.",
+      "summary": "A Allianz Trade celebrou acordo para transferir suas operações no Brasil para a Solunion. A integração consolidará uma estrutura regional unificada de seguro de crédito em 16 países latino-americanos.",
       "body_paragraphs": [
-        "Segundo levantamento da Creditas Seguros nas onze capitais de maior relevância automotiva, o valor médio masculino recuou de R$ 2.078,02 em outubro para R$ 1.824,75 em novembro. O público feminino registrou média de R$ 1.974,16.",
-        "Com a oscilação, o valor médio masculino ficou abaixo do feminino no período avaliado, invertendo a relação observada no mês anterior."
+        "A Allianz Trade, divisão global de seguro de crédito comercial, formalizou um contrato de compra e venda de ações com a finalidade de integrar seus ativos operacionais brasileiros à Solunion. A companhia atua como uma joint venture paritária estabelecida entre a própria Allianz Trade e a Mapfre, focada na distribuição de seguro de crédito e garantia na América Latina e na Europa.",
+        "O Brasil configurava a única jurisdição latino-americana em que a Allianz Trade mantinha operação direta dissociada da Solunion. Uma vez obtidas as autorizações dos órgãos reguladores e de defesa da concorrência, o que está previsto para se concretizar até o fim de 2027, a joint venture passará a cobrir dezesseis mercados regionais de forma consolidada."
       ],
       "key_facts": [
-        "Queda de 12,19% no seguro auto masculino em novembro",
-        "Preço médio masculino passou para R$ 1.824,75",
-        "Cotações femininas estáveis em R$ 1.974,16"
+        "Integração societária unifica a Solunion como plataforma em 16 países da América Latina.",
+        "Solunion é uma joint venture com participação dividida meio a meio entre Allianz Trade e Mapfre.",
+        "Fechamento da operação previsto para o encerramento de 2027, condicionado a aval regulatório."
       ],
-      "sector_impact": "Demonstra flutuações pontuais na precificação de apólices de automóveis por perfil demográfico nas principais praças do país."
+      "sector_impact": "Concentra o underwriting de seguro de crédito e garantia para transações comerciais corporativas no Brasil, unificando a capacidade e apetite de risco da Allianz e da Mapfre sob uma mesma mesa gestora."
     },
     {
-      "id": "c12_4fda2d",
-      "title": "Anfavea defende renovação da frota de ônibus no Brasil",
-      "source": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWkFsRFNMUzJuNXFibXRlQnBSbW00Q0NLWHYtcm9rd3VDNjFQQkphWkR5aXBUY3FEUW8xZ3NiOWc2REtvU09NWWNkYlplQ09IOTZfRTBBaTk0eG1KS1pQbnI3NS1xNnFTU1dPQUNZS2l0ZmtLN3k4UzQyUEwxMy1JNVBmRTVsSFRXaHFEOXBrajg1MGI3bHhXR2hxWUc5OEVCektKZkxkTmM4bUMtSTVfWGhXVm9ueFlOajR5T2ltbmNaT2l5eWhPQTRVVGxBRzVuS2c?oc=5",
-      "published_at": "2026-12-19T06:48:00-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "medio",
-      "summary": "A Anfavea manifestou apoio e defendeu a renovação da frota de ônibus circulante no Brasil. A medida busca modernizar o transporte público e estimular a indústria.",
-      "body_paragraphs": [
-        "A renovação de frotas comerciais e de transporte coletivo impacta diretamente a cadeia de fabricação de veículos pesados e a demanda por manutenção e peças no mercado interno.",
-        "Debates regulatórios e industriais continuam em andamento para viabilizar incentivos ao setor."
-      ],
-      "key_facts": [
-        "Foco na renovação da frota de ônibus no país"
-      ],
-      "sector_impact": "Potencial estímulo à cadeia de pesados, impactando indiretamente a sinistralidade e a reposição de autopeças."
-    },
-    {
-      "id": "c13_0cfd91",
-      "title": "São Paulo lidera ranking de trocas de vidros automotivos",
-      "source": "R7",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVURWNUJjZHhia0l0d3V0VXZvTnBfejQ4WG84eGliY0Itd210c2FBY0dJcWxFbllsRlRsSnZCU3dtdnp0VFIxMjVpZy1kLUNkNUswRUktQmZaZVdTN0FvaU9zdmxlbzRXdHIzbmVGdGljRXdzSlBYa3RvLUI4RzFoOFc5dDBxVUdzUVJuTkwxdy1xOG1vcV9kZWNZSFdhVllGUWZDaTQtdzctZw?oc=5",
-      "published_at": "2026-12-18T09:59:01-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "medio",
-      "summary": "O estado de São Paulo lidera o ranking nacional de trocas e reposição de vidros automotivos. A alta densidade de frota impulsiona o volume de sinistros e atendimentos.",
-      "body_paragraphs": [
-        "O mercado de vidros veiculares concentra grande parte de suas demandas em grandes centros urbanos, com destaque para o território paulista.",
-        "A alta incidência de trocas reflete o volume diário de circulação e colisões urbanas."
-      ],
-      "key_facts": [
-        "São Paulo na liderança nacional de trocas de vidros automotivos"
-      ],
-      "sector_impact": "Relevância operacional expressiva para redes de assistência de vidros, oficinas credenciadas e seguradoras."
-    },
-    {
-      "id": "c9_053a4e",
-      "title": "Bradesco Seguros completa campanha de Ano Novo com dois novos filmes protagonizados por Antonio Fagundes",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/bradesco-seguros-completa-campanha-de-ano-novo-com-dois-novos-filmes-protagonizados-por-antonio-fagundes",
-      "published_at": "2026-12-21T10:35:15-03:00",
+      "id": "c8_a3691e",
+      "title": "Seguro viagem pode abrir novas oportunidades de negócios e fidelização para corretores",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-viagem-pode-abrir-novas-oportunidades-de-negocios-e-fidelizacao-para-corretores",
+      "published_at": "2026-12-21T14:35:19-03:00",
       "pillar": "seguros",
       "impact_level": "monitorar",
-      "summary": "O Grupo Bradesco Seguros lançou dois novos filmes de fim de ano com Antonio Fagundes. As produções criadas pela AlmapBBDO utilizam versos de Carlos Drummond de Andrade.",
+      "summary": "A Hero apontou o ramo de seguro viagem como canal estratégico de diversificação e recorrência para corretores. O modelo permite ao profissional definir sua própria comissão na plataforma.",
       "body_paragraphs": [
-        "Os comerciais integram a campanha festiva da marca, explorando elementos visuais inspirados em livros pop-up e homenageando o poeta em Copacabana e no Real Gabinete Português de Leitura.",
-        "A estratégia publicitária visa fortalecer o posicionamento institucional da marca no encerramento do ciclo anual."
+        "A insurtech Hero apresentou recomendações comerciais defendendo a comercialização de seguro viagem como ferramenta para corretores ampliarem receitas e fidelizarem carteiras de varejo. Por se tratar de uma apólice acionada a cada deslocamento pontual do segurado, a modalidade gera oportunidades frequentes de emissão e serve como porta de entrada para consumidores sem histórico prévio com o profissional.",
+        "Conforme argumentou o fundador e diretor-executivo da empresa, Guilherme Wroclawski, a plataforma confere autonomia ao intermediário para parametrizar o preço final ao consumidor e arbitrar sua margem de comissão. A distribuidora orienta os parceiros a aproveitarem momentos de renovação de apólices tradicionais, como seguro auto e residencial, para ofertar proteções de deslocamento aos familiares."
       ],
       "key_facts": [
-        "Campanha de fim de ano com Antonio Fagundes",
-        "Criação assinada pela agência AlmapBBDO"
+        "Modelo comercial permite parametrização de preços e autonomia de comissionamento pelo corretor.",
+        "Produto é posicionado como alavanca de cross-selling em renovações de seguros automotivos e residenciais.",
+        "Emissões pontuais por deslocamento favorecem receita recorrente ao longo do ano."
       ],
-      "sector_impact": "Ações de marketing institucional de grande porte reforçam a presença das seguradoras junto ao grande público no final do ano."
+      "sector_impact": "Incentiva corretores focados em automóvel a diluir a dependência do seguro auto, integrando APIs ágeis de contratação em seus canais de atendimento digital."
     },
     {
-      "id": "c1_4e374a",
-      "title": "9º Prêmio de Jornalismo em Seguros prorroga inscrições",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/9o-premio-de-jornalismo-em-seguros-prorroga-inscricoes",
-      "published_at": "2026-12-21T10:28:05-03:00",
-      "pillar": "seguros",
+      "id": "c11_67e7fd",
+      "title": "Bradesco Seguros chega a 20 anos de patrocínio ao Jogo das Estrelas",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/bradesco-seguros-chega-a-20-anos-de-patrocinio-ao-jogo-das-estrelas",
+      "published_at": "2026-12-21T13:50:48-03:00",
+      "pillar": "players",
       "impact_level": "monitorar",
-      "summary": "As inscrições para o 9º Prêmio de Jornalismo em Seguros foram prorrogadas até 22 de janeiro de 2027. A premiação distribuirá R$ 230 mil em sete categorias para produções jornalísticas sobre o mercado.",
+      "summary": "O Grupo Bradesco Seguros alcançou a marca de vinte anos consecutivos de patrocínio ao Jogo das Estrelas. O evento beneficente ocorre em São Paulo no final de dezembro.",
       "body_paragraphs": [
-        "A iniciativa é promovida conjuntamente pela Confederação Nacional das Seguradoras (CNseg), pela Escola de Negócios e Seguros (ENS) e pela Federação Nacional dos Corretores de Seguros (Fenacor). O objetivo é reconhecer trabalhos veiculados em impressos, digitais, rádio e televisão que abordem os impactos do setor na sociedade.",
-        "As inscrições continuam gratuitas e devem ser efetuadas exclusivamente no site oficial até o encerramento do prazo estipulado no final de janeiro."
+        "O Grupo Bradesco Seguros confirmou a renovação e a vigência de seu patrocínio institucional à 22ª edição do Jogo das Estrelas, encontro esportivo promovido anualmente sob a liderança do ex-futebolista Zico. O acordo marca duas décadas contínuas de apoio da seguradora ao projeto, que teve seu início em 2006.",
+        "A partida será sediada no Estádio do Pacaembu, na capital paulista, no dia 27 de dezembro, reunindo atletas consagrados e personalidades públicas. Segundo a companhia, a iniciativa cumpre a diretriz de encerramento do calendário de investimentos institucionais e desportivos de 2026, associando a marca a ações comunitárias e de bem-estar social."
       ],
       "key_facts": [
-        "R$ 230 mil em premiações",
-        "Inscrições prorrogadas até 22 de janeiro de 2027",
-        "Sete categorias contempladas"
+        "Duas décadas de patrocínio consecutivo mantidas pela Bradesco Seguros desde 2006.",
+        "22ª edição da partida será disputada no Estádio do Pacaembu em 27 de dezembro de 2026.",
+        "Evento solidário encerra a programação institucional externa da seguradora no exercício."
       ],
-      "sector_impact": "Iniciativa institucional relevante para a visibilidade pública da indústria de seguros e sua relação com a sociedade."
-    },
-    {
-      "id": "c8_a3fad8",
-      "title": "Icatu conquista ouro no Prêmio Nacional de Qualidade de Vida",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/icatu-conquista-ouro-no-premio-nacional-de-qualidade-de-vida",
-      "published_at": "2026-12-21T08:42:33-03:00",
-      "pillar": "seguros",
-      "impact_level": "monitorar",
-      "summary": "A Icatu Seguros conquistou a categoria ouro na 29ª edição do Prêmio Nacional de Qualidade de Vida da ABQV. O reconhecimento destaca o programa corporativo de saúde integral da empresa.",
-      "body_paragraphs": [
-        "A premiação avalia organizações que implementam ações estruturadas voltadas ao bem-estar físico, emocional, social e financeiro dos colaboradores. A Icatu avançou da categoria bronze obtida em 2025.",
-        "A entrega oficial ocorreu no SESC Pompeia, em São Paulo, validando as práticas de cultura organizacional da seguradora."
-      ],
-      "key_facts": [
-        "Categoria ouro no Prêmio Nacional de Qualidade de Vida 2026",
-        "Programa focado em saúde integral e bem-estar"
-      ],
-      "sector_impact": "Reconhecimento de boas práticas de gestão interna e governança corporativa no mercado de seguros e previdência."
-    },
-    {
-      "id": "c14_bf1c5a",
-      "title": "Estados Unidos — Brasil: fabricantes de autopeças veem espaço nos EUA com a busca por novos fornecedores",
-      "source": "Prensa Mercosur",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcHBUc1BrelcyaDBscHBuUmdpeVhzcUpoYXNuODVhMGxZNWFnQ0RhbkJuMzNsSF9tYTEyTlJvdVZZLU9Wd0sxVzcwNXkyMS1SemdUTTBjOWUyVzNQRnpzN1d6X3FVbHJpR2JjUHZjZTdOUzFpTkNseWIyY3lTVUttRUVmZEJSSEtucFd3RjJOOGs2ZUVLbmZUbDJUNzlna25Dd0ZhX0JuNFFOWjdNc3pELVphYm9rVHg0YmV4bXdsakprUFFadlN1TExRMzhxQUJLT09qaHNlNA?oc=5",
-      "published_at": "2026-12-17T20:21:51-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "monitorar",
-      "summary": "Fabricantes brasileiros de autopeças identificam oportunidades de expansão no mercado dos Estados Unidos. A busca americana por novos fornecedores abre espaço para a indústria nacional.",
-      "body_paragraphs": [
-        "Empresas do setor analisam canais de exportação para suprir demandas de cadeias logísticas internacionais que buscam diversificação de parceiros comerciais.",
-        "A iniciativa fortalece a competitividade externa dos fabricantes locais de componentes."
-      ],
-      "key_facts": [
-        "Busca por novos fornecedores nos EUA atrai fabricantes de autopeças do Brasil"
-      ],
-      "sector_impact": "Possibilidade de reconfiguração de rotas de suprimentos para o setor de reposição e montadoras."
+      "sector_impact": "Mantém o investimento institucional e a exposição contínua de marca da maior seguradora brasileira junto a grandes audiências no fechamento do ano."
     }
   ],
   "top_week": [
+    {
+      "id": "c2_e109db",
+      "title": "Zurich prevê alta de até 20% nos acionamentos de assistência e reforça operação de verão",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/zurich-preve-alta-de-ate-20-nos-acionamentos-de-assistencia-e-reforca-operacao-de-verao",
+      "published_at": "2026-12-21T13:50:06-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "A Zurich Seguros estruturou o Plano Integrado de Verão esperando salto de 20% nas chamadas de socorro automotivo. A ação envolve mais de 750 colaboradores dedicados e 19 mil prestadores parceiros.",
+      "body_paragraphs": [
+        "A Zurich Seguros projetou uma expansão de 20% nos atendimentos de assistência veicular e de 10% nos serviços residenciais ao longo do verão 2026/2027. Para suportar a concentração sazonal de viagens rodoviárias e intempéries climáticas, a companhia iniciou em 14 de dezembro a execução do Plano Integrado de Verão (PIV), mantendo prontidão estendida até 16 de janeiro de 2027 com um contingente de 750 profissionais.",
+        "O dimensionamento operacional ampliou a capacidade de atendimento em 20% no modal auto e 15% na carteira residencial, apoiando-se em uma malha nacional composta por mais de 19 mil parceiros credenciados. Historicamente, os dias compreendidos entre o Natal e o Ano-Novo concentram a maior densidade de acionamentos, com predominância para reboques de veículos avariados, socorros mecânicos emergenciais e consertos elétricos e hidráulicos."
+      ],
+      "key_facts": [
+        "Previsão de crescimento de 20% nos acionamentos de socorro automotivo e 10% no residencial.",
+        "Operação mobiliza mais de 750 profissionais e rede de 19 mil prestadores de 14 de dezembro a 16 de janeiro de 2027.",
+        "Capacidade operacional reforçada em 20% para a frota segurada e 15% para residências."
+      ],
+      "highlight_reason": "Reforça a capacidade de assistência rodoviária e residencial no pico de verão com mais de 750 técnicos e rede de 19 mil prestadores diante da alta prevista de 20% em atendimentos veiculares."
+    },
+    {
+      "id": "c3_a291f4",
+      "title": "CNSP fixa multa de até R$ 500 mil para corretagem sem registro a partir de 2027",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/cnsp-fixa-multa-de-ate-r-500-mil-para-corretagem-sem-registro-a-partir-de-2027",
+      "published_at": "2026-12-21T13:25:35-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "O CNSP estabeleceu multas administrativas de até R$ 500 mil para a prática de corretagem sem registro prévio na Susep. A penalidade faz parte da Resolução 498, que entra em vigor em janeiro de 2027.",
+      "body_paragraphs": [
+        "O Conselho Nacional de Seguros Privados publicou a Resolução nº 498, de 13 de novembro de 2026, instituindo o novo regime administrativo sancionador para os mercados supervisionados pela Superintendência de Seguros Privados (Susep). A nova regulamentação substitui formalmente a Resolução CNSP nº 393/2020 e regulamenta os dispositivos introduzidos pela Lei Complementar nº 213/2025 no Decreto-Lei nº 73/1966.",
+        "Para a intermediação de seguros, a norma tipificou sanções pecuniárias severas para agentes não autorizados. A punição máxima prevista atinge quem exercer a atividade sem registro, credenciamento ou autorização cabível, alcançando R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica. Irregularidades no repasse financeiro de prêmios à seguradora ou atrasos na prestação de contas acarretarão multas de R$ 100 mil para profissionais individuais e R$ 300 mil para corretoras constituídas como pessoas jurídicas."
+      ],
+      "key_facts": [
+        "Multa de R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica operando sem registro da Susep.",
+        "Penalidade de R$ 100 mil (PF) e R$ 300 mil (PJ) para falta ou atraso no repasse de prêmios às seguradoras.",
+        "Vigência estabelecida para 1º de janeiro de 2027, substituindo a Resolução CNSP nº 393/2020."
+      ],
+      "highlight_reason": "Institui o novo regime sancionador do CNSP/Susep a partir de 2027 com multas de até R$ 500 mil para intermediação não autorizada, afetando diretamente a operação de proteção veicular irregular."
+    },
     {
       "id": "c2_5455a7",
       "title": "SGCOR se antecipa às mudanças fiscais nas corretoras",
@@ -638,49 +616,6 @@
         "Impacto potencial sobre custo médio de sinistro e preço de peças em 2027"
       ],
       "highlight_reason": "Defesa do Sindipeças por barreiras a veículos e peças chinesas abre debate tarifário com impacto direto nos custos do aftermarket em 2027."
-    },
-    {
-      "id": "c32_7b427f",
-      "title": "RJ lidera 'mercado' de roubos de carros elétricos no país com quase 60% dos casos; estado tem apenas 7% da frota",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOem8tcU82LW1XTmVxZ2RLSHhIUDgzdUN0bWQzamtFWUc0VGU3R0dqdjBqbDNRaEtOOXVQMlZOU21fbkpyamliMFBZYVVieTlNQ1lkcGxwTkdiZ19nelJScnV3bkxGUmlzam5lYlFnMUFaT2QzUDVoMkV6OEZ4Szd6cUkyRnVUYm1vdndELWFKa05CeklfNXJxM2hOcXVjYUluVVRF0gGyAUFVX3lxTE4zQ1NzU25sNHdjVlFqVU5KNE5HRkdfTjZaN0Y1czFkaHAwdVVSZk1tOGJDcVRxTElBRFR3ZmdyR0NDdVBfTG90dkVUUVBZM0pGdjhvQVVUN2xyYWg0VFNFTEZ0d3NSZ0NjSkRnOTVwZHZjUzZ1Smotek5DT01ocFhqano2aFl1YW1GMkgyN3U2VmJpMXpDdGtHZEVVejAwbDJWd05ocTlFRy1oR2k4elc0X1E?oc=5",
-      "published_at": "2026-12-15T19:13:08-03:00",
-      "pillar": "assistencias",
-      "impact_level": "alto",
-      "summary": "Levantamento divulgado pelo G1 revela que o Rio de Janeiro concentra quase 60% dos roubos de carros elétricos registrados no Brasil, mesmo respondendo por apenas 7% da frota nacional desses veículos.",
-      "body_paragraphs": [
-        "A desproporção entre participação na frota e incidência criminal acende um alerta vermelho para seguradoras, locadoras e empresas de rastreamento que precificam veículos eletrificados no país.",
-        "Embora a frota de carros elétricos venha crescendo rapidamente em todo o território nacional, a concentração de quase seis em cada dez roubos em um único estado demonstra a existência de dinâmicas criminosas altamente localizadas e direcionadas a peças de alto valor agregado e módulos eletrônicos.",
-        "Na prática, o dado ajuda a explicar por que as seguradoras têm adotado critérios mais rigorosos de subscrição, exigência de rastreadores e diferenciação geográfica mais aguda nas tarifas de veículos elétricos e híbridos."
-      ],
-      "key_facts": [
-        "Rio de Janeiro concentra quase 60% dos roubos de carros elétricos do país",
-        "Estado possui apenas 7% da frota brasileira de veículos elétricos",
-        "Forte impacto direto na precificação regional e exigência de rastreamento"
-      ],
-      "highlight_reason": "Desproporção extrema no RJ (quase 60% dos roubos de carros elétricos do país com 7% da frota) redefine precificação e subscrição de eletrificados."
-    },
-    {
-      "id": "c2_bd7a2c",
-      "title": "Global5 monitora 92 milhões de km e mira expansão em 2027",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/global5-monitora-92-milhoes-de-km-e-mira-expansao-em-2027",
-      "published_at": "2026-12-18T15:04:55-03:00",
-      "pillar": "assistencias",
-      "impact_level": "medio",
-      "summary": "A Global5 encerrou 2026 com mais de 92 milhões de quilômetros monitorados e R$ 76,28 bilhões em cargas declaradas, mirando expansão estratégica no mercado segurador e desenvolvimento de tecnologia própria em 2027.",
-      "body_paragraphs": [
-        "Atuando no gerenciamento de riscos para indústria, varejo, saúde e agronegócio, a Global5 consolidou operação tanto em rotas domésticas quanto internacionais ligando o Brasil a Argentina, Paraguai, Uruguai e Chile.",
-        "Em volume de inteligência cadastral e prevenção a riscos, a companhia processou mais de 3,7 milhões de verificações de dados e critérios de liberação de motoristas, empresas e veículos ao longo de 2026 — mantendo um tempo mediano entre cadastramento e liberação de 5 minutos e 47 segundos.",
-        "Para 2027, a meta anunciada é estreitar a parceria com seguradoras, transportadoras e corretores especializados em transporte de cargas, apoiada em plataformas tecnológicas proprietárias."
-      ],
-      "key_facts": [
-        "92 milhões de km monitorados e R$ 76,28 bilhões em cargas declaradas em 2026",
-        "3,7 milhões de verificações de dados de pessoas e veículos no ano",
-        "Tempo mediano de liberação cadastral: 5 min e 47 s",
-        "Cobertura Brasil + Cone Sul (Argentina, Paraguai, Uruguai e Chile)"
-      ],
-      "highlight_reason": "Marca de 92 milhões de km monitorados e R$ 76,28 bi em cargas pela Global5 ilustra a escala da telemetria no gerenciamento de risco."
     }
   ],
   "top_month": [
