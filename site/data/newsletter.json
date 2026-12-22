@@ -1,28 +1,27 @@
 {
   "meta": {
     "brand": "Car News",
-    "edition_date": "2026-12-21",
-    "edition_number": 2,
-    "generated_at": "2026-12-21T16:46:49-03:00",
-    "window_label": "Sexta a segunda (último dia útil + fim de semana)",
+    "edition_date": "2026-12-22",
+    "edition_number": 3,
+    "generated_at": "2026-12-22T14:32:26-03:00",
+    "window_label": "Últimas 48 horas",
     "sources_checked": 18,
-    "sources_failed": 1
+    "sources_failed": 0
   },
   "daily_briefing": {
-    "headline": "Regulamentação aperta cerco a irregularidades e seguradoras reforçam operação de verão",
+    "headline": "Tokio Marine lidera ranking de auto, enquanto Susep endurece regras de PLD e dados de furtos revelam foco em motos",
     "summary_paragraphs": [
-      "O Conselho Nacional de Seguros Privados (CNSP) e a Superintendência de Seguros Privados (Susep) intensificaram o arcabouço sancionador e de conformidade do setor, estabelecendo penalidades de até R$ 500 mil para o exercício da corretagem sem autorização legal e detalhando vinte cenários de alto risco para prevenção à lavagem de dinheiro. As novas diretrizes entram em vigor a partir de janeiro de 2027 e coincidem com o término da contagem regressiva para a implementação da Resolução CNSP 496/26, que reorganiza integralmente os contratos de seguros de danos.",
-      "No campo operacional e de mercado, as seguradoras antecipam uma forte escalada na sinistralidade e no uso de assistências 24 horas no pico de final de ano. A Zurich Seguros colocou em campo mais de 750 técnicos para absorver uma alta prevista de 20% nos acionamentos automotivos, enquanto levantamento da Creditas Seguros apontou deflação de 12,19% no valor do seguro auto para condutores masculinos em novembro, invertendo temporariamente o equilíbrio de custos em relação ao público feminino."
+      "O mercado de seguros automotivos e de regulação financeira inicia a última semana do ano com novidades expressivas, destacando a liderança da Tokio Marine no ranking de seguradoras de auto de 2026 elaborado pelo iDinheiro, com pontuação de 90,2. Paralelamente, a Susep divulgou uma lista detalhada com 20 situações de risco para prevenção à lavagem de dinheiro, exigindo maior rigor de corretoras e seguradoras.",
+      "No campo da segurança e sinistralidade, novos levantamentos apontam que os furtos representam ao menos 60% das ocorrências veiculares em dezembro, com destaque para a vulnerabilidade de motocicletas que concentram alta porcentagem dos registros nas bases monitoradas, mesmo com quedas pontuais em regiões metropolitanas como a Grande São Paulo."
     ],
     "key_takeaways": [
-      "O CNSP fixou multas que chegam a R$ 500 mil para pessoas jurídicas que operarem corretagem de seguros sem o devido credenciamento, com vigência em 1º de janeiro de 2027.",
-      "Seguradoras de danos têm menos de dez dias úteis para concluir a adequação de rotinas e apólices às exigências da Resolução CNSP 496/26, válida a partir de 5 de janeiro de 2027.",
-      "A Zurich Seguros ativou o Plano Integrado de Verão prevendo acréscimo de 20% em reboques e socorros veiculares entre dezembro de 2026 e janeiro de 2027.",
-      "Estudo da Creditas revelou queda média de 12,19% no seguro auto para homens nas 11 maiores capitais, tornando as cotações masculinas R$ 149,41 mais baratas que as femininas em novembro."
+      "Tokio Marine alcança a primeira posição no ranking de melhores seguradoras de automóvel de 2026 com nota 90,2.",
+      "Susep publica lista de 20 operações e situações de maior risco para prevenção à lavagem de dinheiro (PLD/FTP).",
+      "Levantamentos indicam que furtos de veículos e motos se intensificam no período de festas de fim de ano."
     ],
     "radar_alert": {
-      "label": "CONFORMIDADE E SANÇÕES",
-      "text": "A combinação da Resolução CNSP 498/2026, com multas pesadas sobre intermediação irregular e atrasos de repasses, e a lista de 20 situações de risco em PLD/FTP da Susep impõe revisão imediata nos fluxos de auditoria, pagamento e cadastro de parceiros comerciais."
+      "label": "ATENÇÃO REGULATÓRIA",
+      "text": "A nova diretriz da Susep sobre operações de maior risco para lavagem de dinheiro exige adaptação imediata nos processos de subscrição e conformidade das companhias."
     }
   },
   "weekly_briefing": {
@@ -80,247 +79,345 @@
   },
   "top_day": [
     {
-      "id": "c10_7b632f",
-      "title": "Susep divulga lista de operações e situações de maior risco em PLD/FTP",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/susep-divulga-lista-de-operacoes-e-situacoes-de-maior-risco-em-pld-ftp",
-      "published_at": "2026-12-21T14:16:47-03:00",
+      "id": "c11_7a03e1",
+      "title": "Grupo Bradesco Seguros prepara expansão regional e novas oportunidades de negócios para corretores em 2027",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/grupo-bradesco-seguros-prepara-expansao-regional-e-novas-oportunidades-de-negocios-para-corretores-em-2027",
+      "published_at": "2026-12-22T11:57:26-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Susep publicou uma relação com vinte situações com indícios de lavagem de dinheiro no mercado segurador. O catálogo estabelece os parâmetros para adoção de diligência reforçada sob a Resolução 99/2026.",
+      "summary": "O Grupo Bradesco Seguros planeja uma expansão regional e de portfólio para 2027, com foco em saúde, ecossistema de automóveis, vida e previdência. A estratégia inclui roadshows e capacitação intensiva para corretores.",
       "body_paragraphs": [
-        "No âmbito das ações de combate à lavagem de dinheiro, ao financiamento do terrorismo e à proliferação de armas de destruição em massa (PLD/FTP), a Superintendência de Seguros Privados divulgou a tipificação oficial de operações consideradas de alto risco. A medida cumpre o previsto no artigo 51 da Resolução Susep nº 99/2026, orientando seguradoras, entidades abertas de previdência e corretoras sobre como tratar discrepâncias patrimoniais.",
-        "O documento lista vinte hipóteses objetivas que obrigam as instituições fiscalizadas a empregar procedimentos de diligência reforçada. Constam no rol casos de contratação e movimentação manifestamente incompatíveis com o perfil econômico e a capacidade declarada do cliente, além de liquidações financeiras efetuadas por terceiros sem relação contratual clara com a apólice."
+        "O Grupo Bradesco Seguros estruturou sua estratégia comercial para 2027 com foco na expansão de produtos de Saúde para novas regiões, consolidação do ecossistema de Automóveis e novas oportunidades em Vida e Previdência.",
+        "A companhia pretende apoiar a rede de corretores por meio de encontros regionais, capacitações e roadshows, transformando a diversificação de portfólio realizada em 2026 em novas fontes de vendas."
       ],
-      "key_facts": [
-        "Publicação reúne 20 cenários formais de alto risco sob a Resolução Susep nº 99/2026.",
-        "Diligência reforçada obrigatória para movimentações financeiras desconectadas da renda declarada.",
-        "Incidência direta sobre controles de pagamento e identificação de beneficiários finais."
-      ],
-      "sector_impact": "Obriga áreas de compliance e risco a atualizarem motores de monitoramento transacional para barrar fluxos suspeitos em emissões de vida individual, previdência e grandes riscos patrimoniais."
+      "sector_impact": "Estimula a concorrência no canal de corretagem e amplia o leque de opções de produtos corporativos e de varejo."
     },
     {
-      "id": "c2_e109db",
-      "title": "Zurich prevê alta de até 20% nos acionamentos de assistência e reforça operação de verão",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/zurich-preve-alta-de-ate-20-nos-acionamentos-de-assistencia-e-reforca-operacao-de-verao",
-      "published_at": "2026-12-21T13:50:06-03:00",
-      "pillar": "assistencias",
-      "impact_level": "alto",
-      "summary": "A Zurich Seguros estruturou o Plano Integrado de Verão esperando salto de 20% nas chamadas de socorro automotivo. A ação envolve mais de 750 colaboradores dedicados e 19 mil prestadores parceiros.",
-      "body_paragraphs": [
-        "A Zurich Seguros projetou uma expansão de 20% nos atendimentos de assistência veicular e de 10% nos serviços residenciais ao longo do verão 2026/2027. Para suportar a concentração sazonal de viagens rodoviárias e intempéries climáticas, a companhia iniciou em 14 de dezembro a execução do Plano Integrado de Verão (PIV), mantendo prontidão estendida até 16 de janeiro de 2027 com um contingente de 750 profissionais.",
-        "O dimensionamento operacional ampliou a capacidade de atendimento em 20% no modal auto e 15% na carteira residencial, apoiando-se em uma malha nacional composta por mais de 19 mil parceiros credenciados. Historicamente, os dias compreendidos entre o Natal e o Ano-Novo concentram a maior densidade de acionamentos, com predominância para reboques de veículos avariados, socorros mecânicos emergenciais e consertos elétricos e hidráulicos."
-      ],
-      "key_facts": [
-        "Previsão de crescimento de 20% nos acionamentos de socorro automotivo e 10% no residencial.",
-        "Operação mobiliza mais de 750 profissionais e rede de 19 mil prestadores de 14 de dezembro a 16 de janeiro de 2027.",
-        "Capacidade operacional reforçada em 20% para a frota segurada e 15% para residências."
-      ],
-      "sector_impact": "Demonstra o estresse operacional sobre as redes credenciadas de guinchos e técnicos de campo nas semanas de pico, demandando coordenação logística fina para conter o tempo médio de atendimento (TMA)."
-    },
-    {
-      "id": "c3_a291f4",
-      "title": "CNSP fixa multa de até R$ 500 mil para corretagem sem registro a partir de 2027",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/cnsp-fixa-multa-de-ate-r-500-mil-para-corretagem-sem-registro-a-partir-de-2027",
-      "published_at": "2026-12-21T13:25:35-03:00",
+      "id": "c2_cee4ba",
+      "title": "Furtos representam 61% das ocorrências veiculares em dezembro, mostra levantamento de três anos",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/auto-servicos/furtos-representam-61-das-ocorrencias-veiculares-em-dezembro-mostra-levantamento-de-tres-anos",
+      "published_at": "2026-12-22T11:43:53-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "O CNSP estabeleceu multas administrativas de até R$ 500 mil para a prática de corretagem sem registro prévio na Susep. A penalidade faz parte da Resolução 498, que entra em vigor em janeiro de 2027.",
+      "summary": "Análise da Carsystem demonstra que os furtos representam pelo menos 60% das ocorrências veiculares monitoradas nos meses de dezembro entre 2023 e 2025. Motocicletas concentram a maior parte dos registros no período de festas de fim de ano.",
       "body_paragraphs": [
-        "O Conselho Nacional de Seguros Privados publicou a Resolução nº 498, de 13 de novembro de 2026, instituindo o novo regime administrativo sancionador para os mercados supervisionados pela Superintendência de Seguros Privados (Susep). A nova regulamentação substitui formalmente a Resolução CNSP nº 393/2020 e regulamenta os dispositivos introduzidos pela Lei Complementar nº 213/2025 no Decreto-Lei nº 73/1966.",
-        "Para a intermediação de seguros, a norma tipificou sanções pecuniárias severas para agentes não autorizados. A punição máxima prevista atinge quem exercer a atividade sem registro, credenciamento ou autorização cabível, alcançando R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica. Irregularidades no repasse financeiro de prêmios à seguradora ou atrasos na prestação de contas acarretarão multas de R$ 100 mil para profissionais individuais e R$ 300 mil para corretoras constituídas como pessoas jurídicas."
+        "Levantamento da Carsystem com 7,2 mil registros de roubos e furtos aponta que os furtos lideram as ocorrências veiculares nos meses de dezembro dos últimos três anos. O cenário coincide com o aumento de viagens e circulação urbana nas festas de fim de ano.",
+        "As motocicletas representam 58,6% das ocorrências na base monitorada, exigindo atenção redobrada de condutores e empresas de rastreamento quanto a medidas preventivas."
       ],
       "key_facts": [
-        "Multa de R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica operando sem registro da Susep.",
-        "Penalidade de R$ 100 mil (PF) e R$ 300 mil (PJ) para falta ou atraso no repasse de prêmios às seguradoras.",
-        "Vigência estabelecida para 1º de janeiro de 2027, substituindo a Resolução CNSP nº 393/2020."
+        "60% ou mais de participação dos furtos nas ocorrências de dezembro.",
+        "7,2 mil registros analisados entre 2023 e 2025.",
+        "58,6% das ocorrências concentradas em motocicletas."
       ],
-      "sector_impact": "Reduz drasticamente a tolerância a intermediários informais e associações irregulares de proteção veicular, forçando seguradoras e plataformas a blindarem seus canais de distribuição com checagens cadastrais automatizadas."
+      "sector_impact": "Eleva a sinistralidade de curto prazo para carteiras de motocicletas e reforça a urgência de monitoramento ativo."
     },
     {
-      "id": "c4_652e43",
-      "title": "Seguros de danos: seguradoras têm nove dias para adaptação às novas regras",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/seguros-de-danos-seguradoras-tem-nove-dias-para-adaptacao-as-novas-regras",
-      "published_at": "2026-12-21T08:44:31-03:00",
+      "id": "c8_4d26b3",
+      "title": "Mercado de motocicletas caminha para novo recorde e exige atenção à segurança e à preservação do patrimônio",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/auto-servicos/mercado-de-motocicletas-caminha-para-novo-recorde-e-exige-atencao-a-seguranca-e-a-preservacao-do-patrimonio",
+      "published_at": "2026-12-22T10:49:05-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "O mercado brasileiro de motocicletas caminha para fechar 2026 com recorde de 2,42 milhões de unidades emplacadas, alta de 10% segundo a Fenabrave. A expansão impulsiona a demanda por segurança viária e proteção patrimonial.",
+      "body_paragraphs": [
+        "O setor de duas rodas no Brasil deve registrar novo recorde anual em 2026, com projeção de 2,42 milhões de motocicletas emplacadas, conforme dados da Fenabrave. O avanço de 10% sobre 2025 reflete tanto a mobilidade quanto o uso profissional.",
+        "Com o crescimento da frota voltada a serviços de entrega e subsistência de autônomos, a preservação do patrimônio e a contratação de proteções adequadas tornam-se essenciais para a sustentabilidade da atividade."
+      ],
+      "key_facts": [
+        "2,42 milhões de unidades emplacadas previstas para 2026.",
+        "10% de crescimento em relação ao volume de 2025."
+      ],
+      "sector_impact": "Amplia o mercado potencial para seguradoras e empresas de rastreamento, elevando a relevância do segmento de duas rodas."
+    },
+    {
+      "id": "c1_7f2a77",
+      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
+      "published_at": "2026-12-22T10:27:07-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "O mercado segurador entra na reta final de adequação à Resolução CNSP 496/26 para seguros de danos. As novas regras tornam-se compulsórias a partir de 5 de janeiro de 2027.",
+      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
       "body_paragraphs": [
-        "Com a abertura das atividades no dia 21 de dezembro, restam apenas nove dias úteis para que seguradoras e corretoras finalizem os ajustes operacionais e jurídicos determinados pela Resolução 496/26 do CNSP. O normativo estabelece os parâmetros de cumprimento da Lei 15.040/24, conhecida como a nova Lei do Contrato de Seguro, incidindo sobre todas as apólices de ramos elementares e seguros patrimoniais contratadas ou renovadas a partir de 5 de janeiro de 2027.",
-        "A legislação impõe requisitos estritos de clareza contratual, reforçando a governança em processos de cotação, regulação e liquidação de sinistros. As companhias foram compelidas a reformular cláusulas de exclusão, limites indenizatórios e procedimentos de atendimento ao segurado, exigindo que redes de distribuição e corretores recalibrem seus protocolos de suporte consultivo."
+        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
+        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
       ],
       "key_facts": [
-        "Prazo final de nove dias úteis contados a partir de 21 de dezembro de 2026.",
-        "Exigência compulsória válida para apólices emitidas ou renovadas desde 5 de janeiro de 2027.",
-        "Regulamentação direta da Lei Federal 15.040/24 (Lei do Contrato de Seguro)."
+        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
+        "12 seguradoras avaliadas inicialmente no levantamento."
       ],
-      "sector_impact": "Exige revisão imediata de redação de cláusulas e sistemas emissores, com impacto direto no fluxo de liquidação de sinistros de automóvel, frotas e patrimoniais."
+      "sector_impact": "Consolida a reputação de players com forte estrutura digital e financeira na preferência do consumidor e canais de comparação."
     },
     {
-      "id": "c7_7430da",
-      "title": "Bradsaúde anuncia Ivan Gontijo como Presidente do Conselho de Administração",
+      "id": "c10_19c6ac",
+      "title": "IA especializada em seguros: como a Brick quer transformar decisões de sinistros e subscrição",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/bradsaude-anuncia-ivan-gontijo-como-presidente-do-conselho-de-administracao",
-      "published_at": "2026-12-21T16:34:54-03:00",
-      "pillar": "players",
-      "impact_level": "medio",
-      "summary": "Ivan Gontijo foi anunciado como o novo Presidente do Conselho de Administração da Bradsaúde. Ele assume o colegiado em virtude da ida de Luiz Carlos Trabuco Cappi para o Ministério da Fazenda.",
+      "url": "https://cqcs.com.br/noticia/ia-especializada-em-seguros-como-a-brick-quer-transformar-decisoes-de-sinistros-e-subscricao",
+      "published_at": "2026-12-22T08:54:31-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Brick desenvolve tecnologia de inteligência artificial voltada a operações de seguros, automatizando análise de documentos, subscrição e detecção de fraudes. A plataforma mantém supervisão humana em decisões de maior impacto.",
       "body_paragraphs": [
-        "A Bradsaúde (B3: SAUD3) comunicou aos acionistas mudanças estratégicas na liderança de seu Conselho de Administração. Ivan Gontijo, que ocupava a vice-presidência do órgão colegiado, assume a presidência executiva em substituição a Luiz Carlos Trabuco Cappi. O antigo presidente deixa o grupo corporativo para comandar o Ministério da Fazenda a partir de 2027.",
-        "Gontijo possui uma carreira de mais de quatro décadas na Organização Bradesco, tendo ingressado na divisão seguradora em 1985 e presidido o Grupo Bradesco Seguros entre 2021 e o início de 2026. A composição do colegiado traz ainda Mauricio Minas como novo vice-presidente, executivo que compõe a cúpula do banco desde 2009 e ingressou no conselho em 2018."
+        "A aplicação de inteligência artificial em seguros ganha tração com soluções especializadas como a desenvolvida pela Brick. A tecnologia utiliza agentes autônomos para leitura de documentos, cruzamento de dados e suporte à regulação de sinistros.",
+        "Segundo a liderança da empresa, o nível de automação se ajusta ao risco de cada decisão, preservando a atuação de especialistas humanos nos processos mais complexos para assegurar precisão e conformidade."
       ],
-      "key_facts": [
-        "Ivan Gontijo ascende à presidência do Conselho de Administração da Bradsaúde.",
-        "Luiz Carlos Trabuco Cappi renuncia ao conselho corporativo para assumir a Fazenda em 2027.",
-        "Mauricio Minas, executivo histórico de tecnologia e negócios do Bradesco, assume a vice-presidência."
-      ],
-      "sector_impact": "Assegura estabilidade institucional e foco técnico na gestão da maior operadora de saúde suplementar do grupo, com forte interlocução regulatória perante as autoridades governamentais."
+      "sector_impact": "Aumenta a eficiência operacional e reduz o tempo de resposta na subscrição e na análise antifraude de sinistros."
     },
     {
-      "id": "c9_ce5563",
+      "id": "c4_b14101",
+      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
+      "published_at": "2026-12-22T08:10:27-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
+      "body_paragraphs": [
+        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
+        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
+      ],
+      "key_facts": [
+        "20 situações de risco reunidas na nova diretriz da Susep.",
+        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
+      ],
+      "sector_impact": "O obrigatório endurecimento de compliance exigirá ajustes operacionais em canais de subscrição e emissão."
+    },
+    {
+      "id": "c14_ce5563",
       "title": "Inteligência Artificial supera mudanças climáticas e lidera ranking de riscos globais, aponta AXA no Brasil",
       "source": "CQCS",
       "url": "https://cqcs.com.br/noticia/inteligencia-artificial-supera-mudancas-climaticas-e-lidera-ranking-de-riscos-globais-aponta-axa-no-brasil",
       "published_at": "2026-12-21T14:24:31-03:00",
       "pillar": "dados-ia",
-      "impact_level": "medio",
-      "summary": "Riscos associados à Inteligência Artificial e Big Data superaram o clima no ranking global da AXA. É a primeira vez em 13 anos que as ameaças tecnológicas assumem a dianteira da pesquisa.",
+      "impact_level": "alto",
+      "summary": "O Future Risks Report 2026 da AXA aponta que os riscos relacionados à Inteligência Artificial e Big Data superaram as mudanças climáticas, assumindo a liderança global das preocupações de especialistas pela primeira vez.",
       "body_paragraphs": [
-        "Resultados do estudo Future Risks Report 2026, produzido pela seguradora francesa AXA em conjunto com o instituto de pesquisas Ipsos, revelaram uma alteração estrutural nas prioridades globais de subscrição. Os perigos decorrentes do avanço descontrolado da Inteligência Artificial e da utilização massiva de Big Data superaram os impactos das mudanças climáticas, assumindo o primeiro lugar nas preocupações dos analistas de risco.",
-        "O levantamento internacional entrevistou mais de 28 mil participantes, englobando gestores especializados e o público em geral em dezenove países, inclusive no Brasil. Dentre os dados em destaque, 85% dos pesquisados ressaltaram existir um fosso preocupante entre a consciência do perigo trazido pelos sistemas autônomos e o real preparo corporativo para conter ataques cibernéticos ou mitigar danos sistêmicos."
+        "A edição de 2026 do Future Risks Report, estudo global realizado pela AXA em parceria com a Ipsos, revelou que os riscos associados à Inteligência Artificial e ao Big Data ultrapassaram as mudanças climáticas como principal preocupação de especialistas.",
+        "A pesquisa, que ouviu mais de 28 mil pessoas em 19 países incluindo o Brasil, destaca que 85% dos entrevistados percebem lacunas expressivas entre reconhecer as ameaças tecnológicas e estar preparado para mitigá-las."
       ],
       "key_facts": [
-        "IA e Big Data assumem a liderança de riscos globais pela primeira vez em 13 anos de estudo.",
-        "Future Risks Report 2026 consultou mais de 28 mil pessoas em 19 países, incluindo o Brasil.",
-        "85% dos entrevistados afirmam que as organizações não estão preparadas para lidar com os riscos da tecnologia."
+        "Primeira vez em 13 anos que riscos de IA superam mudanças climáticas no estudo.",
+        "28 mil pessoas ouvidas em 19 países.",
+        "85% apontam lacunas de preparo frente às ameaças."
       ],
-      "sector_impact": "Impulsiona a estruturação de seguros cibernéticos mais robustos e evidencia o desafio das seguradoras em modelar o risco operacional trazido pelo uso interno de IA generativa em sinistros."
+      "sector_impact": "Direciona o foco de gestores de risco corporativo e seguradoras para a necessidade de coberturas cibernéticas e governança de dados."
     },
     {
-      "id": "c1_edeaed",
+      "id": "c15_1d0daf",
+      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
+      "published_at": "2026-12-21T08:45:13-03:00",
+      "pillar": "players",
+      "impact_level": "alto",
+      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion, joint venture da qual a Mapfre detém participação igualitária. A conclusão está prevista para o final de 2027.",
+      "body_paragraphs": [
+        "A Allianz Trade assinou contrato para incorporar suas operações brasileiras à Solunion, joint venture de seguro de crédito e garantia compartilhada com a Mapfre. A transação está condicionada a aprovações regulatórias e concorrenciais.",
+        "Com a conclusão prevista para o final de 2027, a unificação ampliará a atuação da Solunion para 16 mercados na América Latina, padronizando a oferta de serviços na região."
+      ],
+      "key_facts": [
+        "16 mercados alcançados pela plataforma regional na América Latina com a integração.",
+        "Previsão de conclusão da operação até o final de 2027."
+      ],
+      "sector_impact": "Reconfigura o mercado de seguro de crédito e garantia no Brasil, fortalecendo a sinergia entre grandes grupos internacionais."
+    },
+    {
+      "id": "c5_f84d8f",
+      "title": "Roubos e furtos de motos caem 15,7% na Grande São Paulo",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/roubos-e-furtos-de-motos-caem-157-na-grande-sao-paulo",
+      "published_at": "2026-12-22T11:18:19-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Levantamento da Ituran Brasil com dados da SSP-SP aponta queda de 15,7% nos roubos e furtos de motos de até 499 cilindradas na Grande São Paulo entre janeiro e outubro de 2026. Os roubos recuaram 32,5% no período.",
+      "body_paragraphs": [
+        "A segurança de motocicletas de baixa e média cilindrada na Grande São Paulo registrou melhora parcial no acumulado de janeiro a outubro de 2026, com queda de 15,7% no total de ocorrências em relação ao ano anterior, totalizando 18,7 mil registros.",
+        "Enquanto os roubos despencaram 32,5% e passaram a representar 67% dos casos, os furtos mantiveram forte expressividade, respondendo por quase três em cada quatro ocorrências na região metropolitana."
+      ],
+      "key_facts": [
+        "15,7% de queda no total de roubos e furtos de motos na Grande São Paulo.",
+        "18.797 registros computados de janeiro a outubro de 2026.",
+        "32,5% de redução específica na modalidade de roubo."
+      ],
+      "sector_impact": "Alivia parcialmente a sinistralidade de motocicletas na praça paulista, embora os furtos permaneçam como principal vetor de risco."
+    },
+    {
+      "id": "c6_34f015",
+      "title": "Mapfre projeta superar 400 mil apólices de seguros inclusivos",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/mapfre-projeta-superar-400-mil-apolices-de-seguros-inclusivos",
+      "published_at": "2026-12-22T10:41:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "O programa de seguros inclusivos 'Ao Teu Lado', da Mapfre, projeta superar 400 mil apólices em 2026 nas operações no Brasil, Peru e Colômbia. O volume representa alta de 60% frente à estimativa inicial.",
+      "body_paragraphs": [
+        "A Mapfre deve encerrar o ano superando a marca de 400 mil apólices emitidas por meio do programa de seguros inclusivos 'Ao Teu Lado'. A iniciativa atua no Brasil, Peru e Colômbia com foco em trabalhadores autônomos e famílias de baixa renda.",
+        "O resultado supera em 60% a meta inicial do programa, reforçando a estratégia de inclusão financeira e mitigação de riscos para microempreendedores na América Latina."
+      ],
+      "key_facts": [
+        "400 mil apólices projetadas para o programa em 2026.",
+        "60% de aumento em relação à estimativa inicial."
+      ],
+      "sector_impact": "Indica a viabilidade comercial e o apetite de grandes grupos por produtos massificados de baixo custo e alta capilaridade."
+    },
+    {
+      "id": "c3_19fd34",
+      "title": "Salesforce destaca soluções para corretores organizarem carteiras e identificarem oportunidades de negócios",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/salesforce-destaca-solucoes-para-corretores-organizarem-carteiras-e-identificarem-oportunidades-de-negocios",
+      "published_at": "2026-12-22T10:14:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A Salesforce destaca a importância do uso de CRM para corretores de seguros organizarem carteiras e otimizarem renovações. A centralização de dados visa reduzir perdas de visibilidade comercial em planilhas dispersas.",
+      "body_paragraphs": [
+        "A gestão de carteiras de clientes por corretores de seguros ganha foco com soluções de CRM apresentadas pela Salesforce. A ferramenta busca unificar contatos, histórico de atendimento e dados de apólices fragmentados em planilhas e e-mails.",
+        "Segundo executivos da empresa, a centralização de informações melhora o planejamento antecipado de campanhas de renovação, momento chave para a validação da relação com o segurado."
+      ],
+      "sector_impact": "Acelera a digitalização da rotina de corretagem e melhora a retenção de clientes por meio de inteligência de dados."
+    },
+    {
+      "id": "c9_f0eb1a",
+      "title": "Entre IPVA e IPTU, seguro mais barato disputa espaço no orçamento familiar",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/auto-servicos/entre-ipva-e-iptu-seguro-mais-barato-disputa-espaco-no-orcamento-familiar",
+      "published_at": "2026-12-22T10:08:48-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Levantamento da Loovi aponta que 82% de seus clientes nunca haviam contratado seguro automotivo antes, refletindo a expansão de modelos acessíveis. O movimento acompanha dados da CNseg sobre a penetração nas classes D e E.",
+      "body_paragraphs": [
+        "O seguro automotivo no Brasil passa por um processo de democratização, impulsionado por formatos mais acessíveis voltados a veículos usados e novos perfis de motoristas. Dados da Loovi mostram que 82% de sua base nunca teve seguro de automóvel.",
+        "A tendência corrobora pesquisas da CNseg que indicam o avanço da contratação de proteções veiculares entre consumidores das classes D e E, competindo com despesas sazonais de início de ano."
+      ],
+      "key_facts": [
+        "82% dos clientes da Loovi contratam seguro veicular pela primeira vez."
+      ],
+      "sector_impact": "Abre novas frentes de receita para insurtechs e seguradoras focadas em produtos simplificados e de menor custo."
+    },
+    {
+      "id": "c13_edeaed",
       "title": "Zurich entra nos últimos dias da Vida Premia para o seguro Vida PME",
       "source": "CQCS",
       "url": "https://cqcs.com.br/noticia/zurich-entra-nos-ultimos-dias-da-vida-premia-para-o-seguro-vida-pme",
       "published_at": "2026-12-21T14:17:44-03:00",
       "pillar": "seguros",
       "impact_level": "medio",
-      "summary": "A Zurich Seguros encerra nos próximos dias a campanha Vida Premia para o segmento PME. A estratégia paga até 200% de agenciamento e amplia limites para até R$ 2,5 milhões.",
+      "summary": "A campanha 'Vida Premia', da Zurich Seguros para o produto Vida PME, encerra o prazo em 30 de dezembro oferecendo comissões de agenciamento de 100% a 200%. A ação acompanha flexibilizações nas regras de aceitação.",
       "body_paragraphs": [
-        "Os corretores de seguros parceiros da Zurich têm até o dia 30 de dezembro de 2026 para registrar propostas na campanha promocional Vida Premia, voltada ao produto Zurich Vida Empresa PME. O plano prevê bonificações de agenciamento escalonadas: contratos de até R$ 1 mil pagam 100%, apólices de R$ 1 mil a R$ 5 mil alcançam 150% e emissões acima de R$ 5 mil garantem comissão extraordinária de 200%.",
-        "A aceleração comercial reflete a reestruturação dos parâmetros de aceitação realizada pela companhia em novembro. O limite de idade para admissão em apólices coletivas com mais de 25 segurados foi estendido de 75 para 80 anos. Paralelamente, o teto de capital segurado passou a atingir R$ 2,5 milhões em grupos corporativos entre 251 e 1.000 vidas, facilitando a portabilidade de contratos oriundos de concorrentes."
+        "Corretores de seguros têm até o dia 30 de dezembro para participar da campanha 'Vida Premia' da Zurich Seguros, voltada ao segmento de Vida PME. A seguradora oferece agenciamento variável de 100% a 200% conforme o valor da apólice.",
+        "A campanha ocorre após a revisão de critérios de aceitação da seguradora, que elevou a idade máxima de ingresso e o capital segurado máximo, além de flexibilizar a transferência de carteiras."
       ],
       "key_facts": [
-        "Campanha nacional encerra-se em 30 de dezembro com agenciamento de até 200%.",
-        "Idade máxima de entrada elevada de 75 para 80 anos em apólices a partir de 25 vidas.",
-        "Capital segurado máximo fixado em R$ 2,5 milhões para grupos entre 251 e 1.000 vidas."
+        "30 de dezembro como prazo final da campanha de vendas.",
+        "100% a 200% de agenciamento pago pela seguradora por faixa de apólice."
       ],
-      "sector_impact": "Estimula o canal corretor a fechar contratos corporativos na virada de ano fiscal, ampliando o apetite da seguradora em grupos corporativos médios historicamente restritos por travas atuariais de idade."
+      "sector_impact": "Incentiva a produção de seguros de vida para pequenas e médias empresas no fechamento do calendário anual."
     },
     {
-      "id": "c5_d484e1",
-      "title": "Seguro auto fica 12,19% mais barato para homens e inverte diferença com mulheres",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/seguro-auto-fica-1219-mais-barato-para-homens-e-inverte-diferenca-com-mulheres",
-      "published_at": "2026-12-21T13:26:37-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "O custo médio do seguro de automóvel para homens caiu 12,19% em novembro e ficou abaixo da média feminina. Os dados decorrem de índice apurado pela Creditas Seguros nas principais praças do país.",
+      "id": "c12_c3174d",
+      "title": "Autoglass aponta São Paulo como líder em substituição de vidros laterais após roubos e furtos de veículos...",
+      "source": "SEGS Portal Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGxGbG4wUWpkc1AzU01NU2xCYXFVXzVnTmx5aTN5VnJhazhDbU5lM2cxb3g1TUlIQlRLVDBidFRVSE1uMlNlQ2dhb1pzcV9EYk0xMTlaejVYSXktdVZlMmN1eHpoS3NqTUpCWXo4TnF5NFBtbzA2SlZ5YmVnQUp1NE1HU19OcXF6Wk1IdWl6NjRfcVBYR2JFeHFXMUdwcWJjUGx4R2NyV2VqZXZHbUpJUkdNdnBtcmYyRU1SOXJtUzhVdExiWmxGUGVYNGkwcVdldUd1VUFWTmhOSmNm0gHiAUFVX3lxTFBzZzBLRmdUM2c0b1UyclJ3clpiNTZKdXFDRE5HTFRjYXpUbEFXYjRGZnJxc2NNWlhlTXZGcU55MnRvdDBoMHdKbEVUaHBtdGF5ejQxOWJfb0Vna1djZ09rcjBHTVhkMEFGS0lMX0J4VXVIRUdTaWVtUDhVelpFOEFqSW1DZXd3b2VQYnVnTWpGanlSSXlZVHp3Qm1EU3lNaEJPRUV4VDBHbTBGdHdJaENwOWMyWnk1YXlDZGpSbTkyMGJ4anBoanlYRkFNejhWZmd0WHBWMXpRbG9lUFNhdXNfQUE?oc=5",
+      "published_at": "2026-12-22T14:23:29-03:00",
+      "pillar": "players",
+      "impact_level": "monitorar",
+      "summary": "A Autoglass aponta o estado de São Paulo como líder em substituição de vidros laterais em decorrência de roubos e furtos de veículos, refletindo a concentração de ocorrências na região.",
       "body_paragraphs": [
-        "Um estudo de preços conduzido pela Creditas Seguros apontou que as apólices dos dez veículos mais comercializados no Brasil apresentaram recuo de 12,19% para o segmento masculino em novembro de 2026. A tarifa média para homens baixou de R$ 2.078,02 no mês de outubro para R$ 1.824,75. Entre as mulheres, as cotações registraram relativa estabilidade, oscilando 0,25% para cima, de R$ 1.969,32 para R$ 1.974,16.",
-        "Com o descolamento nas tabelas tarifárias das seguradoras, o prêmio médio masculino fechou o mês R$ 149,41 mais em conta que o feminino. O resultado subverte o quadro registrado em outubro, quando os condutores homens desembolsavam em média R$ 108,70 a mais que as motoristas. O levantamento estatístico compila dados de cotações nas onze capitais com maior peso automotivo segundo o ranking da Fenabrave."
+        "Dados divulgados pela Autoglass destacam o estado de São Paulo na liderança nacional de demandas por substituição de vidros laterais após episódios de roubos e furtos de veículos.",
+        "O indicador reforça o impacto da criminalidade urbana sobre o mercado de reposição de vidros automotivos e acionamentos de seguradoras."
       ],
-      "key_facts": [
-        "Deflação de 12,19% nas apólices masculinas dos dez veículos mais vendidos em novembro.",
-        "Preço médio masculino caiu para R$ 1.824,75, ante R$ 1.974,16 do perfil feminino.",
-        "Diferença favorável aos homens chegou a R$ 149,41, invertendo a defasagem anterior de R$ 108,70."
-      ],
-      "sector_impact": "Sinaliza reprecificação agressiva e concorrência acirrada nas faixas de entrada de seguro auto, com modelos atuariais recalibrando volatilidades regionais de sinistro e roubo."
+      "sector_impact": "Sinaliza alta demanda sazonal e regional para a cadeia logística de reposição de vidros automotivos."
     },
     {
-      "id": "c6_07e65a",
-      "title": "Retrospectiva 2026: Allianz chega a 4 milhões de clientes e avança em negócios, inovação e relacionamento",
+      "id": "c7_839c80",
+      "title": "Tokio Marine lidera ranking das melhores Seguradoras de Automóvel de 2026",
       "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/retrospectiva-2026-allianz-chega-a-4-milhoes-de-clientes-e-avanca-em-negocios-inovacao-e-relacionamento",
-      "published_at": "2026-12-21T10:22:09-03:00",
-      "pillar": "players",
-      "impact_level": "medio",
-      "summary": "A Allianz Seguros superou a marca de quatro milhões de segurados em território brasileiro no encerramento de 2026. A seguradora destacou expansão comercial em diferentes linhas e aportes de tecnologia.",
-      "body_paragraphs": [
-        "No fechamento das demonstrações e balanços de 2026, a Allianz Seguros anunciou ter atingido a carteira de quatro milhões de segurados ativos no país. A fabricante e distribuidora de proteção patrimonial atribuiu o desempenho à renovação do portfólio de ramos elementares e à ampliação dos programas de proximidade técnica e capacitação desenvolvidos junto à rede de corretoras.",
-        "Em pronunciamento oficial de balanço anual, Eduard Folch, presidente da Allianz Brasil, pontuou que o volume consolida o plano estratégico traçado para os últimos doze meses. A companhia enfatizou a transformação digital das plataformas de subscrição e a consolidação de novas ofertas multiproduto destinadas ao varejo e pequenas empresas."
-      ],
-      "key_facts": [
-        "Allianz Brasil alcança formalmente a marca de 4 milhões de clientes no país.",
-        "Estratégia anual envolveu lançamentos em ramos elementares e tecnologia comercial.",
-        "Balanço operacional apresentado pelo presidente da subsidiária, Eduard Folch."
-      ],
-      "sector_impact": "Reafirma a força das seguradoras multinacionais no mercado nacional, consolidando escala para negociar custos em redes credenciadas de oficinas, vidros e prestadores 24h."
-    },
-    {
-      "id": "c12_1d0daf",
-      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
-      "published_at": "2026-12-21T08:45:13-03:00",
-      "pillar": "players",
-      "impact_level": "medio",
-      "summary": "A Allianz Trade celebrou acordo para transferir suas operações no Brasil para a Solunion. A integração consolidará uma estrutura regional unificada de seguro de crédito em 16 países latino-americanos.",
-      "body_paragraphs": [
-        "A Allianz Trade, divisão global de seguro de crédito comercial, formalizou um contrato de compra e venda de ações com a finalidade de integrar seus ativos operacionais brasileiros à Solunion. A companhia atua como uma joint venture paritária estabelecida entre a própria Allianz Trade e a Mapfre, focada na distribuição de seguro de crédito e garantia na América Latina e na Europa.",
-        "O Brasil configurava a única jurisdição latino-americana em que a Allianz Trade mantinha operação direta dissociada da Solunion. Uma vez obtidas as autorizações dos órgãos reguladores e de defesa da concorrência, o que está previsto para se concretizar até o fim de 2027, a joint venture passará a cobrir dezesseis mercados regionais de forma consolidada."
-      ],
-      "key_facts": [
-        "Integração societária unifica a Solunion como plataforma em 16 países da América Latina.",
-        "Solunion é uma joint venture com participação dividida meio a meio entre Allianz Trade e Mapfre.",
-        "Fechamento da operação previsto para o encerramento de 2027, condicionado a aval regulatório."
-      ],
-      "sector_impact": "Concentra o underwriting de seguro de crédito e garantia para transações comerciais corporativas no Brasil, unificando a capacidade e apetite de risco da Allianz e da Mapfre sob uma mesma mesa gestora."
-    },
-    {
-      "id": "c8_a3691e",
-      "title": "Seguro viagem pode abrir novas oportunidades de negócios e fidelização para corretores",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/seguro-viagem-pode-abrir-novas-oportunidades-de-negocios-e-fidelizacao-para-corretores",
-      "published_at": "2026-12-21T14:35:19-03:00",
+      "url": "https://www.revistacobertura.com.br/noticias/premiadas-reconhecidas/tokio-marine-lidera-ranking-das-melhores-seguradoras-de-automovel-de-2026",
+      "published_at": "2026-12-22T10:57:28-03:00",
       "pillar": "seguros",
       "impact_level": "monitorar",
-      "summary": "A Hero apontou o ramo de seguro viagem como canal estratégico de diversificação e recorrência para corretores. O modelo permite ao profissional definir sua própria comissão na plataforma.",
+      "summary": "A Tokio Marine foi confirmada na liderança do ranking de seguradoras de automóveis de 2026 pelo portal iDinheiro, alcançando 90,2 pontos. O reconhecimento avaliou solidez financeira e eficiência em sinistros.",
       "body_paragraphs": [
-        "A insurtech Hero apresentou recomendações comerciais defendendo a comercialização de seguro viagem como ferramenta para corretores ampliarem receitas e fidelizarem carteiras de varejo. Por se tratar de uma apólice acionada a cada deslocamento pontual do segurado, a modalidade gera oportunidades frequentes de emissão e serve como porta de entrada para consumidores sem histórico prévio com o profissional.",
-        "Conforme argumentou o fundador e diretor-executivo da empresa, Guilherme Wroclawski, a plataforma confere autonomia ao intermediário para parametrizar o preço final ao consumidor e arbitrar sua margem de comissão. A distribuidora orienta os parceiros a aproveitarem momentos de renovação de apólices tradicionais, como seguro auto e residencial, para ofertar proteções de deslocamento aos familiares."
+        "O portal iDinheiro destacou a Tokio Marine na primeira colocação entre as melhores seguradoras de automóvel de 2026. A companhia obteve 90,2 pontos com base em indicadores públicos e de atendimento.",
+        "A avaliação contemplou critérios como transparência, canais digitais de comunicação e presença de mercado."
       ],
       "key_facts": [
-        "Modelo comercial permite parametrização de preços e autonomia de comissionamento pelo corretor.",
-        "Produto é posicionado como alavanca de cross-selling em renovações de seguros automotivos e residenciais.",
-        "Emissões pontuais por deslocamento favorecem receita recorrente ao longo do ano."
+        "90,2 pontos de pontuação final para a líder do ranking."
       ],
-      "sector_impact": "Incentiva corretores focados em automóvel a diluir a dependência do seguro auto, integrando APIs ágeis de contratação em seus canais de atendimento digital."
+      "sector_impact": "Reforça parâmetros de excelência em atendimento que servem de benchmark para o segmento de automóveis."
     },
     {
-      "id": "c11_67e7fd",
-      "title": "Bradesco Seguros chega a 20 anos de patrocínio ao Jogo das Estrelas",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/bradesco-seguros-chega-a-20-anos-de-patrocinio-ao-jogo-das-estrelas",
-      "published_at": "2026-12-21T13:50:48-03:00",
+      "id": "c16_b5e0cf",
+      "title": "Por que a Localiza vende carros seminovos se lucra com o aluguel",
+      "source": "Investidor Sardinha",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXBxNTh2YWV6UnNTRGJwaDNwQlJ5b1I5dmw2YXFabldaMXNpWVFHWFQ1Yzhhc2ZzY3NTSjNOMW42RzVSeFdCTXk3eG9YY1VfZmVlUUdHc3I4VU02RFJNQWZHbTc2UzJobGtVcmVtc1E4VU03RFlKN2FBQlNyNXRrT0dxMUw?oc=5",
+      "published_at": "2026-12-21T22:37:24-03:00",
       "pillar": "players",
       "impact_level": "monitorar",
-      "summary": "O Grupo Bradesco Seguros alcançou a marca de vinte anos consecutivos de patrocínio ao Jogo das Estrelas. O evento beneficente ocorre em São Paulo no final de dezembro.",
+      "summary": "Análise de mercado discute o modelo de negócio da Localiza na comercialização de veículos seminovos em paralelo à sua principal atividade de aluguel de frotas e automóveis.",
       "body_paragraphs": [
-        "O Grupo Bradesco Seguros confirmou a renovação e a vigência de seu patrocínio institucional à 22ª edição do Jogo das Estrelas, encontro esportivo promovido anualmente sob a liderança do ex-futebolista Zico. O acordo marca duas décadas contínuas de apoio da seguradora ao projeto, que teve seu início em 2006.",
-        "A partida será sediada no Estádio do Pacaembu, na capital paulista, no dia 27 de dezembro, reunindo atletas consagrados e personalidades públicas. Segundo a companhia, a iniciativa cumpre a diretriz de encerramento do calendário de investimentos institucionais e desportivos de 2026, associando a marca a ações comunitárias e de bem-estar social."
+        "Publicações especializadas em investimentos examinam a estratégia da Localiza na venda de carros seminovos, atividade que compõe o ciclo operacional de renovação de frota das locadoras.",
+        "O processo de desmobilização de ativos equilibra as margens do setor de aluguel com o mercado de revenda de veículos."
       ],
-      "key_facts": [
-        "Duas décadas de patrocínio consecutivo mantidas pela Bradesco Seguros desde 2006.",
-        "22ª edição da partida será disputada no Estádio do Pacaembu em 27 de dezembro de 2026.",
-        "Evento solidário encerra a programação institucional externa da seguradora no exercício."
+      "sector_impact": "Permite monitorar a dinâmica de desova de frota das locadoras e seus reflexos nos preços do aftermarket e seminovos."
+    },
+    {
+      "id": "c17_ca59ec",
+      "title": "Rio concentra roubos de carros elétricos apesar de frota pequena",
+      "source": "Correio do Povo Penedo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemJ2QWZLazBXUUNETl9sMmVWM2tib1FMS3hTY0t3NVhDemlTVlZjNm9GaTF0YVF5ajJDUm0xOGxhQUYwdGd2MTdTb1dVOUhyZ1NoaGpiQ1hZNVlBYUJMYmpQejhYN01GZXc1bnlNbHpjdlVlcERsZEVORmRaWHQ4Sy15VVM4eWhrY0NMSy01OTE5aXFUbjI3Y0gzLUdSbjRGbVBVR0U4OHZraVBBYmNXVVJoVG50UQ?oc=5",
+      "published_at": "2026-12-21T05:44:03-03:00",
+      "pillar": "assistencias",
+      "impact_level": "monitorar",
+      "summary": "Noticiário aponta a concentração de roubos de carros elétricos no estado do Rio de Janeiro, apesar da participação reduzida da frota eletrificada na região.",
+      "body_paragraphs": [
+        "Levantamentos recentes destacam que o Rio de Janeiro concentra grande parte dos roubos de veículos elétricos no país, mesmo possuindo uma parcela menor da frota total de eletrificados em circulação.",
+        "O cenário impõe desafios específicos para apólices de seguro e serviços de assistência técnica voltados a veículos de nova matriz energética."
       ],
-      "sector_impact": "Mantém o investimento institucional e a exposição contínua de marca da maior seguradora brasileira junto a grandes audiências no fechamento do ano."
+      "sector_impact": "Sinaliza riscos localizados para a subscrição de automóveis elétricos e acionamentos de assistência 24h."
     }
   ],
   "top_week": [
+    {
+      "id": "c1_7f2a77",
+      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
+      "published_at": "2026-12-22T10:27:07-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
+      "body_paragraphs": [
+        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
+        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
+      ],
+      "key_facts": [
+        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
+        "12 seguradoras avaliadas inicialmente no levantamento."
+      ],
+      "highlight_reason": "Tokio Marine assume a liderança do ranking de seguradoras de automóveis de 2026 com nota de 90,2 pontos."
+    },
+    {
+      "id": "c4_b14101",
+      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
+      "published_at": "2026-12-22T08:10:27-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
+      "body_paragraphs": [
+        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
+        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
+      ],
+      "key_facts": [
+        "20 situações de risco reunidas na nova diretriz da Susep.",
+        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
+      ],
+      "highlight_reason": "Susep estabelece novas diretrizes de PLD/FTP com 20 situações de maior risco para o setor de seguros."
+    },
     {
       "id": "c2_e109db",
       "title": "Zurich prevê alta de até 20% nos acionamentos de assistência e reforça operação de verão",
@@ -400,24 +497,23 @@
       "highlight_reason": "Manifestação oficial da Susep vedando reajustes unilaterais de contratos por mudança tributária."
     },
     {
-      "id": "c11_1d0daf",
+      "id": "c15_1d0daf",
       "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
       "source": "CQCS",
       "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
       "published_at": "2026-12-21T08:45:13-03:00",
       "pillar": "players",
       "impact_level": "alto",
-      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion. A transição consolida uma plataforma regional unificada em 16 mercados na América Latina.",
+      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion, joint venture da qual a Mapfre detém participação igualitária. A conclusão está prevista para o final de 2027.",
       "body_paragraphs": [
-        "A Solunion é uma joint venture de seguro de crédito e garantia detida igualitariamente com a Mapfre. O contrato de compra e venda de ações foi assinado e aguarda aprovações regulatórias e concorrenciais, com conclusão prevista para o final de 2027.",
-        "O movimento unifica a presença da marca na região, uma vez que o Brasil representava uma operação isolada estruturalmente."
+        "A Allianz Trade assinou contrato para incorporar suas operações brasileiras à Solunion, joint venture de seguro de crédito e garantia compartilhada com a Mapfre. A transação está condicionada a aprovações regulatórias e concorrenciais.",
+        "Com a conclusão prevista para o final de 2027, a unificação ampliará a atuação da Solunion para 16 mercados na América Latina, padronizando a oferta de serviços na região."
       ],
       "key_facts": [
-        "Integração das operações brasileiras da Allianz Trade à Solunion",
-        "Joint venture com participação igualitária da Mapfre",
-        "Previsão de conclusão da transação até o final de 2027"
+        "16 mercados alcançados pela plataforma regional na América Latina com a integração.",
+        "Previsão de conclusão da operação até o final de 2027."
       ],
-      "highlight_reason": "Aquisição e integração das operações da Allianz Trade no Brasil pela Solunion."
+      "highlight_reason": "Allianz Trade integra operações brasileiras à Solunion, redefinindo o mercado de seguro de crédito."
     },
     {
       "id": "c3_652e43",
@@ -574,51 +670,47 @@
         "Setembro de 2026: 160 ocorrências (-45,9%, mínima histórica para o mês)"
       ],
       "highlight_reason": "Salto de 70,6% nas indenizações do seguro do transportador em SP mesmo com queda de 32,4% nos roubos de carga é o dado atuarial mais surpreendente da semana."
-    },
-    {
-      "id": "c8_f146c3",
-      "title": "Mapfre e MAWDY montam ‘Operação Verão’ para o pico de assistências e sinistros",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/mapfre-e-mawdy-montam-operacao-verao-para-o-pico-de-assistencias-e-sinistros",
-      "published_at": "2026-12-17T14:31:51-03:00",
-      "pillar": "assistencias",
-      "impact_level": "alto",
-      "summary": "A Mapfre e sua unidade de assistência 24 horas, a MAWDY, colocaram em ação a 'Operação Verão' com reforço de prestadores e equipes para absorver o pico sazonal de acionamentos nas rodovias, litoral e áreas atingidas por temporais.",
-      "body_paragraphs": [
-        "A operação foi desenhada para responder simultaneamente ao aumento do fluxo de viagens nas festas de fim de ano e férias escolares e à maior incidência de chuvas intensas no verão brasileiro. O plano contempla ampliação da malha de prestadores credenciados e reforço nas centrais de atendimento e aviso de sinistro.",
-        "O dimensionamento se baseia na curva de demanda da última temporada: entre o fim de dezembro de 2025 e a primeira quinzena de janeiro de 2026, os chamados emergenciais ligados a veículos cresceram 10,5% em relação ao verão anterior.",
-        "Regionalmente, o estado de São Paulo — com destaque para a capital, Ribeirão Preto e Campinas — concentrou o maior volume de acionamentos, exigindo prontidão reforçada de guinchos, socorro mecânico e atendimento em corredores rodoviários estratégicos."
-      ],
-      "key_facts": [
-        "Alta de 10,5% nos chamados emergenciais veiculares na última temporada de verão",
-        "Principais polos de demanda: São Paulo, Ribeirão Preto e Campinas",
-        "Foco duplo: rodovias/litoral e eventos climáticos severos (temporais)"
-      ],
-      "highlight_reason": "Operação Verão da Mapfre e MAWDY escancara o desafio operacional de absorver alta de 10,5% nos chamados emergenciais de fim de ano."
-    },
-    {
-      "id": "c20_311d6c",
-      "title": "Sindipeças defende barreiras a veículos e peças da China",
-      "source": "AutoData Editora",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjhTRVpjN05tRm5zcHh0RnRIR19xZnVrNkMzdFVldlNYN1N1cnRsajVMVm40b09XYVpIVjkxS2dpa28yMWU4dUJOQmdVbldzdjJWRloxNktQNDlMNFZqWE9Kd2duT3pGdXBlUTlPMmZQQkpnbTE4TG9zVTllOXNDeVRmZ1dPelpwUzM4N1VVVXpYdFNsNE56RlZveVZjSjJnVDlGY1JYdkp5MGFtX3puOG1n?oc=5",
-      "published_at": "2026-12-17T14:00:00-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "alto",
-      "summary": "O Sindipeças passou a defender a adoção de barreiras comerciais contra a entrada crescente de veículos e autopeças fabricados na China, alertando para perda de competitividade da cadeia industrial local.",
-      "body_paragraphs": [
-        "Segundo reportagem da AutoData Editora, a entidade que representa os fabricantes brasileiros de autopeças elevou o tom diante do avanço acelerado das importações asiáticas, tanto de automóveis prontos — especialmente eletrificados — quanto de componentes destinados ao mercado de reposição.",
-        "A indústria local argumenta que a entrada de peças importadas com custos subsidiados pressiona margens, reduz o ritmo de investimentos em fábricas nacionais e cria risco de dependência externa no fornecimento de componentes de pós-venda.",
-        "Por outro lado, qualquer alteração tarifária ou barreira comercial tem efeito direto sobre o preço final de peças de reposição e sobre a disponibilidade de itens para veículos de marcas chinesas que já ganham participação relevante na frota circulante brasileira."
-      ],
-      "key_facts": [
-        "Sindipeças pede medidas de defesa comercial contra veículos e autopeças da China",
-        "Pressão afeta tanto montadoras quanto o mercado independente de reposição",
-        "Impacto potencial sobre custo médio de sinistro e preço de peças em 2027"
-      ],
-      "highlight_reason": "Defesa do Sindipeças por barreiras a veículos e peças chinesas abre debate tarifário com impacto direto nos custos do aftermarket em 2027."
     }
   ],
   "top_month": [
+    {
+      "id": "c1_7f2a77",
+      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
+      "published_at": "2026-12-22T10:27:07-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
+      "body_paragraphs": [
+        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
+        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
+      ],
+      "key_facts": [
+        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
+        "12 seguradoras avaliadas inicialmente no levantamento."
+      ],
+      "highlight_reason": "Destaque para o desempenho e liderança da Tokio Marine no ranking de seguradoras de auto de 2026."
+    },
+    {
+      "id": "c4_b14101",
+      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
+      "published_at": "2026-12-22T08:10:27-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
+      "body_paragraphs": [
+        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
+        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
+      ],
+      "key_facts": [
+        "20 situações de risco reunidas na nova diretriz da Susep.",
+        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
+      ],
+      "highlight_reason": "Normativa da Susep introduz rigor inédito em PLD/FTP para o mercado segurador nacional."
+    },
     {
       "id": "c11_1d0daf",
       "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
@@ -896,38 +988,6 @@
         "Demanda por jornada única e rastreabilidade em tempo real para o segurado"
       ],
       "highlight_reason": "Sintetiza a principal dor operacional em BPO de sinistros e jornada de assistência 24 horas no país."
-    },
-    {
-      "id": "c16_cde570",
-      "title": "Aliança Aftermarket Automotivo Brasil apresenta balanço do ano e amplia atuação para 2027​​",
-      "source": "Sincopeças-SP",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlM4OUFCSGZRbGg5czEzcEQzMFNYbjYxWWJUOFNDdFJvRThDNTBXanRtb3VldjBMY0piVTN5ZkJfS1pUZ2o5X1FwX1lMaVNwUS1yZmw3Q0J5RFd3MEttQlJUMnp6N1lncmVnTnRzUy1qUGFhX0JnWHljQVFtRmZvSWVwaGtZZ2RkUDZ6S3FjZGoxOVpBRkw2R3pjZXRaRlJfRW1uNDBINUZXZ2syY2RZS1BVanJYMFNsbTBOVlhvOUtDNE8wUDA4TUF6akVaQV9JR0ZB?oc=5",
-      "published_at": "2026-12-15T15:24:38-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "medio",
-      "summary": "A Aliança Aftermarket Automotivo Brasil apresentou o balanço de 2026 e anunciou ampliação de agenda para 2027.",
-      "highlight_reason": "Define prioridades estratégicas do aftermarket automotivo brasileiro para o próximo exercício."
-    },
-    {
-      "id": "c26_a4b93a",
-      "title": "Insurama, insurtech espanhola com mais de 1 milhão de clientes, chega ao Brasil com Tatiany Martins à frente da operação",
-      "source": "Sonho Seguro",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbzNqckZ1SUdrOUw3d1BGSTkwbTBPZEY0WkhDNlVwOFRIZS1fa2dMemdrTGY3SEI0aWxhcW9xRW9VX1NRZl9SMFRVTzdVemRDTTdQam1oYkk2RTN1QUtLYk0zTEVwQjZHQUxROHJESjlwRF9kaHdxU20xQ2luRGVxeG9mSS1vaEh0SnU5Z0JHUnJ0Y3RjZko3VDFRODNsUlF4ZHFvYzFVNWlLOTZVYTV5el9VNFZmQVFuMGhScDJid29uQ3p4SWJ6UmdlR3p1cmZ3QXRNSzcwS01Uay1qNDUyelhLOENXRDBIZExDd1h5UQ?oc=5",
-      "published_at": "2026-12-02T12:24:01-03:00",
-      "pillar": "dados-ia",
-      "impact_level": "medio",
-      "summary": "A insurtech espanhola Insurama, que soma mais de 1 milhão de clientes na Europa e América Latina, iniciou operação no Brasil sob liderança de Tatiany Martins.",
-      "body_paragraphs": [
-        "Segundo o portal Sonho Seguro, a chegada da Insurama reforça a atratividade do mercado brasileiro para modelos digitais de seguros embutidos, proteção de dispositivos e parcerias B2B2C com varejo e telecomunicações.",
-        "Com experiência internacional em jornadas totalmente digitais — desde a emissão simplificada até a gestão ágil de sinistros — a executiva Tatiany Martins assume a missão de estruturar parcerias locais e adaptar o portfólio às regras da SUSEP.",
-        "A movimentação soma-se à entrada de grandes varejistas no setor, como a Fast Shop, intensificando a disputa por seguros massificados de ticket acessível e alto volume."
-      ],
-      "key_facts": [
-        "Insurama supera 1 milhão de clientes fora do Brasil",
-        "Operação brasileira inicia sob comando de Tatiany Martins",
-        "Modelo focado em distribuição digital e parcerias B2B2C"
-      ],
-      "highlight_reason": "Desembarque da insurtech espanhola Insurama (1 milhão de clientes) amplia competição em seguros digitais e canais B2B2C."
     }
   ],
   "top_year": [
