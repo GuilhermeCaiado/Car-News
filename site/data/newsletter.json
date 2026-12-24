@@ -1,27 +1,27 @@
 {
   "meta": {
     "brand": "Car News",
-    "edition_date": "2026-12-22",
-    "edition_number": 3,
-    "generated_at": "2026-12-22T14:32:26-03:00",
+    "edition_date": "2026-12-24",
+    "edition_number": 4,
+    "generated_at": "2026-12-24T14:11:21-03:00",
     "window_label": "Últimas 48 horas",
     "sources_checked": 18,
     "sources_failed": 0
   },
   "daily_briefing": {
-    "headline": "Tokio Marine lidera ranking de auto, enquanto Susep endurece regras de PLD e dados de furtos revelam foco em motos",
+    "headline": "Indenizações de seguros de pessoas crescem e mercado debate desafios regulatórios e tecnológicos para 2027",
     "summary_paragraphs": [
-      "O mercado de seguros automotivos e de regulação financeira inicia a última semana do ano com novidades expressivas, destacando a liderança da Tokio Marine no ranking de seguradoras de auto de 2026 elaborado pelo iDinheiro, com pontuação de 90,2. Paralelamente, a Susep divulgou uma lista detalhada com 20 situações de risco para prevenção à lavagem de dinheiro, exigindo maior rigor de corretoras e seguradoras.",
-      "No campo da segurança e sinistralidade, novos levantamentos apontam que os furtos representam ao menos 60% das ocorrências veiculares em dezembro, com destaque para a vulnerabilidade de motocicletas que concentram alta porcentagem dos registros nas bases monitoradas, mesmo com quedas pontuais em regiões metropolitanas como a Grande São Paulo."
+      "O mercado de seguros e o aftermarket automotivo brasileiro registram forte movimentação no final de dezembro de 2026, com destaque para o crescimento das indenizações em seguros de pessoas e de crédito. Dados recentes apontam que o setor busca maior proximidade com a sociedade e eficiência operacional por meio de inteligência artificial.",
+      "Enquanto seguradoras e entidades debatem estratégias para ampliar a cultura do seguro e a segurança jurídica, o setor automotivo celebra a marca histórica de mais de 3 milhões de veículos emplacados em 2026, impulsionando a demanda por serviços e peças."
     ],
     "key_takeaways": [
-      "Tokio Marine alcança a primeira posição no ranking de melhores seguradoras de automóvel de 2026 com nota 90,2.",
-      "Susep publica lista de 20 operações e situações de maior risco para prevenção à lavagem de dinheiro (PLD/FTP).",
-      "Levantamentos indicam que furtos de veículos e motos se intensificam no período de festas de fim de ano."
+      "Indenizações de seguros de pessoas somam R$ 15,4 bilhões entre janeiro e outubro de 2026, alta de 5,4%.",
+      "Seguro de crédito em Sergipe registra alta de 148% nas indenizações pagas devido ao avanço da inadimplência.",
+      "Brasil supera 3 milhões de veículos emplacados em 2026, alcançando o maior volume em 12 anos."
     ],
     "radar_alert": {
-      "label": "ATENÇÃO REGULATÓRIA",
-      "text": "A nova diretriz da Susep sobre operações de maior risco para lavagem de dinheiro exige adaptação imediata nos processos de subscrição e conformidade das companhias."
+      "label": "Alerta de Sinistralidade",
+      "text": "O crescimento da inadimplência empresarial e os altos custos de reparação em veículos de luxo reforçam a necessidade de revisão de limites de cobertura e gestão de crédito."
     }
   },
   "weekly_briefing": {
@@ -79,307 +79,309 @@
   },
   "top_day": [
     {
-      "id": "c11_7a03e1",
-      "title": "Grupo Bradesco Seguros prepara expansão regional e novas oportunidades de negócios para corretores em 2027",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/grupo-bradesco-seguros-prepara-expansao-regional-e-novas-oportunidades-de-negocios-para-corretores-em-2027",
-      "published_at": "2026-12-22T11:57:26-03:00",
+      "id": "c1_0511a8",
+      "title": "Seguros entram em 2027 diante do desafio de proteger a renda das famílias e os investimentos do Brasil",
+      "source": "Sonho Seguro",
+      "url": "https://www.sonhoseguro.com.br/2026/12/seguros-entram-em-2027-diante-do-desafio-de-proteger-a-renda-das-familias-e-os-investimentos-do-brasil",
+      "published_at": "2026-12-24T12:24:18-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "O Grupo Bradesco Seguros planeja uma expansão regional e de portfólio para 2027, com foco em saúde, ecossistema de automóveis, vida e previdência. A estratégia inclui roadshows e capacitação intensiva para corretores.",
+      "summary": "O mercado de seguros brasileiro chega a 2027 com o desafio de ampliar sua participação na economia e proteger a renda das famílias. O início do novo mandato presidencial coloca em evidência a necessidade de recuperação econômica e proteção patrimonial.",
       "body_paragraphs": [
-        "O Grupo Bradesco Seguros estruturou sua estratégia comercial para 2027 com foco na expansão de produtos de Saúde para novas regiões, consolidação do ecossistema de Automóveis e novas oportunidades em Vida e Previdência.",
-        "A companhia pretende apoiar a rede de corretores por meio de encontros regionais, capacitações e roadshows, transformando a diversificação de portfólio realizada em 2026 em novas fontes de vendas."
+        "O mercado de seguros brasileiro chega a 2027 com uma oportunidade de ampliar sua participação na economia que vai além da venda de apólices. O quarto mandato do presidente Luiz Inácio Lula da Silva, com início em 5 de janeiro, evidencia questões essenciais ligadas à atividade seguradora.",
+        "A pauta central envolve a proteção da renda das famílias e a segurança dos investimentos realizados no país, consolidando o papel estratégico do setor na estabilidade financeira nacional."
       ],
-      "sector_impact": "Estimula a concorrência no canal de corretagem e amplia o leque de opções de produtos corporativos e de varejo."
+      "sector_impact": "Demanda foco estratégico das seguradoras na adaptação de produtos voltados à proteção de renda e estabilidade econômica para o próximo ciclo."
     },
     {
-      "id": "c2_cee4ba",
-      "title": "Furtos representam 61% das ocorrências veiculares em dezembro, mostra levantamento de três anos",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/auto-servicos/furtos-representam-61-das-ocorrencias-veiculares-em-dezembro-mostra-levantamento-de-tres-anos",
-      "published_at": "2026-12-22T11:43:53-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "Análise da Carsystem demonstra que os furtos representam pelo menos 60% das ocorrências veiculares monitoradas nos meses de dezembro entre 2023 e 2025. Motocicletas concentram a maior parte dos registros no período de festas de fim de ano.",
-      "body_paragraphs": [
-        "Levantamento da Carsystem com 7,2 mil registros de roubos e furtos aponta que os furtos lideram as ocorrências veiculares nos meses de dezembro dos últimos três anos. O cenário coincide com o aumento de viagens e circulação urbana nas festas de fim de ano.",
-        "As motocicletas representam 58,6% das ocorrências na base monitorada, exigindo atenção redobrada de condutores e empresas de rastreamento quanto a medidas preventivas."
-      ],
-      "key_facts": [
-        "60% ou mais de participação dos furtos nas ocorrências de dezembro.",
-        "7,2 mil registros analisados entre 2023 e 2025.",
-        "58,6% das ocorrências concentradas em motocicletas."
-      ],
-      "sector_impact": "Eleva a sinistralidade de curto prazo para carteiras de motocicletas e reforça a urgência de monitoramento ativo."
-    },
-    {
-      "id": "c8_4d26b3",
-      "title": "Mercado de motocicletas caminha para novo recorde e exige atenção à segurança e à preservação do patrimônio",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/auto-servicos/mercado-de-motocicletas-caminha-para-novo-recorde-e-exige-atencao-a-seguranca-e-a-preservacao-do-patrimonio",
-      "published_at": "2026-12-22T10:49:05-03:00",
+      "id": "c14_adcd69",
+      "title": "Brasil supera 3 milhões de veículos emplacados pela primeira vez desde 2014, mas o avanço dos importados preocupa a indústria",
+      "source": "Crusoé",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEljU01OZVNjWUh3MXMzN1piSENWU3FaM3hUWmJMcUcxcmh3Q2ZpYjU5Z3BCSmZQVnhROTRvb1cycjZVcUVQSExOLTQ2djVnQnJQR095QnlDMzBBam01NDJrOU9pcnNTaWx5bnpyQjdOWU9mSTZzQTZnendYWkxwUg?oc=5",
+      "published_at": "2026-12-23T20:41:00-03:00",
       "pillar": "aftermarket",
       "impact_level": "alto",
-      "summary": "O mercado brasileiro de motocicletas caminha para fechar 2026 com recorde de 2,42 milhões de unidades emplacadas, alta de 10% segundo a Fenabrave. A expansão impulsiona a demanda por segurança viária e proteção patrimonial.",
+      "summary": "O Brasil superou a marca de 3 milhões de veículos emplacados em 2026, patamar não alcançado desde 2014, embora o avanço dos veículos importados gere preocupações na indústria.",
       "body_paragraphs": [
-        "O setor de duas rodas no Brasil deve registrar novo recorde anual em 2026, com projeção de 2,42 milhões de motocicletas emplacadas, conforme dados da Fenabrave. O avanço de 10% sobre 2025 reflete tanto a mobilidade quanto o uso profissional.",
-        "Com o crescimento da frota voltada a serviços de entrega e subsistência de autônomos, a preservação do patrimônio e a contratação de proteções adequadas tornam-se essenciais para a sustentabilidade da atividade."
+        "O setor automotivo brasileiro registrou mais de 3 milhões de veículos emplacados em 2026, superando o patamar histórico de 2014. No entanto, o crescimento expressivo na participação de veículos importados gera debates na indústria nacional.",
+        "O avanço das vendas impacta diretamente a frota circulante e exige adaptações na cadeia de aftermarket e suprimentos de peças."
       ],
       "key_facts": [
-        "2,42 milhões de unidades emplacadas previstas para 2026.",
-        "10% de crescimento em relação ao volume de 2025."
+        "Mais de 3 milhões de veículos emplacados em 2026.",
+        "Primeira vez desde 2014 que o volume é alcançado."
       ],
-      "sector_impact": "Amplia o mercado potencial para seguradoras e empresas de rastreamento, elevando a relevância do segmento de duas rodas."
+      "sector_impact": "Expande o mercado potencial para seguros de automóveis e serviços de pós-venda, exigindo preparação logística para peças de importados."
     },
     {
-      "id": "c1_7f2a77",
-      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
+      "id": "c4_5ae4cf",
+      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
       "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
-      "published_at": "2026-12-22T10:27:07-03:00",
+      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
+      "published_at": "2026-12-23T14:18:56-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
+      "summary": "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, alta de 5,4%. A arrecadação do segmento alcançou R$ 69,6 bilhões no período.",
       "body_paragraphs": [
-        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
-        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
+        "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, montante 5,4% superior ao registrado em igual período de 2025. A arrecadação atingiu R$ 69,6 bilhões, com alta de 6,3%, segundo dados da Fenaprevi e Susep.",
+        "O seguro de Vida respondeu por 51% das indenizações (R$ 7,85 bilhões), seguido pelo Prestamista (23%) e Acidentes Pessoais (11%). Juntas, as três modalidades concentraram 85% dos sinistros pagos."
       ],
       "key_facts": [
-        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
-        "12 seguradoras avaliadas inicialmente no levantamento."
+        "R$ 15,4 bilhões pagos em indenizações até outubro de 2026.",
+        "Crescimento de 5,4% nas indenizações e 6,3% na arrecadação.",
+        "Seguro de Vida representou 51% do volume total pago."
       ],
-      "sector_impact": "Consolida a reputação de players com forte estrutura digital e financeira na preferência do consumidor e canais de comparação."
+      "sector_impact": "Indica expansão consistente da carteira de pessoas, exigindo eficiência na gestão de sinistros de alta recorrência como vida e prestamista."
     },
     {
-      "id": "c10_19c6ac",
-      "title": "IA especializada em seguros: como a Brick quer transformar decisões de sinistros e subscrição",
+      "id": "c6_8acb4b",
+      "title": "Indenizações do seguro de crédito crescem 148% em Sergipe",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/ia-especializada-em-seguros-como-a-brick-quer-transformar-decisoes-de-sinistros-e-subscricao",
-      "published_at": "2026-12-22T08:54:31-03:00",
-      "pillar": "dados-ia",
-      "impact_level": "alto",
-      "summary": "A Brick desenvolve tecnologia de inteligência artificial voltada a operações de seguros, automatizando análise de documentos, subscrição e detecção de fraudes. A plataforma mantém supervisão humana em decisões de maior impacto.",
-      "body_paragraphs": [
-        "A aplicação de inteligência artificial em seguros ganha tração com soluções especializadas como a desenvolvida pela Brick. A tecnologia utiliza agentes autônomos para leitura de documentos, cruzamento de dados e suporte à regulação de sinistros.",
-        "Segundo a liderança da empresa, o nível de automação se ajusta ao risco de cada decisão, preservando a atuação de especialistas humanos nos processos mais complexos para assegurar precisão e conformidade."
-      ],
-      "sector_impact": "Aumenta a eficiência operacional e reduz o tempo de resposta na subscrição e na análise antifraude de sinistros."
-    },
-    {
-      "id": "c4_b14101",
-      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
-      "published_at": "2026-12-22T08:10:27-03:00",
+      "url": "https://cqcs.com.br/noticia/indenizacoes-do-seguro-de-credito-crescem-148-em-sergipe",
+      "published_at": "2026-12-23T13:53:11-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
+      "summary": "As indenizações do seguro de crédito em Sergipe cresceram 148% nos primeiros nove meses de 2026, somando R$ 8,9 milhões. O avanço reflete o aumento da inadimplência empresarial no país.",
       "body_paragraphs": [
-        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
-        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
+        "O pagamento de indenizações do seguro de crédito em Sergipe mais que dobrou nos primeiros nove meses de 2026, alcançando R$ 8,9 milhões, alta de 148% sobre o mesmo período de 2025. A arrecadação subiu 257,9%, chegando a R$ 720 mil.",
+        "O cenário reflete as dificuldades financeiras das empresas e pequenos negócios, corroborado por dados da Serasa Experian que apontam recorde de 9,4 milhões de empresas inadimplentes no país."
       ],
       "key_facts": [
-        "20 situações de risco reunidas na nova diretriz da Susep.",
-        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
+        "Crescimento de 148% nas indenizações de seguro de crédito em Sergipe.",
+        "Indenizações somaram R$ 8,9 milhões até setembro de 2026.",
+        "9,4 milhões de empresas inadimplentes registradas no país."
       ],
-      "sector_impact": "O obrigatório endurecimento de compliance exigirá ajustes operacionais em canais de subscrição e emissão."
+      "sector_impact": "Alerta para riscos crescentes em carteiras de crédito corporativo, exigindo rigor na subscrição e provisionamento adequado."
     },
     {
-      "id": "c14_ce5563",
-      "title": "Inteligência Artificial supera mudanças climáticas e lidera ranking de riscos globais, aponta AXA no Brasil",
+      "id": "c8_d9b9d6",
+      "title": "Alexandre Arias, do Grupo Bradesco Seguros, é eleito Executivo de TI do Ano",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/inteligencia-artificial-supera-mudancas-climaticas-e-lidera-ranking-de-riscos-globais-aponta-axa-no-brasil",
-      "published_at": "2026-12-21T14:24:31-03:00",
-      "pillar": "dados-ia",
+      "url": "https://cqcs.com.br/noticia/alexandre-arias-do-grupo-bradesco-seguros-e-eleito-executivo-de-ti-do-ano",
+      "published_at": "2026-12-23T11:39:23-03:00",
+      "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "O Future Risks Report 2026 da AXA aponta que os riscos relacionados à Inteligência Artificial e Big Data superaram as mudanças climáticas, assumindo a liderança global das preocupações de especialistas pela primeira vez.",
+      "summary": "Alexandre Arias, diretor de Tecnologia do Grupo Bradesco Seguros, foi eleito Executivo de TI do Ano 2026 na categoria Seguradoras. O reconhecimento destaca o projeto de atendimento com inteligência artificial.",
       "body_paragraphs": [
-        "A edição de 2026 do Future Risks Report, estudo global realizado pela AXA em parceria com a Ipsos, revelou que os riscos associados à Inteligência Artificial e ao Big Data ultrapassaram as mudanças climáticas como principal preocupação de especialistas.",
-        "A pesquisa, que ouviu mais de 28 mil pessoas em 19 países incluindo o Brasil, destaca que 85% dos entrevistados percebem lacunas expressivas entre reconhecer as ameaças tecnológicas e estar preparado para mitigá-las."
+        "O diretor de Tecnologia do Grupo Bradesco Seguros, Alexandre Arias, conquistou o primeiro lugar na categoria Seguradoras do prêmio Executivo de TI do Ano 2026, concedido pelo IT Forum. O executivo foi premiado pela condução do projeto Atendimento Empowered AI.",
+        "A iniciativa modernizou a Central de Relacionamento da companhia com computação em nuvem, integração de canais e aplicação de inteligência artificial, visando simplificar processos e aprimorar a experiência de clientes e corretores."
       ],
       "key_facts": [
-        "Primeira vez em 13 anos que riscos de IA superam mudanças climáticas no estudo.",
-        "28 mil pessoas ouvidas em 19 países.",
-        "85% apontam lacunas de preparo frente às ameaças."
+        "Premiação concedida pelo IT Forum na 25ª edição.",
+        "Projeto premiado: Atendimento Empowered AI."
       ],
-      "sector_impact": "Direciona o foco de gestores de risco corporativo e seguradoras para a necessidade de coberturas cibernéticas e governança de dados."
+      "sector_impact": "Valida a estratégia de transformação digital e adoção de inteligência artificial em centrais de relacionamento no setor segurador."
     },
     {
-      "id": "c15_1d0daf",
-      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
+      "id": "c9_b86008",
+      "title": "Lei do Contrato de Seguro reforça importância do atendimento integrado na gestão de sinistros",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
-      "published_at": "2026-12-21T08:45:13-03:00",
-      "pillar": "players",
+      "url": "https://cqcs.com.br/noticia/lei-do-contrato-de-seguro-reforca-importancia-do-atendimento-integrado-na-gestao-de-sinistros",
+      "published_at": "2026-12-23T11:07:48-03:00",
+      "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion, joint venture da qual a Mapfre detém participação igualitária. A conclusão está prevista para o final de 2027.",
+      "summary": "A proximidade de um ano da vigência da Lei do Contrato de Seguro destaca a necessidade de integração entre atendimento, back office e sinistros. Reclamações em canais de atendimento exigem revisão de processos.",
       "body_paragraphs": [
-        "A Allianz Trade assinou contrato para incorporar suas operações brasileiras à Solunion, joint venture de seguro de crédito e garantia compartilhada com a Mapfre. A transação está condicionada a aprovações regulatórias e concorrenciais.",
-        "Com a conclusão prevista para o final de 2027, a unificação ampliará a atuação da Solunion para 16 mercados na América Latina, padronizando a oferta de serviços na região."
+        "A integração entre atendimento ao consumidor, back office e gestão de sinistros ganha relevância com a proximidade de um ano da entrada em vigor da Lei nº 15.040/2024. Dados do Consumidor.gov.br mostram índices expressivos de problemas em SACs e negativas de cobertura em 2025.",
+        "Especialistas apontam que a digitalização voltada apenas à redução de custos reduziu o contato direto, gerando gargalos na resolução de sinistros que precisam ser corrigidos."
       ],
       "key_facts": [
-        "16 mercados alcançados pela plataforma regional na América Latina com a integração.",
-        "Previsão de conclusão da operação até o final de 2027."
+        "8,18% dos problemas em 2025 envolveram demandas de SAC não resolvidas.",
+        "9,35% das reclamações relacionaram-se a negativas de cobertura ou demora na indenização."
       ],
-      "sector_impact": "Reconfigura o mercado de seguro de crédito e garantia no Brasil, fortalecendo a sinergia entre grandes grupos internacionais."
+      "sector_impact": "Exige revisão nos fluxos de atendimento e operação de sinistros para garantir conformidade regulatória e melhoria na experiência do segurado."
     },
     {
-      "id": "c5_f84d8f",
-      "title": "Roubos e furtos de motos caem 15,7% na Grande São Paulo",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/roubos-e-furtos-de-motos-caem-157-na-grande-sao-paulo",
-      "published_at": "2026-12-22T11:18:19-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "Levantamento da Ituran Brasil com dados da SSP-SP aponta queda de 15,7% nos roubos e furtos de motos de até 499 cilindradas na Grande São Paulo entre janeiro e outubro de 2026. Os roubos recuaram 32,5% no período.",
+      "id": "c15_883a7c",
+      "title": "Brasil supera 3 milhões de carros vendidos em 2026, maior número em 12 anos",
+      "source": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUzRCVC1Xd1pGY19pTFFVbHNwNTVUb1psZUpMVU5pMDE0SVVUX1FZNHQ5VTZ6ai1lRUpQbzZaN1pITUdTZ2hKbWo0dDRHaUE0Q3lHQWMydHRqSFh6WTZ5alhkdFlkZE5VSHlxaEZJRi1KVHBzNHp6Zl9mdzUwV19kdkx6b1ZmME5OUnkzbmY5cUlJa2E1Q3FIMUtxOHMzQ3pPWnV1TUQtNUVVdUgyQ1F1aExTRGhvQml6R2o0M2hYZUhGR285V1l3ZXNQbHVYeS1JVTNlY0VVNy1oSG85WUZmczdtUm83V2dsUnJtN3dlbEpVTUpG?oc=5",
+      "published_at": "2026-12-23T11:05:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "As vendas de carros no Brasil ultrapassaram 3 milhões de unidades em 2026, configurando o maior volume registrado nos últimos 12 anos.",
       "body_paragraphs": [
-        "A segurança de motocicletas de baixa e média cilindrada na Grande São Paulo registrou melhora parcial no acumulado de janeiro a outubro de 2026, com queda de 15,7% no total de ocorrências em relação ao ano anterior, totalizando 18,7 mil registros.",
-        "Enquanto os roubos despencaram 32,5% e passaram a representar 67% dos casos, os furtos mantiveram forte expressividade, respondendo por quase três em cada quatro ocorrências na região metropolitana."
+        "O mercado interno de automóveis encerrou 2026 com mais de 3 milhões de unidades vendidas, marcando o maior volume comercializado em um período de 12 anos.",
+        "O resultado reflete a recuperação do consumo e o dinamismo das redes de distribuição e financiamento automotivo."
       ],
       "key_facts": [
-        "15,7% de queda no total de roubos e furtos de motos na Grande São Paulo.",
-        "18.797 registros computados de janeiro a outubro de 2026.",
-        "32,5% de redução específica na modalidade de roubo."
+        "Mais de 3 milhões de carros vendidos em 2026.",
+        "Maior número de vendas em 12 anos."
       ],
-      "sector_impact": "Alivia parcialmente a sinistralidade de motocicletas na praça paulista, embora os furtos permaneçam como principal vetor de risco."
+      "sector_impact": "Impulsiona a renovação da frota nacional, gerando novas oportunidades de emissão de apólices de seguros e acionamento de assistências."
     },
     {
-      "id": "c6_34f015",
-      "title": "Mapfre projeta superar 400 mil apólices de seguros inclusivos",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/mapfre-projeta-superar-400-mil-apolices-de-seguros-inclusivos",
-      "published_at": "2026-12-22T10:41:56-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "O programa de seguros inclusivos 'Ao Teu Lado', da Mapfre, projeta superar 400 mil apólices em 2026 nas operações no Brasil, Peru e Colômbia. O volume representa alta de 60% frente à estimativa inicial.",
-      "body_paragraphs": [
-        "A Mapfre deve encerrar o ano superando a marca de 400 mil apólices emitidas por meio do programa de seguros inclusivos 'Ao Teu Lado'. A iniciativa atua no Brasil, Peru e Colômbia com foco em trabalhadores autônomos e famílias de baixa renda.",
-        "O resultado supera em 60% a meta inicial do programa, reforçando a estratégia de inclusão financeira e mitigação de riscos para microempreendedores na América Latina."
-      ],
-      "key_facts": [
-        "400 mil apólices projetadas para o programa em 2026.",
-        "60% de aumento em relação à estimativa inicial."
-      ],
-      "sector_impact": "Indica a viabilidade comercial e o apetite de grandes grupos por produtos massificados de baixo custo e alta capilaridade."
-    },
-    {
-      "id": "c3_19fd34",
-      "title": "Salesforce destaca soluções para corretores organizarem carteiras e identificarem oportunidades de negócios",
+      "id": "c2_4527d7",
+      "title": "Bradesco Seguros participa de podcast sobre a importância da união do mercado para ampliar a cultura do seguro",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/salesforce-destaca-solucoes-para-corretores-organizarem-carteiras-e-identificarem-oportunidades-de-negocios",
-      "published_at": "2026-12-22T10:14:56-03:00",
+      "url": "https://cqcs.com.br/noticia/bradesco-seguros-participa-de-podcast-sobre-a-importancia-da-uniao-do-mercado-para-ampliar-a-cultura-do-seguro",
+      "published_at": "2026-12-23T13:45:43-03:00",
       "pillar": "seguros",
       "impact_level": "medio",
-      "summary": "A Salesforce destaca a importância do uso de CRM para corretores de seguros organizarem carteiras e otimizarem renovações. A centralização de dados visa reduzir perdas de visibilidade comercial em planilhas dispersas.",
+      "summary": "A Bradesco Seguros participou do podcast SinPodOuvir para debater a união do mercado na disseminação da cultura do seguro. A iniciativa integra a campanha Amanhã Seguro, promovida pelo Sincor-SP e Sindseg-SP.",
       "body_paragraphs": [
-        "A gestão de carteiras de clientes por corretores de seguros ganha foco com soluções de CRM apresentadas pela Salesforce. A ferramenta busca unificar contatos, histórico de atendimento e dados de apólices fragmentados em planilhas e e-mails.",
-        "Segundo executivos da empresa, a centralização de informações melhora o planejamento antecipado de campanhas de renovação, momento chave para a validação da relação com o segurado."
+        "A Bradesco Auto/RE participou de um episódio do SinPodOuvir, podcast do Sincor-SP, que reuniu representantes do mercado segurador para discutir a importância da união entre seguradoras, corretores e entidades. A seguradora foi representada por Luiz Carlos Gomes, Superintendente Sênior Regional.",
+        "Sob o tema 'A união do mercado de seguros na construção de um amanhã mais seguro', a conversa integrou a campanha Amanhã Seguro. O debate focou em aproximar o seguro da sociedade e ampliar o acesso à proteção."
       ],
-      "sector_impact": "Acelera a digitalização da rotina de corretagem e melhora a retenção de clientes por meio de inteligência de dados."
+      "sector_impact": "Fortalece o canal de corretagem e enfatiza a importância de parcerias estratégicas para a penetração de novos produtos no varejo."
     },
     {
-      "id": "c9_f0eb1a",
-      "title": "Entre IPVA e IPTU, seguro mais barato disputa espaço no orçamento familiar",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/auto-servicos/entre-ipva-e-iptu-seguro-mais-barato-disputa-espaco-no-orcamento-familiar",
-      "published_at": "2026-12-22T10:08:48-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "Levantamento da Loovi aponta que 82% de seus clientes nunca haviam contratado seguro automotivo antes, refletindo a expansão de modelos acessíveis. O movimento acompanha dados da CNseg sobre a penetração nas classes D e E.",
-      "body_paragraphs": [
-        "O seguro automotivo no Brasil passa por um processo de democratização, impulsionado por formatos mais acessíveis voltados a veículos usados e novos perfis de motoristas. Dados da Loovi mostram que 82% de sua base nunca teve seguro de automóvel.",
-        "A tendência corrobora pesquisas da CNseg que indicam o avanço da contratação de proteções veiculares entre consumidores das classes D e E, competindo com despesas sazonais de início de ano."
-      ],
-      "key_facts": [
-        "82% dos clientes da Loovi contratam seguro veicular pela primeira vez."
-      ],
-      "sector_impact": "Abre novas frentes de receita para insurtechs e seguradoras focadas em produtos simplificados e de menor custo."
-    },
-    {
-      "id": "c13_edeaed",
-      "title": "Zurich entra nos últimos dias da Vida Premia para o seguro Vida PME",
+      "id": "c7_d03d67",
+      "title": "Fim de ano e férias de janeiro reforçam a importância do seguro viagem",
       "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/zurich-entra-nos-ultimos-dias-da-vida-premia-para-o-seguro-vida-pme",
-      "published_at": "2026-12-21T14:17:44-03:00",
+      "url": "https://cqcs.com.br/noticia/fim-de-ano-e-ferias-de-janeiro-reforcam-a-importancia-do-seguro-viagem",
+      "published_at": "2026-12-23T13:22:41-03:00",
       "pillar": "seguros",
       "impact_level": "medio",
-      "summary": "A campanha 'Vida Premia', da Zurich Seguros para o produto Vida PME, encerra o prazo em 30 de dezembro oferecendo comissões de agenciamento de 100% a 200%. A ação acompanha flexibilizações nas regras de aceitação.",
+      "summary": "O seguro viagem registrou alta de 6,6% no Brasil entre janeiro e setembro de 2026, com expansão de 12,2% nas regiões Norte e Nordeste. O período de festas e férias impulsiona a procura pela cobertura.",
       "body_paragraphs": [
-        "Corretores de seguros têm até o dia 30 de dezembro para participar da campanha 'Vida Premia' da Zurich Seguros, voltada ao segmento de Vida PME. A seguradora oferece agenciamento variável de 100% a 200% conforme o valor da apólice.",
-        "A campanha ocorre após a revisão de critérios de aceitação da seguradora, que elevou a idade máxima de ingresso e o capital segurado máximo, além de flexibilizar a transferência de carteiras."
+        "Dados da Confederação Nacional das Seguradoras (CNseg) indicam que o seguro viagem cresceu 6,6% no Brasil nos primeiros nove meses de 2026. Nas regiões Norte e Nordeste, o avanço foi de 12,2%, excluindo alguns estados.",
+        "A alta acompanha o aumento da movimentação turística durante o final de ano e as férias de janeiro, reforçando a importância da assistência em deslocamentos nacionais e internacionais."
       ],
       "key_facts": [
-        "30 de dezembro como prazo final da campanha de vendas.",
-        "100% a 200% de agenciamento pago pela seguradora por faixa de apólice."
+        "Crescimento de 6,6% no segmento de seguro viagem no Brasil.",
+        "Alta de 12,2% nas regiões Norte e Nordeste."
       ],
-      "sector_impact": "Incentiva a produção de seguros de vida para pequenas e médias empresas no fechamento do calendário anual."
+      "sector_impact": "Confirma a sazonalidade positiva para o segmento de viagem, exigindo capacidade de atendimento em redes de assistência internacional."
     },
     {
-      "id": "c12_c3174d",
+      "id": "c10_49a725",
+      "title": "Colisão entre Porsche e Tiguan reforça importância dos limites de cobertura para terceiros",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/colisao-entre-porsche-e-tiguan-reforca-importancia-dos-limites-de-cobertura-para-terceiros",
+      "published_at": "2026-12-23T10:52:47-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Colisão entre carros de luxo reforça a importância da contratação adequada de limites de responsabilidade civil facultativa (RCF-V). Especialistas lembram que custos de reparação elevados exigem atenção nas apólices.",
+      "body_paragraphs": [
+        "Acidentes envolvendo veículos de luxo e carros populares evidenciam dúvidas sobre a reparação de danos a terceiros. O episódio destaca a relevância do seguro de responsabilidade civil facultativa de veículos (RCF-V) para cobrir danos materiais e corporais.",
+        "Executivos do mercado reforçam que a determinação da indenização segue os limites contratados na apólice, independentemente do valor comercial do veículo envolvido no sinistro."
+      ],
+      "sector_impact": "Oportunidade para corretores revisarem limites de cobertura de RCF-V com os segurados, evitando exposições financeiras em sinistros de grande monta."
+    },
+    {
+      "id": "c5_6fe105",
+      "title": "Mapfre mira 400 mil apólices de seguros inclusivos na América Latina",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/mapfre-mira-400-mil-apolices-de-seguros-inclusivos-na-america-latina",
+      "published_at": "2026-12-22T14:52:05-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A Mapfre projeta ultrapassar 400 mil apólices do programa de seguros inclusivos Ao Teu Lado em 2026. O volume representa alta de 60% frente à estimativa inicial nas operações da América Latina.",
+      "body_paragraphs": [
+        "A Mapfre projeta superar 400 mil apólices do programa de seguros inclusivos Ao Teu Lado em 2026, considerando Brasil, Peru e Colômbia. O resultado supera em 60% a estimativa inicial da companhia.",
+        "Com três anos de existência, o programa oferece proteções acessíveis para autônomos, pequenos empreendedores e famílias de baixa renda, mitigando impactos financeiros de imprevistos."
+      ],
+      "key_facts": [
+        "Projeção de mais de 400 mil apólices em 2026.",
+        "Crescimento de 60% acima da estimativa inicial."
+      ],
+      "sector_impact": "Demonstra o potencial de expansão de microseguros e produtos inclusivos em mercados emergentes da América Latina."
+    },
+    {
+      "id": "c12_f3d751",
+      "title": "BRASIL: Gecex prorroga vigência de ex-tarifários para autopeças não produzidas",
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFhCX0k4dHdadmQyUXU3bkJQUDFad21LMDdObk1OSFRxZ19VaWdHS19yOE1BMEhfNElYdGFYbTRKNkJvZ2R6T2FqLUVib241am9GeWZtWkhwNDJCeko0WkZ0WmlOQWZjaGhKR1hrMW82NC1tSzFDRnJaaERuQVpMcTNISHo0dXBDQThfNWp1SHpNTHVhLWpmNFRBU0hqRXNQcGpDTGcyMXF5R2dLaGRTQ1dJTWJ4MVE?oc=5",
+      "published_at": "2026-12-23T13:28:43-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "monitorar",
+      "summary": "O Gecex prorrogou a vigência de ex-tarifários aplicáveis a autopeças não produzidas no Brasil, impactando a cadeia de suprimentos do setor automotivo.",
+      "body_paragraphs": [
+        "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) oficializou a prorrogação da vigência de ex-tarifários para autopeças que não possuem produção nacional equivalente.",
+        "A medida visa mitigar custos de importação de componentes essenciais para a cadeia automotiva e de reparação."
+      ],
+      "sector_impact": "Favorece a contenção de custos na importação de peças de reposição de alta complexidade tecnológica para veículos comercializados no Brasil."
+    },
+    {
+      "id": "c13_7f1a9d",
+      "title": "Vaga de Assistente Administrativo Funilaria e Pintura — Uberlândia (MG)",
+      "source": "PIRANOT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDYzVy1CMmVZSXJWTjNIQTRsVVpmQlZ5SGQtREdfTS1UamNRaUJidGZ3R1FpdU5hV0lQRVZ3ejJpcmdFdzJ4Q3lGQ2k3TkhYTHlMUXEzR1FydmxxNEVfOHM0YlJFbkM0ZVFhTE1mS0RBZXhoUlp1aWNfTkMxRkFvZlBRWWNRZTVCNmNUNjlVR2p2ak9wU2U0b3FB?oc=5",
+      "published_at": "2026-12-23T12:37:40-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "monitorar",
+      "summary": "O mercado de funilaria e pintura registra abertura de vaga para Assistente Administrativo em Uberlândia (MG), refletindo a dinâmica operacional do aftermarket local.",
+      "body_paragraphs": [
+        "Foi aberta oportunidade de emprego para a função de Assistente Administrativo em oficina de funilaria e pintura na cidade de Uberlândia, em Minas Gerais.",
+        "A movimentação ilustra a rotina de contratações e operação das redes de reparação automotiva vinculadas à rede de atendimento de sinistros."
+      ],
+      "sector_impact": "Indica demanda por suporte administrativo em redes de reparação, alinhado ao fluxo de atendimento de sinistros de automóveis."
+    },
+    {
+      "id": "c3_5068ac",
+      "title": "Jornalistas têm mais prazo para disputar prêmio de R$ 230 mil em seguros",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/jornalistas-tem-mais-prazo-para-disputar-premio-de-r-230-mil-em-seguros",
+      "published_at": "2026-12-23T09:22:17-03:00",
+      "pillar": "seguros",
+      "impact_level": "monitorar",
+      "summary": "O prazo de inscrições para o 9º Prêmio de Jornalismo em Seguros foi estendido até 22 de janeiro de 2027. A premiação total é de R$ 230 mil para trabalhos sobre o setor.",
+      "body_paragraphs": [
+        "Jornalistas de todo o país ganharam mais tempo para inscrever trabalhos no 9º Prêmio de Jornalismo em Seguros, com prazo estendido até 22 de janeiro de 2027. A premiação total é de R$ 230 mil para produções que abordem o mercado de seguros e seus impactos socioeconômicos.",
+        "A iniciativa é promovida conjuntamente pela Escola de Negócios e Seguros (ENS), pela Confederação Nacional das Seguradoras (CNseg) e pela Federação Nacional dos Corretores de Seguros (Fenacor)."
+      ],
+      "key_facts": [
+        "Premiação total de R$ 230 mil.",
+        "Prazo estendido até 22 de janeiro de 2027."
+      ],
+      "sector_impact": "Contribui para a visibilidade institucional do setor de seguros na mídia especializada e de grande circulação."
+    },
+    {
+      "id": "c11_c3174d",
       "title": "Autoglass aponta São Paulo como líder em substituição de vidros laterais após roubos e furtos de veículos...",
       "source": "SEGS Portal Nacional",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGxGbG4wUWpkc1AzU01NU2xCYXFVXzVnTmx5aTN5VnJhazhDbU5lM2cxb3g1TUlIQlRLVDBidFRVSE1uMlNlQ2dhb1pzcV9EYk0xMTlaejVYSXktdVZlMmN1eHpoS3NqTUpCWXo4TnF5NFBtbzA2SlZ5YmVnQUp1NE1HU19OcXF6Wk1IdWl6NjRfcVBYR2JFeHFXMUdwcWJjUGx4R2NyV2VqZXZHbUpJUkdNdnBtcmYyRU1SOXJtUzhVdExiWmxGUGVYNGkwcVdldUd1VUFWTmhOSmNm0gHiAUFVX3lxTFBzZzBLRmdUM2c0b1UyclJ3clpiNTZKdXFDRE5HTFRjYXpUbEFXYjRGZnJxc2NNWlhlTXZGcU55MnRvdDBoMHdKbEVUaHBtdGF5ejQxOWJfb0Vna1djZ09rcjBHTVhkMEFGS0lMX0J4VXVIRUdTaWVtUDhVelpFOEFqSW1DZXd3b2VQYnVnTWpGanlSSXlZVHp3Qm1EU3lNaEJPRUV4VDBHbTBGdHdJaENwOWMyWnk1YXlDZGpSbTkyMGJ4anBoanlYRkFNejhWZmd0WHBWMXpRbG9lUFNhdXNfQUE?oc=5",
-      "published_at": "2026-12-22T14:23:29-03:00",
+      "published_at": "2026-12-22T18:16:59-03:00",
       "pillar": "players",
       "impact_level": "monitorar",
-      "summary": "A Autoglass aponta o estado de São Paulo como líder em substituição de vidros laterais em decorrência de roubos e furtos de veículos, refletindo a concentração de ocorrências na região.",
+      "summary": "A Autoglass apontou o estado de São Paulo como líder em substituição de vidros laterais após ocorrências de roubos e furtos de veículos.",
       "body_paragraphs": [
-        "Dados divulgados pela Autoglass destacam o estado de São Paulo na liderança nacional de demandas por substituição de vidros laterais após episódios de roubos e furtos de veículos.",
-        "O indicador reforça o impacto da criminalidade urbana sobre o mercado de reposição de vidros automotivos e acionamentos de seguradoras."
+        "Levantamento da Autoglass destacou o estado de São Paulo na liderança nacional em termos de substituição de vidros laterais decorrentes de episódios de roubos e furtos de veículos.",
+        "O dado mapeia o comportamento da sinistralidade em reposição de vidros no principal mercado automotivo do país."
       ],
-      "sector_impact": "Sinaliza alta demanda sazonal e regional para a cadeia logística de reposição de vidros automotivos."
-    },
-    {
-      "id": "c7_839c80",
-      "title": "Tokio Marine lidera ranking das melhores Seguradoras de Automóvel de 2026",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/premiadas-reconhecidas/tokio-marine-lidera-ranking-das-melhores-seguradoras-de-automovel-de-2026",
-      "published_at": "2026-12-22T10:57:28-03:00",
-      "pillar": "seguros",
-      "impact_level": "monitorar",
-      "summary": "A Tokio Marine foi confirmada na liderança do ranking de seguradoras de automóveis de 2026 pelo portal iDinheiro, alcançando 90,2 pontos. O reconhecimento avaliou solidez financeira e eficiência em sinistros.",
-      "body_paragraphs": [
-        "O portal iDinheiro destacou a Tokio Marine na primeira colocação entre as melhores seguradoras de automóvel de 2026. A companhia obteve 90,2 pontos com base em indicadores públicos e de atendimento.",
-        "A avaliação contemplou critérios como transparência, canais digitais de comunicação e presença de mercado."
-      ],
-      "key_facts": [
-        "90,2 pontos de pontuação final para a líder do ranking."
-      ],
-      "sector_impact": "Reforça parâmetros de excelência em atendimento que servem de benchmark para o segmento de automóveis."
-    },
-    {
-      "id": "c16_b5e0cf",
-      "title": "Por que a Localiza vende carros seminovos se lucra com o aluguel",
-      "source": "Investidor Sardinha",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXBxNTh2YWV6UnNTRGJwaDNwQlJ5b1I5dmw2YXFabldaMXNpWVFHWFQ1Yzhhc2ZzY3NTSjNOMW42RzVSeFdCTXk3eG9YY1VfZmVlUUdHc3I4VU02RFJNQWZHbTc2UzJobGtVcmVtc1E4VU03RFlKN2FBQlNyNXRrT0dxMUw?oc=5",
-      "published_at": "2026-12-21T22:37:24-03:00",
-      "pillar": "players",
-      "impact_level": "monitorar",
-      "summary": "Análise de mercado discute o modelo de negócio da Localiza na comercialização de veículos seminovos em paralelo à sua principal atividade de aluguel de frotas e automóveis.",
-      "body_paragraphs": [
-        "Publicações especializadas em investimentos examinam a estratégia da Localiza na venda de carros seminovos, atividade que compõe o ciclo operacional de renovação de frota das locadoras.",
-        "O processo de desmobilização de ativos equilibra as margens do setor de aluguel com o mercado de revenda de veículos."
-      ],
-      "sector_impact": "Permite monitorar a dinâmica de desova de frota das locadoras e seus reflexos nos preços do aftermarket e seminovos."
-    },
-    {
-      "id": "c17_ca59ec",
-      "title": "Rio concentra roubos de carros elétricos apesar de frota pequena",
-      "source": "Correio do Povo Penedo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOemJ2QWZLazBXUUNETl9sMmVWM2tib1FMS3hTY0t3NVhDemlTVlZjNm9GaTF0YVF5ajJDUm0xOGxhQUYwdGd2MTdTb1dVOUhyZ1NoaGpiQ1hZNVlBYUJMYmpQejhYN01GZXc1bnlNbHpjdlVlcERsZEVORmRaWHQ4Sy15VVM4eWhrY0NMSy01OTE5aXFUbjI3Y0gzLUdSbjRGbVBVR0U4OHZraVBBYmNXVVJoVG50UQ?oc=5",
-      "published_at": "2026-12-21T05:44:03-03:00",
-      "pillar": "assistencias",
-      "impact_level": "monitorar",
-      "summary": "Noticiário aponta a concentração de roubos de carros elétricos no estado do Rio de Janeiro, apesar da participação reduzida da frota eletrificada na região.",
-      "body_paragraphs": [
-        "Levantamentos recentes destacam que o Rio de Janeiro concentra grande parte dos roubos de veículos elétricos no país, mesmo possuindo uma parcela menor da frota total de eletrificados em circulação.",
-        "O cenário impõe desafios específicos para apólices de seguro e serviços de assistência técnica voltados a veículos de nova matriz energética."
-      ],
-      "sector_impact": "Sinaliza riscos localizados para a subscrição de automóveis elétricos e acionamentos de assistência 24h."
+      "sector_impact": "Monitorar a demanda por reposição de vidros e impacto na cadeia logística de fornecedores e seguradoras no estado de São Paulo."
     }
   ],
   "top_week": [
+    {
+      "id": "c14_adcd69",
+      "title": "Brasil supera 3 milhões de veículos emplacados pela primeira vez desde 2014, mas o avanço dos importados preocupa a indústria",
+      "source": "Crusoé",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEljU01OZVNjWUh3MXMzN1piSENWU3FaM3hUWmJMcUcxcmh3Q2ZpYjU5Z3BCSmZQVnhROTRvb1cycjZVcUVQSExOLTQ2djVnQnJQR095QnlDMzBBam01NDJrOU9pcnNTaWx5bnpyQjdOWU9mSTZzQTZnendYWkxwUg?oc=5",
+      "published_at": "2026-12-23T20:41:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "O Brasil superou a marca de 3 milhões de veículos emplacados em 2026, patamar não alcançado desde 2014, embora o avanço dos veículos importados gere preocupações na indústria.",
+      "body_paragraphs": [
+        "O setor automotivo brasileiro registrou mais de 3 milhões de veículos emplacados em 2026, superando o patamar histórico de 2014. No entanto, o crescimento expressivo na participação de veículos importados gera debates na indústria nacional.",
+        "O avanço das vendas impacta diretamente a frota circulante e exige adaptações na cadeia de aftermarket e suprimentos de peças."
+      ],
+      "key_facts": [
+        "Mais de 3 milhões de veículos emplacados em 2026.",
+        "Primeira vez desde 2014 que o volume é alcançado."
+      ],
+      "highlight_reason": "Marca histórica de mais de 3 milhões de veículos emplacados em 2026, impactando frota e aftermarket."
+    },
+    {
+      "id": "c4_5ae4cf",
+      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
+      "published_at": "2026-12-23T14:18:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, alta de 5,4%. A arrecadação do segmento alcançou R$ 69,6 bilhões no período.",
+      "body_paragraphs": [
+        "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, montante 5,4% superior ao registrado em igual período de 2025. A arrecadação atingiu R$ 69,6 bilhões, com alta de 6,3%, segundo dados da Fenaprevi e Susep.",
+        "O seguro de Vida respondeu por 51% das indenizações (R$ 7,85 bilhões), seguido pelo Prestamista (23%) e Acidentes Pessoais (11%). Juntas, as três modalidades concentraram 85% dos sinistros pagos."
+      ],
+      "key_facts": [
+        "R$ 15,4 bilhões pagos em indenizações até outubro de 2026.",
+        "Crescimento de 5,4% nas indenizações e 6,3% na arrecadação.",
+        "Seguro de Vida representou 51% do volume total pago."
+      ],
+      "highlight_reason": "Dados consolidados sobre o pagamento de R$ 15,4 bilhões em seguros de pessoas até outubro de 2026."
+    },
     {
       "id": "c1_7f2a77",
       "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
@@ -628,51 +630,29 @@
         "Foco: automação, IA e padronização da regulação de sinistros auto"
       ],
       "highlight_reason": "Alcance de 19 milhões de veículos na Autoinsp entre as maiores seguradoras evidencia a consolidação de plataformas digitais na gestão de sinistros auto."
-    },
-    {
-      "id": "c13_0cfd91",
-      "title": "São Paulo lidera ranking de trocas de vidros automotivos",
-      "source": "R7",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVURWNUJjZHhia0l0d3V0VXZvTnBfejQ4WG84eGliY0Itd210c2FBY0dJcWxFbllsRlRsSnZCU3dtdnp0VFIxMjVpZy1kLUNkNUswRUktQmZaZVdTN0FvaU9zdmxlbzRXdHIzbmVGdGljRXdzSlBYa3RvLUI4RzFoOFc5dDBxVUdzUVJuTkwxdy1xOG1vcV9kZWNZSFdhVllGUWZDaTQtdzctZw?oc=5",
-      "published_at": "2026-12-18T09:59:01-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "alto",
-      "summary": "São Paulo lidera o ranking brasileiro de trocas de vidros automotivos, refletindo a combinação da maior frota circulante do país com a pressão constante de furtos e quebra de vidros laterais em centros urbanos.",
-      "body_paragraphs": [
-        "O levantamento publicado pelo R7 coloca o estado paulista no topo nacional de substituições de vidros automotivos. A liderança está diretamente associada ao volume de ocorrências urbanas envolvendo quebra de vidros laterais em furtos rápidos de objetos no interior de veículos, além de danos rodoviários em para-brisas.",
-        "Com a crescente presença de veículos equipados com sensores e câmeras acoplados ao para-brisa (sistemas ADAS), cada substituição tende a exigir não apenas disponibilidade ágil de estoque por modelo, mas também procedimentos técnicos de recalibração.",
-        "Para as seguradoras, a cobertura de vidros permanece entre as cláusulas de maior frequência de acionamento no Seguro Auto, exigindo gestão fina de custos médios e prevenção a fraudes."
-      ],
-      "key_facts": [
-        "São Paulo ocupa o 1º lugar nacional em volume de trocas de vidros automotivos",
-        "Ocorrências urbanas de furtos em vidros laterais impulsionam a frequência",
-        "Crescimento de para-brisas com sensores ADAS eleva ticket médio de reparo"
-      ],
-      "highlight_reason": "Liderança de São Paulo no ranking nacional de trocas de vidros automotivos reforça pressão de furtos urbanos sobre frequência de sinistros."
-    },
-    {
-      "id": "c7_990ad9",
-      "title": "Indenizações do seguro do transportador crescem 70,6% em São Paulo, apesar da queda nos roubos de carga",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/indenizacoes-do-seguro-do-transportador-crescem-706-em-sao-paulo-apesar-da-queda-nos-roubos-de-carga",
-      "published_at": "2026-12-18T08:22:34-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "As indenizações do seguro do transportador no estado de São Paulo saltaram 70,6% entre janeiro e setembro de 2026, atingindo R$ 782,6 milhões segundo a CNseg — mesmo com queda acentuada nos roubos de carga.",
-      "body_paragraphs": [
-        "O contraste revelado pelo cruzamento de dados da CNseg com a Secretaria de Segurança Pública de São Paulo (SSP-SP) chama atenção dos atuários e gestores de risco. Nos nove primeiros meses de 2026, os roubos de carga no estado caíram 32,4%, recuando de 2.659 registros em 2025 para 1.798 ocorrências.",
-        "A melhora na segurança pública ficou ainda mais evidente em setembro, quando foram contabilizados 160 roubos de carga frente a 296 no mesmo mês do ano anterior — queda de 45,9% e o menor patamar da série histórica para o mês.",
-        "O fato de as indenizações terem crescido mais de 70% mesmo nesse cenário de recuo criminal indica que outros fatores — como severidade de acidentes rodoviários, avarias de carga, custos mais altos de reposição e ampliação da cobertura obrigatória — passaram a pesar de forma decisiva na sinistralidade do transporte rodoviário."
-      ],
-      "key_facts": [
-        "Indenizações em SP (jan–set 2026): R$ 782,6 milhões (+70,6% a/a)",
-        "Roubos de carga em SP (SSP-SP): 1.798 casos (-32,4% vs. 2.659 em 2025)",
-        "Setembro de 2026: 160 ocorrências (-45,9%, mínima histórica para o mês)"
-      ],
-      "highlight_reason": "Salto de 70,6% nas indenizações do seguro do transportador em SP mesmo com queda de 32,4% nos roubos de carga é o dado atuarial mais surpreendente da semana."
     }
   ],
   "top_month": [
+    {
+      "id": "c4_5ae4cf",
+      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
+      "published_at": "2026-12-23T14:18:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, alta de 5,4%. A arrecadação do segmento alcançou R$ 69,6 bilhões no período.",
+      "body_paragraphs": [
+        "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, montante 5,4% superior ao registrado em igual período de 2025. A arrecadação atingiu R$ 69,6 bilhões, com alta de 6,3%, segundo dados da Fenaprevi e Susep.",
+        "O seguro de Vida respondeu por 51% das indenizações (R$ 7,85 bilhões), seguido pelo Prestamista (23%) e Acidentes Pessoais (11%). Juntas, as três modalidades concentraram 85% dos sinistros pagos."
+      ],
+      "key_facts": [
+        "R$ 15,4 bilhões pagos em indenizações até outubro de 2026.",
+        "Crescimento de 5,4% nas indenizações e 6,3% na arrecadação.",
+        "Seguro de Vida representou 51% do volume total pago."
+      ],
+      "highlight_reason": "Balanço robusto do segmento de pessoas com alta de 5,4% nas indenizações pagas."
+    },
     {
       "id": "c1_7f2a77",
       "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
@@ -969,25 +949,6 @@
         "Valor residual de seminovos pressiona estratégia de giro das locadoras"
       ],
       "highlight_reason": "Queda de até 12% em Localiza e Movida por risco de depreciação da frota sinaliza maior retenção de carros em uso e pressão por manutenção."
-    },
-    {
-      "id": "c29_cce7af",
-      "title": "Integração entre atendimento e gestão de sinistros é desafio para o mercado de seguros",
-      "source": "CQCS",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQazE0UlhzM29Tbkx4aGc1SXB0a0ZIN002ZmZJR3pzc3JJMGttMkhBYVVjTDY2YnJqNUdOLWtuUlRaUkh4THFCdFRWSUw4UGd5ejRqSmZHVG00aUgzc2hmNEpoRnFWd2VXOVYxRXpqNnFIUEk1ejFqUXlGTUN2SlZaU05Qb2JiNDczdmZIMDBKN0szZXJPUjNKVHZYc2ZValFUT0hLdkNGSUpJNHhNbGVnTkZ2ZGp3Zw?oc=5",
-      "published_at": "2026-11-30T08:22:03-03:00",
-      "pillar": "assistencias",
-      "impact_level": "alto",
-      "summary": "Especialistas ouvidos pelo CQCS apontam que integrar de forma fluida central de atendimento e gestão de sinistros continua sendo um dos maiores desafios competitivos do mercado segurador.",
-      "body_paragraphs": [
-        "A desconexão histórica entre o primeiro contato do segurado na central de assistência/atendimento e as etapas posteriores de regulação, vistoria e pagamento do sinistro gera retrabalho, perda de informação e queda de satisfação do cliente.",
-        "Com consumidores habituados a acompanhamento em tempo real em aplicativos de mobilidade e bancos digitais, seguradoras e operadoras de BPO estão priorizando plataformas unificadas de dados que dão visibilidade ponta a ponta de cada acionamento."
-      ],
-      "key_facts": [
-        "Integração atendimento ↔ sinistros apontada como gargalo central no CQCS",
-        "Demanda por jornada única e rastreabilidade em tempo real para o segurado"
-      ],
-      "highlight_reason": "Sintetiza a principal dor operacional em BPO de sinistros e jornada de assistência 24 horas no país."
     }
   ],
   "top_year": [

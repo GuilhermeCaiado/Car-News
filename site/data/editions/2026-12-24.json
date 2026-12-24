@@ -1,0 +1,1146 @@
+{
+  "meta": {
+    "brand": "Car News",
+    "edition_date": "2026-12-24",
+    "edition_number": 4,
+    "generated_at": "2026-12-24T14:11:21-03:00",
+    "window_label": "Últimas 48 horas",
+    "sources_checked": 18,
+    "sources_failed": 0
+  },
+  "daily_briefing": {
+    "headline": "Indenizações de seguros de pessoas crescem e mercado debate desafios regulatórios e tecnológicos para 2027",
+    "summary_paragraphs": [
+      "O mercado de seguros e o aftermarket automotivo brasileiro registram forte movimentação no final de dezembro de 2026, com destaque para o crescimento das indenizações em seguros de pessoas e de crédito. Dados recentes apontam que o setor busca maior proximidade com a sociedade e eficiência operacional por meio de inteligência artificial.",
+      "Enquanto seguradoras e entidades debatem estratégias para ampliar a cultura do seguro e a segurança jurídica, o setor automotivo celebra a marca histórica de mais de 3 milhões de veículos emplacados em 2026, impulsionando a demanda por serviços e peças."
+    ],
+    "key_takeaways": [
+      "Indenizações de seguros de pessoas somam R$ 15,4 bilhões entre janeiro e outubro de 2026, alta de 5,4%.",
+      "Seguro de crédito em Sergipe registra alta de 148% nas indenizações pagas devido ao avanço da inadimplência.",
+      "Brasil supera 3 milhões de veículos emplacados em 2026, alcançando o maior volume em 12 anos."
+    ],
+    "radar_alert": {
+      "label": "Alerta de Sinistralidade",
+      "text": "O crescimento da inadimplência empresarial e os altos custos de reparação em veículos de luxo reforçam a necessidade de revisão de limites de cobertura e gestão de crédito."
+    }
+  },
+  "weekly_briefing": {
+    "headline": "Operação Verão em assistências, pressão de peças importadas e roubos de elétricos dominam a semana",
+    "summary_paragraphs": [
+      "Os últimos sete dias concentraram notícias de alto impacto operacional para quem acompanha seguros, frotas e reparação automotiva. Na ponta de atendimento emergencial, Mapfre e MAWDY estruturaram a Operação Verão para absorver o pico de fim de ano em rodovias e áreas sujeitas a temporais, enquanto a Global5 apresentou números robustos de telemetria e gerenciamento de risco de cargas em 2026.",
+      "No aftermarket e na indústria de autopeças, a semana trouxe posicionamentos claros para 2027: o Sindipeças defendeu barreiras contra veículos e peças chinesas, a Aliança Aftermarket Automotivo Brasil divulgou seu balanço anual, fabricantes brasileiros mapearam oportunidades nos Estados Unidos e a Anfavea pediu renovação da frota nacional de ônibus. No Rio de Janeiro, um levantamento de segurança expôs o descompasso nos roubos de veículos elétricos."
+    ],
+    "key_takeaways": [
+      "Mapfre/MAWDY ampliam equipes e prestadores 24h mirando rodovias, litoral e temporais de verão.",
+      "RJ responde por quase 60% dos roubos de carros elétricos no Brasil mesmo abrigando apenas 7% da frota nacional.",
+      "Indenizações no seguro de transporte em SP sobem 70,6% apesar da queda histórica de roubos de carga.",
+      "Sindipeças pede proteção contra peças chinesas enquanto Aliança Aftermarket amplia agenda para 2027.",
+      "Allianz acelera vendas de Auto (+21%) e Residencial (+22%) em SP; Bradesco oferta desconto de 15% no Auto Light."
+    ],
+    "radar_alert": null
+  },
+  "monthly_briefing": {
+    "headline": "Eletrificação supera ritmo das oficinas, IA avança em sinistros e novos entrantes ampliam disputa por apólices",
+    "summary_paragraphs": [
+      "No balanço dos últimos 30 dias, três grandes forças moldaram o setor. Primeiro, a velocidade da eletrificação — com vendas de eletrificados subindo 125% no primeiro semestre e a frota quase dobrando em dez meses — escancarou gargalos na rede de manutenção especializada e manteve o seguro de elétricos e híbridos mais caro.",
+      "Segundo, a inteligência artificial consolidou casos reais em sinistros e vistorias (Autoinsp com 19 milhões de veículos, agente de IA da Tokio Marine para invalidez e estudos setoriais da CNseg), ao mesmo tempo em que o Open Insurance ainda patina em adesão e golpes digitais com IA cresceram para 32% de exposição.",
+      "Terceiro, o mapa competitivo se movimentou em múltiplas direções: a insurtech espanhola Insurama desembarcou no Brasil, a Fast Shop entrou no mercado de seguros, locadoras como Localiza e Movida sofreram pressão na Bolsa com alertas de depreciação da frota, e o Grupo Autoglass liderou a categoria varejo no Employer Branding Awards 2026."
+    ],
+    "key_takeaways": [
+      "Eletrificados crescem em ritmo acelerado, mas falta de oficinas especializadas e roubos concentrados pressionam prêmios e prazos de reparo.",
+      "Locadoras (Localiza e Movida) enfrentam forte escrutínio de mercado sobre depreciação da frota e margem de seminovos.",
+      "Insurama (1 milhão de clientes) chega ao Brasil e Fast Shop estreia em seguros, reforçando competição em canais digitais e varejo.",
+      "Open Insurance segue com baixa adesão enquanto gestão integrada entre atendimento e sinistros continua sendo gargalo operacional.",
+      "Grupo Autoglass lidera o varejo no Employer Branding Awards 2026 e Tokio Marine investe em formação de funileiros com o SENAI."
+    ],
+    "radar_alert": {
+      "label": "Tendência do Mês",
+      "text": "O descompasso entre o avanço rápido de carros elétricos/híbridos e a capacidade da rede de reparação cria oportunidade clara para redes técnicas estruturadas, calibração ADAS e assistências especializadas."
+    }
+  },
+  "yearly_briefing": {
+    "headline": "2026 consolida IA generativa em sinistros, rigor regulatório da SUSEP e avanço de assistências integradas",
+    "summary_paragraphs": [
+      "Ao longo dos últimos 12 meses, o mercado brasileiro de seguros, assistências 24h e aftermarket automotivo passou por três transformações estruturais. A inteligência artificial generativa migrou dos laboratórios para a operação crítica de sinistros — simbolizada pela automação via WhatsApp na Porto Seguro, por agentes de IA na análise de sinistros e por plataformas com milhões de veículos conectados.",
+      "Na esfera regulatória e legislativa, a SUSEP elevou o rigor sobre emissão de apólices (com a suspensão da Facta Seguradora), reforçou a supervisão sobre MGAs, ajustou prazos do registro de dados (SRO) e publicou diagnóstico mostrando que o seguro cobre apenas 9% das perdas por desastres no país. Em paralelo, a aprovação em comissão da Câmara do projeto de livre escolha de oficinas colocou o modelo de redes credenciadas no centro do debate.",
+      "Entre os grandes players, o foco migrou para ecossistemas de serviços e governança de dados: ofertas B2B2C de assistência automotiva e pacotes residencial + pet (Porto Seguro, Zurich/Carrefour, Mapfre), metas concretas de reciclagem em sinistros (Bradesco Seguros) e governança avançada de dados e FinOps em nuvem (Grupo Autoglass na AWS)."
+    ],
+    "key_takeaways": [
+      "IA generativa entrou em produção na abertura e análise de sinistros automotivos e de pessoas.",
+      "Projeto de livre escolha de oficina avançou em comissão da Câmara, acendendo alerta estratégico para redes credenciadas e controle de custos.",
+      "SUSEP endureceu supervisão sobre emissão de apólices, MGAs e qualidade de registros regulatórios.",
+      "Assistência pet, pacotes residenciais modulares e serviços B2B de mobilidade ganharam escala como alavancas de fidelização.",
+      "Engenharia de dados, FinOps em nuvem (caso Grupo Autoglass na AWS) e economia circular em sinistros ganharam espaço na agenda executiva."
+    ],
+    "radar_alert": {
+      "label": "Marco Estrutural de 2026",
+      "text": "A combinação entre livre escolha de oficinas em tramitação no Congresso, automação de sinistros com IA e maior rigor da SUSEP define a agenda estratégica de 2027 para todo o setor."
+    }
+  },
+  "top_day": [
+    {
+      "id": "c1_0511a8",
+      "title": "Seguros entram em 2027 diante do desafio de proteger a renda das famílias e os investimentos do Brasil",
+      "source": "Sonho Seguro",
+      "url": "https://www.sonhoseguro.com.br/2026/12/seguros-entram-em-2027-diante-do-desafio-de-proteger-a-renda-das-familias-e-os-investimentos-do-brasil",
+      "published_at": "2026-12-24T12:24:18-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "O mercado de seguros brasileiro chega a 2027 com o desafio de ampliar sua participação na economia e proteger a renda das famílias. O início do novo mandato presidencial coloca em evidência a necessidade de recuperação econômica e proteção patrimonial.",
+      "body_paragraphs": [
+        "O mercado de seguros brasileiro chega a 2027 com uma oportunidade de ampliar sua participação na economia que vai além da venda de apólices. O quarto mandato do presidente Luiz Inácio Lula da Silva, com início em 5 de janeiro, evidencia questões essenciais ligadas à atividade seguradora.",
+        "A pauta central envolve a proteção da renda das famílias e a segurança dos investimentos realizados no país, consolidando o papel estratégico do setor na estabilidade financeira nacional."
+      ],
+      "sector_impact": "Demanda foco estratégico das seguradoras na adaptação de produtos voltados à proteção de renda e estabilidade econômica para o próximo ciclo."
+    },
+    {
+      "id": "c14_adcd69",
+      "title": "Brasil supera 3 milhões de veículos emplacados pela primeira vez desde 2014, mas o avanço dos importados preocupa a indústria",
+      "source": "Crusoé",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEljU01OZVNjWUh3MXMzN1piSENWU3FaM3hUWmJMcUcxcmh3Q2ZpYjU5Z3BCSmZQVnhROTRvb1cycjZVcUVQSExOLTQ2djVnQnJQR095QnlDMzBBam01NDJrOU9pcnNTaWx5bnpyQjdOWU9mSTZzQTZnendYWkxwUg?oc=5",
+      "published_at": "2026-12-23T20:41:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "O Brasil superou a marca de 3 milhões de veículos emplacados em 2026, patamar não alcançado desde 2014, embora o avanço dos veículos importados gere preocupações na indústria.",
+      "body_paragraphs": [
+        "O setor automotivo brasileiro registrou mais de 3 milhões de veículos emplacados em 2026, superando o patamar histórico de 2014. No entanto, o crescimento expressivo na participação de veículos importados gera debates na indústria nacional.",
+        "O avanço das vendas impacta diretamente a frota circulante e exige adaptações na cadeia de aftermarket e suprimentos de peças."
+      ],
+      "key_facts": [
+        "Mais de 3 milhões de veículos emplacados em 2026.",
+        "Primeira vez desde 2014 que o volume é alcançado."
+      ],
+      "sector_impact": "Expande o mercado potencial para seguros de automóveis e serviços de pós-venda, exigindo preparação logística para peças de importados."
+    },
+    {
+      "id": "c4_5ae4cf",
+      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
+      "published_at": "2026-12-23T14:18:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, alta de 5,4%. A arrecadação do segmento alcançou R$ 69,6 bilhões no período.",
+      "body_paragraphs": [
+        "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, montante 5,4% superior ao registrado em igual período de 2025. A arrecadação atingiu R$ 69,6 bilhões, com alta de 6,3%, segundo dados da Fenaprevi e Susep.",
+        "O seguro de Vida respondeu por 51% das indenizações (R$ 7,85 bilhões), seguido pelo Prestamista (23%) e Acidentes Pessoais (11%). Juntas, as três modalidades concentraram 85% dos sinistros pagos."
+      ],
+      "key_facts": [
+        "R$ 15,4 bilhões pagos em indenizações até outubro de 2026.",
+        "Crescimento de 5,4% nas indenizações e 6,3% na arrecadação.",
+        "Seguro de Vida representou 51% do volume total pago."
+      ],
+      "sector_impact": "Indica expansão consistente da carteira de pessoas, exigindo eficiência na gestão de sinistros de alta recorrência como vida e prestamista."
+    },
+    {
+      "id": "c6_8acb4b",
+      "title": "Indenizações do seguro de crédito crescem 148% em Sergipe",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/indenizacoes-do-seguro-de-credito-crescem-148-em-sergipe",
+      "published_at": "2026-12-23T13:53:11-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As indenizações do seguro de crédito em Sergipe cresceram 148% nos primeiros nove meses de 2026, somando R$ 8,9 milhões. O avanço reflete o aumento da inadimplência empresarial no país.",
+      "body_paragraphs": [
+        "O pagamento de indenizações do seguro de crédito em Sergipe mais que dobrou nos primeiros nove meses de 2026, alcançando R$ 8,9 milhões, alta de 148% sobre o mesmo período de 2025. A arrecadação subiu 257,9%, chegando a R$ 720 mil.",
+        "O cenário reflete as dificuldades financeiras das empresas e pequenos negócios, corroborado por dados da Serasa Experian que apontam recorde de 9,4 milhões de empresas inadimplentes no país."
+      ],
+      "key_facts": [
+        "Crescimento de 148% nas indenizações de seguro de crédito em Sergipe.",
+        "Indenizações somaram R$ 8,9 milhões até setembro de 2026.",
+        "9,4 milhões de empresas inadimplentes registradas no país."
+      ],
+      "sector_impact": "Alerta para riscos crescentes em carteiras de crédito corporativo, exigindo rigor na subscrição e provisionamento adequado."
+    },
+    {
+      "id": "c8_d9b9d6",
+      "title": "Alexandre Arias, do Grupo Bradesco Seguros, é eleito Executivo de TI do Ano",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/alexandre-arias-do-grupo-bradesco-seguros-e-eleito-executivo-de-ti-do-ano",
+      "published_at": "2026-12-23T11:39:23-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Alexandre Arias, diretor de Tecnologia do Grupo Bradesco Seguros, foi eleito Executivo de TI do Ano 2026 na categoria Seguradoras. O reconhecimento destaca o projeto de atendimento com inteligência artificial.",
+      "body_paragraphs": [
+        "O diretor de Tecnologia do Grupo Bradesco Seguros, Alexandre Arias, conquistou o primeiro lugar na categoria Seguradoras do prêmio Executivo de TI do Ano 2026, concedido pelo IT Forum. O executivo foi premiado pela condução do projeto Atendimento Empowered AI.",
+        "A iniciativa modernizou a Central de Relacionamento da companhia com computação em nuvem, integração de canais e aplicação de inteligência artificial, visando simplificar processos e aprimorar a experiência de clientes e corretores."
+      ],
+      "key_facts": [
+        "Premiação concedida pelo IT Forum na 25ª edição.",
+        "Projeto premiado: Atendimento Empowered AI."
+      ],
+      "sector_impact": "Valida a estratégia de transformação digital e adoção de inteligência artificial em centrais de relacionamento no setor segurador."
+    },
+    {
+      "id": "c9_b86008",
+      "title": "Lei do Contrato de Seguro reforça importância do atendimento integrado na gestão de sinistros",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/lei-do-contrato-de-seguro-reforca-importancia-do-atendimento-integrado-na-gestao-de-sinistros",
+      "published_at": "2026-12-23T11:07:48-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A proximidade de um ano da vigência da Lei do Contrato de Seguro destaca a necessidade de integração entre atendimento, back office e sinistros. Reclamações em canais de atendimento exigem revisão de processos.",
+      "body_paragraphs": [
+        "A integração entre atendimento ao consumidor, back office e gestão de sinistros ganha relevância com a proximidade de um ano da entrada em vigor da Lei nº 15.040/2024. Dados do Consumidor.gov.br mostram índices expressivos de problemas em SACs e negativas de cobertura em 2025.",
+        "Especialistas apontam que a digitalização voltada apenas à redução de custos reduziu o contato direto, gerando gargalos na resolução de sinistros que precisam ser corrigidos."
+      ],
+      "key_facts": [
+        "8,18% dos problemas em 2025 envolveram demandas de SAC não resolvidas.",
+        "9,35% das reclamações relacionaram-se a negativas de cobertura ou demora na indenização."
+      ],
+      "sector_impact": "Exige revisão nos fluxos de atendimento e operação de sinistros para garantir conformidade regulatória e melhoria na experiência do segurado."
+    },
+    {
+      "id": "c15_883a7c",
+      "title": "Brasil supera 3 milhões de carros vendidos em 2026, maior número em 12 anos",
+      "source": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUzRCVC1Xd1pGY19pTFFVbHNwNTVUb1psZUpMVU5pMDE0SVVUX1FZNHQ5VTZ6ai1lRUpQbzZaN1pITUdTZ2hKbWo0dDRHaUE0Q3lHQWMydHRqSFh6WTZ5alhkdFlkZE5VSHlxaEZJRi1KVHBzNHp6Zl9mdzUwV19kdkx6b1ZmME5OUnkzbmY5cUlJa2E1Q3FIMUtxOHMzQ3pPWnV1TUQtNUVVdUgyQ1F1aExTRGhvQml6R2o0M2hYZUhGR285V1l3ZXNQbHVYeS1JVTNlY0VVNy1oSG85WUZmczdtUm83V2dsUnJtN3dlbEpVTUpG?oc=5",
+      "published_at": "2026-12-23T11:05:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "As vendas de carros no Brasil ultrapassaram 3 milhões de unidades em 2026, configurando o maior volume registrado nos últimos 12 anos.",
+      "body_paragraphs": [
+        "O mercado interno de automóveis encerrou 2026 com mais de 3 milhões de unidades vendidas, marcando o maior volume comercializado em um período de 12 anos.",
+        "O resultado reflete a recuperação do consumo e o dinamismo das redes de distribuição e financiamento automotivo."
+      ],
+      "key_facts": [
+        "Mais de 3 milhões de carros vendidos em 2026.",
+        "Maior número de vendas em 12 anos."
+      ],
+      "sector_impact": "Impulsiona a renovação da frota nacional, gerando novas oportunidades de emissão de apólices de seguros e acionamento de assistências."
+    },
+    {
+      "id": "c2_4527d7",
+      "title": "Bradesco Seguros participa de podcast sobre a importância da união do mercado para ampliar a cultura do seguro",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/bradesco-seguros-participa-de-podcast-sobre-a-importancia-da-uniao-do-mercado-para-ampliar-a-cultura-do-seguro",
+      "published_at": "2026-12-23T13:45:43-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A Bradesco Seguros participou do podcast SinPodOuvir para debater a união do mercado na disseminação da cultura do seguro. A iniciativa integra a campanha Amanhã Seguro, promovida pelo Sincor-SP e Sindseg-SP.",
+      "body_paragraphs": [
+        "A Bradesco Auto/RE participou de um episódio do SinPodOuvir, podcast do Sincor-SP, que reuniu representantes do mercado segurador para discutir a importância da união entre seguradoras, corretores e entidades. A seguradora foi representada por Luiz Carlos Gomes, Superintendente Sênior Regional.",
+        "Sob o tema 'A união do mercado de seguros na construção de um amanhã mais seguro', a conversa integrou a campanha Amanhã Seguro. O debate focou em aproximar o seguro da sociedade e ampliar o acesso à proteção."
+      ],
+      "sector_impact": "Fortalece o canal de corretagem e enfatiza a importância de parcerias estratégicas para a penetração de novos produtos no varejo."
+    },
+    {
+      "id": "c7_d03d67",
+      "title": "Fim de ano e férias de janeiro reforçam a importância do seguro viagem",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/fim-de-ano-e-ferias-de-janeiro-reforcam-a-importancia-do-seguro-viagem",
+      "published_at": "2026-12-23T13:22:41-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "O seguro viagem registrou alta de 6,6% no Brasil entre janeiro e setembro de 2026, com expansão de 12,2% nas regiões Norte e Nordeste. O período de festas e férias impulsiona a procura pela cobertura.",
+      "body_paragraphs": [
+        "Dados da Confederação Nacional das Seguradoras (CNseg) indicam que o seguro viagem cresceu 6,6% no Brasil nos primeiros nove meses de 2026. Nas regiões Norte e Nordeste, o avanço foi de 12,2%, excluindo alguns estados.",
+        "A alta acompanha o aumento da movimentação turística durante o final de ano e as férias de janeiro, reforçando a importância da assistência em deslocamentos nacionais e internacionais."
+      ],
+      "key_facts": [
+        "Crescimento de 6,6% no segmento de seguro viagem no Brasil.",
+        "Alta de 12,2% nas regiões Norte e Nordeste."
+      ],
+      "sector_impact": "Confirma a sazonalidade positiva para o segmento de viagem, exigindo capacidade de atendimento em redes de assistência internacional."
+    },
+    {
+      "id": "c10_49a725",
+      "title": "Colisão entre Porsche e Tiguan reforça importância dos limites de cobertura para terceiros",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/colisao-entre-porsche-e-tiguan-reforca-importancia-dos-limites-de-cobertura-para-terceiros",
+      "published_at": "2026-12-23T10:52:47-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Colisão entre carros de luxo reforça a importância da contratação adequada de limites de responsabilidade civil facultativa (RCF-V). Especialistas lembram que custos de reparação elevados exigem atenção nas apólices.",
+      "body_paragraphs": [
+        "Acidentes envolvendo veículos de luxo e carros populares evidenciam dúvidas sobre a reparação de danos a terceiros. O episódio destaca a relevância do seguro de responsabilidade civil facultativa de veículos (RCF-V) para cobrir danos materiais e corporais.",
+        "Executivos do mercado reforçam que a determinação da indenização segue os limites contratados na apólice, independentemente do valor comercial do veículo envolvido no sinistro."
+      ],
+      "sector_impact": "Oportunidade para corretores revisarem limites de cobertura de RCF-V com os segurados, evitando exposições financeiras em sinistros de grande monta."
+    },
+    {
+      "id": "c5_6fe105",
+      "title": "Mapfre mira 400 mil apólices de seguros inclusivos na América Latina",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/mapfre-mira-400-mil-apolices-de-seguros-inclusivos-na-america-latina",
+      "published_at": "2026-12-22T14:52:05-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A Mapfre projeta ultrapassar 400 mil apólices do programa de seguros inclusivos Ao Teu Lado em 2026. O volume representa alta de 60% frente à estimativa inicial nas operações da América Latina.",
+      "body_paragraphs": [
+        "A Mapfre projeta superar 400 mil apólices do programa de seguros inclusivos Ao Teu Lado em 2026, considerando Brasil, Peru e Colômbia. O resultado supera em 60% a estimativa inicial da companhia.",
+        "Com três anos de existência, o programa oferece proteções acessíveis para autônomos, pequenos empreendedores e famílias de baixa renda, mitigando impactos financeiros de imprevistos."
+      ],
+      "key_facts": [
+        "Projeção de mais de 400 mil apólices em 2026.",
+        "Crescimento de 60% acima da estimativa inicial."
+      ],
+      "sector_impact": "Demonstra o potencial de expansão de microseguros e produtos inclusivos em mercados emergentes da América Latina."
+    },
+    {
+      "id": "c12_f3d751",
+      "title": "BRASIL: Gecex prorroga vigência de ex-tarifários para autopeças não produzidas",
+      "source": "Prensa Mercosur",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFhCX0k4dHdadmQyUXU3bkJQUDFad21LMDdObk1OSFRxZ19VaWdHS19yOE1BMEhfNElYdGFYbTRKNkJvZ2R6T2FqLUVib241am9GeWZtWkhwNDJCeko0WkZ0WmlOQWZjaGhKR1hrMW82NC1tSzFDRnJaaERuQVpMcTNISHo0dXBDQThfNWp1SHpNTHVhLWpmNFRBU0hqRXNQcGpDTGcyMXF5R2dLaGRTQ1dJTWJ4MVE?oc=5",
+      "published_at": "2026-12-23T13:28:43-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "monitorar",
+      "summary": "O Gecex prorrogou a vigência de ex-tarifários aplicáveis a autopeças não produzidas no Brasil, impactando a cadeia de suprimentos do setor automotivo.",
+      "body_paragraphs": [
+        "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) oficializou a prorrogação da vigência de ex-tarifários para autopeças que não possuem produção nacional equivalente.",
+        "A medida visa mitigar custos de importação de componentes essenciais para a cadeia automotiva e de reparação."
+      ],
+      "sector_impact": "Favorece a contenção de custos na importação de peças de reposição de alta complexidade tecnológica para veículos comercializados no Brasil."
+    },
+    {
+      "id": "c13_7f1a9d",
+      "title": "Vaga de Assistente Administrativo Funilaria e Pintura — Uberlândia (MG)",
+      "source": "PIRANOT",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDYzVy1CMmVZSXJWTjNIQTRsVVpmQlZ5SGQtREdfTS1UamNRaUJidGZ3R1FpdU5hV0lQRVZ3ejJpcmdFdzJ4Q3lGQ2k3TkhYTHlMUXEzR1FydmxxNEVfOHM0YlJFbkM0ZVFhTE1mS0RBZXhoUlp1aWNfTkMxRkFvZlBRWWNRZTVCNmNUNjlVR2p2ak9wU2U0b3FB?oc=5",
+      "published_at": "2026-12-23T12:37:40-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "monitorar",
+      "summary": "O mercado de funilaria e pintura registra abertura de vaga para Assistente Administrativo em Uberlândia (MG), refletindo a dinâmica operacional do aftermarket local.",
+      "body_paragraphs": [
+        "Foi aberta oportunidade de emprego para a função de Assistente Administrativo em oficina de funilaria e pintura na cidade de Uberlândia, em Minas Gerais.",
+        "A movimentação ilustra a rotina de contratações e operação das redes de reparação automotiva vinculadas à rede de atendimento de sinistros."
+      ],
+      "sector_impact": "Indica demanda por suporte administrativo em redes de reparação, alinhado ao fluxo de atendimento de sinistros de automóveis."
+    },
+    {
+      "id": "c3_5068ac",
+      "title": "Jornalistas têm mais prazo para disputar prêmio de R$ 230 mil em seguros",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/jornalistas-tem-mais-prazo-para-disputar-premio-de-r-230-mil-em-seguros",
+      "published_at": "2026-12-23T09:22:17-03:00",
+      "pillar": "seguros",
+      "impact_level": "monitorar",
+      "summary": "O prazo de inscrições para o 9º Prêmio de Jornalismo em Seguros foi estendido até 22 de janeiro de 2027. A premiação total é de R$ 230 mil para trabalhos sobre o setor.",
+      "body_paragraphs": [
+        "Jornalistas de todo o país ganharam mais tempo para inscrever trabalhos no 9º Prêmio de Jornalismo em Seguros, com prazo estendido até 22 de janeiro de 2027. A premiação total é de R$ 230 mil para produções que abordem o mercado de seguros e seus impactos socioeconômicos.",
+        "A iniciativa é promovida conjuntamente pela Escola de Negócios e Seguros (ENS), pela Confederação Nacional das Seguradoras (CNseg) e pela Federação Nacional dos Corretores de Seguros (Fenacor)."
+      ],
+      "key_facts": [
+        "Premiação total de R$ 230 mil.",
+        "Prazo estendido até 22 de janeiro de 2027."
+      ],
+      "sector_impact": "Contribui para a visibilidade institucional do setor de seguros na mídia especializada e de grande circulação."
+    },
+    {
+      "id": "c11_c3174d",
+      "title": "Autoglass aponta São Paulo como líder em substituição de vidros laterais após roubos e furtos de veículos...",
+      "source": "SEGS Portal Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGxGbG4wUWpkc1AzU01NU2xCYXFVXzVnTmx5aTN5VnJhazhDbU5lM2cxb3g1TUlIQlRLVDBidFRVSE1uMlNlQ2dhb1pzcV9EYk0xMTlaejVYSXktdVZlMmN1eHpoS3NqTUpCWXo4TnF5NFBtbzA2SlZ5YmVnQUp1NE1HU19OcXF6Wk1IdWl6NjRfcVBYR2JFeHFXMUdwcWJjUGx4R2NyV2VqZXZHbUpJUkdNdnBtcmYyRU1SOXJtUzhVdExiWmxGUGVYNGkwcVdldUd1VUFWTmhOSmNm0gHiAUFVX3lxTFBzZzBLRmdUM2c0b1UyclJ3clpiNTZKdXFDRE5HTFRjYXpUbEFXYjRGZnJxc2NNWlhlTXZGcU55MnRvdDBoMHdKbEVUaHBtdGF5ejQxOWJfb0Vna1djZ09rcjBHTVhkMEFGS0lMX0J4VXVIRUdTaWVtUDhVelpFOEFqSW1DZXd3b2VQYnVnTWpGanlSSXlZVHp3Qm1EU3lNaEJPRUV4VDBHbTBGdHdJaENwOWMyWnk1YXlDZGpSbTkyMGJ4anBoanlYRkFNejhWZmd0WHBWMXpRbG9lUFNhdXNfQUE?oc=5",
+      "published_at": "2026-12-22T18:16:59-03:00",
+      "pillar": "players",
+      "impact_level": "monitorar",
+      "summary": "A Autoglass apontou o estado de São Paulo como líder em substituição de vidros laterais após ocorrências de roubos e furtos de veículos.",
+      "body_paragraphs": [
+        "Levantamento da Autoglass destacou o estado de São Paulo na liderança nacional em termos de substituição de vidros laterais decorrentes de episódios de roubos e furtos de veículos.",
+        "O dado mapeia o comportamento da sinistralidade em reposição de vidros no principal mercado automotivo do país."
+      ],
+      "sector_impact": "Monitorar a demanda por reposição de vidros e impacto na cadeia logística de fornecedores e seguradoras no estado de São Paulo."
+    }
+  ],
+  "top_week": [
+    {
+      "id": "c14_adcd69",
+      "title": "Brasil supera 3 milhões de veículos emplacados pela primeira vez desde 2014, mas o avanço dos importados preocupa a indústria",
+      "source": "Crusoé",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEljU01OZVNjWUh3MXMzN1piSENWU3FaM3hUWmJMcUcxcmh3Q2ZpYjU5Z3BCSmZQVnhROTRvb1cycjZVcUVQSExOLTQ2djVnQnJQR095QnlDMzBBam01NDJrOU9pcnNTaWx5bnpyQjdOWU9mSTZzQTZnendYWkxwUg?oc=5",
+      "published_at": "2026-12-23T20:41:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "O Brasil superou a marca de 3 milhões de veículos emplacados em 2026, patamar não alcançado desde 2014, embora o avanço dos veículos importados gere preocupações na indústria.",
+      "body_paragraphs": [
+        "O setor automotivo brasileiro registrou mais de 3 milhões de veículos emplacados em 2026, superando o patamar histórico de 2014. No entanto, o crescimento expressivo na participação de veículos importados gera debates na indústria nacional.",
+        "O avanço das vendas impacta diretamente a frota circulante e exige adaptações na cadeia de aftermarket e suprimentos de peças."
+      ],
+      "key_facts": [
+        "Mais de 3 milhões de veículos emplacados em 2026.",
+        "Primeira vez desde 2014 que o volume é alcançado."
+      ],
+      "highlight_reason": "Marca histórica de mais de 3 milhões de veículos emplacados em 2026, impactando frota e aftermarket."
+    },
+    {
+      "id": "c4_5ae4cf",
+      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
+      "published_at": "2026-12-23T14:18:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, alta de 5,4%. A arrecadação do segmento alcançou R$ 69,6 bilhões no período.",
+      "body_paragraphs": [
+        "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, montante 5,4% superior ao registrado em igual período de 2025. A arrecadação atingiu R$ 69,6 bilhões, com alta de 6,3%, segundo dados da Fenaprevi e Susep.",
+        "O seguro de Vida respondeu por 51% das indenizações (R$ 7,85 bilhões), seguido pelo Prestamista (23%) e Acidentes Pessoais (11%). Juntas, as três modalidades concentraram 85% dos sinistros pagos."
+      ],
+      "key_facts": [
+        "R$ 15,4 bilhões pagos em indenizações até outubro de 2026.",
+        "Crescimento de 5,4% nas indenizações e 6,3% na arrecadação.",
+        "Seguro de Vida representou 51% do volume total pago."
+      ],
+      "highlight_reason": "Dados consolidados sobre o pagamento de R$ 15,4 bilhões em seguros de pessoas até outubro de 2026."
+    },
+    {
+      "id": "c1_7f2a77",
+      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
+      "published_at": "2026-12-22T10:27:07-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
+      "body_paragraphs": [
+        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
+        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
+      ],
+      "key_facts": [
+        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
+        "12 seguradoras avaliadas inicialmente no levantamento."
+      ],
+      "highlight_reason": "Tokio Marine assume a liderança do ranking de seguradoras de automóveis de 2026 com nota de 90,2 pontos."
+    },
+    {
+      "id": "c4_b14101",
+      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
+      "published_at": "2026-12-22T08:10:27-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
+      "body_paragraphs": [
+        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
+        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
+      ],
+      "key_facts": [
+        "20 situações de risco reunidas na nova diretriz da Susep.",
+        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
+      ],
+      "highlight_reason": "Susep estabelece novas diretrizes de PLD/FTP com 20 situações de maior risco para o setor de seguros."
+    },
+    {
+      "id": "c2_e109db",
+      "title": "Zurich prevê alta de até 20% nos acionamentos de assistência e reforça operação de verão",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/zurich-preve-alta-de-ate-20-nos-acionamentos-de-assistencia-e-reforca-operacao-de-verao",
+      "published_at": "2026-12-21T13:50:06-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "A Zurich Seguros estruturou o Plano Integrado de Verão esperando salto de 20% nas chamadas de socorro automotivo. A ação envolve mais de 750 colaboradores dedicados e 19 mil prestadores parceiros.",
+      "body_paragraphs": [
+        "A Zurich Seguros projetou uma expansão de 20% nos atendimentos de assistência veicular e de 10% nos serviços residenciais ao longo do verão 2026/2027. Para suportar a concentração sazonal de viagens rodoviárias e intempéries climáticas, a companhia iniciou em 14 de dezembro a execução do Plano Integrado de Verão (PIV), mantendo prontidão estendida até 16 de janeiro de 2027 com um contingente de 750 profissionais.",
+        "O dimensionamento operacional ampliou a capacidade de atendimento em 20% no modal auto e 15% na carteira residencial, apoiando-se em uma malha nacional composta por mais de 19 mil parceiros credenciados. Historicamente, os dias compreendidos entre o Natal e o Ano-Novo concentram a maior densidade de acionamentos, com predominância para reboques de veículos avariados, socorros mecânicos emergenciais e consertos elétricos e hidráulicos."
+      ],
+      "key_facts": [
+        "Previsão de crescimento de 20% nos acionamentos de socorro automotivo e 10% no residencial.",
+        "Operação mobiliza mais de 750 profissionais e rede de 19 mil prestadores de 14 de dezembro a 16 de janeiro de 2027.",
+        "Capacidade operacional reforçada em 20% para a frota segurada e 15% para residências."
+      ],
+      "highlight_reason": "Reforça a capacidade de assistência rodoviária e residencial no pico de verão com mais de 750 técnicos e rede de 19 mil prestadores diante da alta prevista de 20% em atendimentos veiculares."
+    },
+    {
+      "id": "c3_a291f4",
+      "title": "CNSP fixa multa de até R$ 500 mil para corretagem sem registro a partir de 2027",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/cnsp-fixa-multa-de-ate-r-500-mil-para-corretagem-sem-registro-a-partir-de-2027",
+      "published_at": "2026-12-21T13:25:35-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "O CNSP estabeleceu multas administrativas de até R$ 500 mil para a prática de corretagem sem registro prévio na Susep. A penalidade faz parte da Resolução 498, que entra em vigor em janeiro de 2027.",
+      "body_paragraphs": [
+        "O Conselho Nacional de Seguros Privados publicou a Resolução nº 498, de 13 de novembro de 2026, instituindo o novo regime administrativo sancionador para os mercados supervisionados pela Superintendência de Seguros Privados (Susep). A nova regulamentação substitui formalmente a Resolução CNSP nº 393/2020 e regulamenta os dispositivos introduzidos pela Lei Complementar nº 213/2025 no Decreto-Lei nº 73/1966.",
+        "Para a intermediação de seguros, a norma tipificou sanções pecuniárias severas para agentes não autorizados. A punição máxima prevista atinge quem exercer a atividade sem registro, credenciamento ou autorização cabível, alcançando R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica. Irregularidades no repasse financeiro de prêmios à seguradora ou atrasos na prestação de contas acarretarão multas de R$ 100 mil para profissionais individuais e R$ 300 mil para corretoras constituídas como pessoas jurídicas."
+      ],
+      "key_facts": [
+        "Multa de R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica operando sem registro da Susep.",
+        "Penalidade de R$ 100 mil (PF) e R$ 300 mil (PJ) para falta ou atraso no repasse de prêmios às seguradoras.",
+        "Vigência estabelecida para 1º de janeiro de 2027, substituindo a Resolução CNSP nº 393/2020."
+      ],
+      "highlight_reason": "Institui o novo regime sancionador do CNSP/Susep a partir de 2027 com multas de até R$ 500 mil para intermediação não autorizada, afetando diretamente a operação de proteção veicular irregular."
+    },
+    {
+      "id": "c2_5455a7",
+      "title": "SGCOR se antecipa às mudanças fiscais nas corretoras",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/sgcor-se-antecipa-as-mudancas-fiscais-nas-corretoras",
+      "published_at": "2026-12-21T09:20:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A SGCOR Tecnologia integrou a emissão de NFS-e ao Sistema Nacional por meio de API para atender às exigências fiscais de 2027. A mudança decorrente da Reforma Tributária exigirá notas individualizadas por apólice em diversas operações.",
+      "body_paragraphs": [
+        "Tradicionalmente estruturadas para emitir uma única nota fiscal mensal agregando as comissões de cada seguradora, as corretoras precisarão se reorganizar administrativamente e contábilmente com o novo modelo tributário. A alteração tende a ampliar expressivamente o volume de emissões documentais.",
+        "Para mitigar impactos operacionais, a tecnologia de gestão integrou-se diretamente ao padrão nacional via interface de programação de aplicações, antecipando as necessidades de adaptação dos corretores."
+      ],
+      "key_facts": [
+        "Migração para emissão de notas individualizadas por apólice a partir de 2027",
+        "Integração via API ao Sistema Nacional de NFS-e"
+      ],
+      "highlight_reason": "Antecipação de corretoras à emissão individualizada de NFS-e decorrente da Reforma Tributária."
+    },
+    {
+      "id": "c7_b0f774",
+      "title": "Susep veda reajuste unilateral por mudança tributária",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/susep-veda-reajuste-unilateral-por-mudanca-tributaria",
+      "published_at": "2026-12-21T09:04:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Susep vedou a alteração unilateral das condições econômicas de contratos vigentes em razão da Reforma Tributária. A orientação disciplina a transição para o novo regime de IBS e CBS.",
+      "body_paragraphs": [
+        "O posicionamento regulatório detalha os efeitos da substituição de tributos como PIS, Cofins e IOF sobre contratos celebrados até dezembro de 2026 com parcelas vincendas em 2027. O órgão regulador ressalva apenas hipóteses de previsão contratual válida.",
+        "A manifestação complementa os trabalhos do Grupo de Trabalho instituído pela Portaria Susep nº 8.587 para monitorar a transição fiscal no setor."
+      ],
+      "key_facts": [
+        "Proibição de reajuste unilateral por mudança tributária sem previsão contratual válida",
+        "Acompanhamento da transição para o novo regime de CBS e IBS"
+      ],
+      "highlight_reason": "Manifestação oficial da Susep vedando reajustes unilaterais de contratos por mudança tributária."
+    },
+    {
+      "id": "c15_1d0daf",
+      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
+      "published_at": "2026-12-21T08:45:13-03:00",
+      "pillar": "players",
+      "impact_level": "alto",
+      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion, joint venture da qual a Mapfre detém participação igualitária. A conclusão está prevista para o final de 2027.",
+      "body_paragraphs": [
+        "A Allianz Trade assinou contrato para incorporar suas operações brasileiras à Solunion, joint venture de seguro de crédito e garantia compartilhada com a Mapfre. A transação está condicionada a aprovações regulatórias e concorrenciais.",
+        "Com a conclusão prevista para o final de 2027, a unificação ampliará a atuação da Solunion para 16 mercados na América Latina, padronizando a oferta de serviços na região."
+      ],
+      "key_facts": [
+        "16 mercados alcançados pela plataforma regional na América Latina com a integração.",
+        "Previsão de conclusão da operação até o final de 2027."
+      ],
+      "highlight_reason": "Allianz Trade integra operações brasileiras à Solunion, redefinindo o mercado de seguro de crédito."
+    },
+    {
+      "id": "c3_652e43",
+      "title": "Seguros de danos: seguradoras têm nove dias para adaptação às novas regras",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguros-de-danos-seguradoras-tem-nove-dias-para-adaptacao-as-novas-regras",
+      "published_at": "2026-12-21T08:44:31-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Restam apenas nove dias úteis para a adaptação total das seguradoras à Resolução 496/26 do CNSP. A norma regulamenta a Lei do Contrato de Seguro e passa a valer em 5 de janeiro de 2027.",
+      "body_paragraphs": [
+        "Publicada originalmente em agosto, a resolução estabelece novas exigências de transparência e segurança jurídica para contratos de seguros de danos celebrados ou renovados. Corretores de seguros também devem revisar fluxos de atendimento e acompanhamento de sinistros.",
+        "A medida consolida as diretrizes da Lei 15.040/24, impondo um rito rigoroso para elaboração, comercialização e execução dos produtos comercializados no mercado brasileiro."
+      ],
+      "key_facts": [
+        "Obrigação a partir de 5 de janeiro de 2027",
+        "Aplica-se aos contratos de seguros de danos celebrados ou renovados"
+      ],
+      "highlight_reason": "Contagem regressiva final para a adaptação obrigatória à Resolução 496/26 do CNSP."
+    },
+    {
+      "id": "c3_cc5a5d",
+      "title": "Seguro Auto da Allianz cresce 21% em SP e a empresa treina 230 corretores",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-auto-da-allianz-cresce-21-em-sp-e-a-empresa-treina-230-corretores",
+      "published_at": "2026-12-18T16:31:18-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Allianz Seguros registrou crescimento de 21% no faturamento de Seguro Auto e 22% no Residencial na capital e na Grande São Paulo entre janeiro e agosto de 2026, acompanhando o forte ritmo de emplacamentos no país.",
+      "body_paragraphs": [
+        "Para sustentar esse ritmo de expansão, a seguradora realizou dois treinamentos técnicos na capital paulista voltados aos ramos de Automóvel e Residência, reunindo cerca de 230 corretores parceiros. A pauta privilegiou uma venda mais consultiva, ajustada às mudanças recentes no perfil de consumo e na demanda por coberturas personalizadas.",
+        "O desempenho da carteira acompanha diretamente o aquecimento do mercado automotivo brasileiro. Segundo dados da Fenabrave citados pela companhia, foram emplacados 1,5 milhão de automóveis no Brasil nos oito primeiros meses de 2026 — uma alta expressiva de 22,6% sobre o mesmo período de 2025.",
+        "Nos últimos anos, a Allianz promoveu ajustes estruturais em seu produto Auto, ampliando a modularidade de coberturas e serviços agregados para capturar tanto clientes de veículos zero-quilômetro quanto perfis que buscam assistência diferenciada."
+      ],
+      "key_facts": [
+        "Seguro Auto Allianz em SP: +21% no acumulado de jan–ago de 2026",
+        "Seguro Residencial Allianz em SP: +22% no mesmo período",
+        "Emplacamentos no Brasil (Fenabrave): 1,5 milhão de carros (+22,6%)",
+        "230 corretores capacitados em encontros na capital paulista"
+      ],
+      "highlight_reason": "Alta de 21% no Seguro Auto e 22% no Residencial da Allianz em SP, acompanhando salto de 22,6% nos emplacamentos, confirma forte tração comercial."
+    },
+    {
+      "id": "c4_895396",
+      "title": "Bradesco Seguros oferece desconto no Auto Light e Auto Ligh para Motos",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/bradesco-seguros-oferece-desconto-no-auto-light-e-auto-ligh-para-motos",
+      "published_at": "2026-12-18T14:27:34-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Bradesco Seguros aplicou desconto de 15% durante dezembro para contratações do Auto Light e Auto Light para Motos, mirando veículos de 2 a 35 anos com valor até R$ 150 mil e assistência 24 horas incluída.",
+      "body_paragraphs": [
+        "A ação promocional vale para todas as modalidades de contratação dos dois produtos ao longo de dezembro e busca dar competitividade aos corretores na abordagem de motoristas sensíveis a preço — público que frequentemente permanece sem seguro tradicional ou migra para alternativas informais.",
+        "O Auto Light cobre automóveis entre 2 e 35 anos de fabricação avaliados em até R$ 150 mil, oferecendo flexibilidade entre cobertura compreensiva ou focada em roubo e furto, além de danos a terceiros.",
+        "Um dos atrativos centrais do pacote de entrada é a inclusão da Assistência Dia e Noite (24 horas), contemplando serviço de guincho de até 100 km — combinando proteção essencial com conveniência de uso imediato."
+      ],
+      "key_facts": [
+        "Desconto de 15% válido em dezembro para Auto Light e Auto Light Motos",
+        "Elegibilidade: veículos de 2 a 35 anos de fabricação, até R$ 150 mil",
+        "Inclui Assistência 24h com guincho de até 100 km e danos a terceiros"
+      ],
+      "highlight_reason": "Desconto de 15% da Bradesco no Auto Light com assistência 24h busca capturar motoristas de veículos até 35 anos fora do seguro tradicional."
+    },
+    {
+      "id": "c16_37fb83",
+      "title": "Guerra cibernética chega ao mercado de seguros no Brasil, alerta fundador do CQCS",
+      "source": "CQCS",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTkVVdllrOVdyejAzMzBqSS01c2szTGRydUtjd1pPQlo5VDBmTEhfMXdNbjVPbENNVDE2bWx2aTMtbF9hZnI0am05ZlFiVmdSWkRwLVFwdGlhenZuSUU4eVJZWjF6SE04SW5iblhPcTIwVU1Yd2s3MXZ4MkxBSERtMGN1NnpzQjZOWWFVZjFtUGFzbFNJLWxCM1M2eVBBcUY0REJ0U0pSZ2ZzYVhtLVE?oc=5",
+      "published_at": "2026-12-18T13:54:09-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "O fundador do CQCS, Gustavo Doria Filho, alertou que a escalada de ataques cibernéticos potencializados por inteligência artificial já atinge diretamente seguradoras e corretoras no Brasil.",
+      "body_paragraphs": [
+        "Em análise publicada no portal CQCS, o executivo chamou atenção para o salto de sofisticação de invasões e tentativas de extorsão digital direcionadas à cadeia de seguros — um setor que armazena grandes volumes de dados pessoais, financeiros, médicos e patrimoniais.",
+        "A combinação de ferramentas de IA ofensiva permite que grupos criminosos automatizem engenharia social, explorem vulnerabilidades em integrações de terceiros e ampliem o alcance de golpes contra corretores e segurados.",
+        "O alerta reforça que a proteção cibernética deixou de ser tema restrito à área de TI, passando a compor a agenda de continuidade de negócios, conformidade regulatória e desenho de novas coberturas de seguro cyber."
+      ],
+      "key_facts": [
+        "Ataques apoiados por IA elevam exposição de seguradoras e corretores no Brasil",
+        "Integrações com parceiros e bases de dados sensíveis estão entre os principais alvos"
+      ],
+      "highlight_reason": "Alerta sobre guerra cibernética com IA contra seguradoras e corretoras eleva a cibersegurança ao topo das prioridades operacionais."
+    },
+    {
+      "id": "c2_4a311f",
+      "title": "Guerra cibernética chega ao mercado de seguros no Brasil, alerta fundador do CQCS",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/guerra-cibernetica-chega-ao-mercado-de-seguros-no-brasil-alerta-fundador-do-cqcs",
+      "published_at": "2026-12-18T13:50:48-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Fundador do CQCS alerta para a escalada de ataques cibernéticos potencializados por IA contra seguradoras e corretoras no Brasil, elevando a exposição operacional do setor.",
+      "highlight_reason": "Alerta setorial sobre guerra cibernética com IA eleva prioridade de cibersegurança em operações de seguros e BPO."
+    },
+    {
+      "id": "c1_36cb03",
+      "title": "Autoinsp é patrocinadora Inovação + do CQCS Inovação 2027",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/autoinsp-e-patrocinadora-inovacao-do-cqcs-inovacao-2027",
+      "published_at": "2026-12-18T12:15:07-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Autoinsp se consolida como plataforma de gestão de sinistros automotivos com mais de 19 milhões de veículos em carteira, atendendo grandes seguradoras e confirmando patrocínio Inovação + no CQCS Inovação 2027.",
+      "body_paragraphs": [
+        "Posicionando-se como um sistema operacional dedicado à jornada de sinistros de automóveis, a Autoinsp aposta na combinação de automação de processos e inteligência artificial para padronizar vistorias, reduzir fraudes e encurtar o tempo de regulação.",
+        "A capilaridade da plataforma já alcança boa parte das líderes do seguro auto no Brasil: entre os clientes listados estão Allianz, Bradesco, Mapfre, Porto, Suhai, SURA, Tokio Marine, Youse e Zurich, além de associações de proteção veicular.",
+        "Ao confirmar presença como patrocinadora Inovação + no CQCS Inovação 2027 (previsto para novembro em São Paulo), a empresa reforça a disputa tecnológica pela camada digital que conecta seguradoras, oficinas, peritos e segurados no momento do sinistro."
+      ],
+      "key_facts": [
+        "Mais de 19 milhões de veículos em carteira na plataforma",
+        "Base inclui Allianz, Bradesco, Mapfre, Porto, Suhai, SURA, Tokio Marine, Youse e Zurich",
+        "Foco: automação, IA e padronização da regulação de sinistros auto"
+      ],
+      "highlight_reason": "Alcance de 19 milhões de veículos na Autoinsp entre as maiores seguradoras evidencia a consolidação de plataformas digitais na gestão de sinistros auto."
+    }
+  ],
+  "top_month": [
+    {
+      "id": "c4_5ae4cf",
+      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
+      "published_at": "2026-12-23T14:18:56-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, alta de 5,4%. A arrecadação do segmento alcançou R$ 69,6 bilhões no período.",
+      "body_paragraphs": [
+        "As seguradoras pagaram R$ 15,4 bilhões em indenizações de seguros de pessoas entre janeiro e outubro de 2026, montante 5,4% superior ao registrado em igual período de 2025. A arrecadação atingiu R$ 69,6 bilhões, com alta de 6,3%, segundo dados da Fenaprevi e Susep.",
+        "O seguro de Vida respondeu por 51% das indenizações (R$ 7,85 bilhões), seguido pelo Prestamista (23%) e Acidentes Pessoais (11%). Juntas, as três modalidades concentraram 85% dos sinistros pagos."
+      ],
+      "key_facts": [
+        "R$ 15,4 bilhões pagos em indenizações até outubro de 2026.",
+        "Crescimento de 5,4% nas indenizações e 6,3% na arrecadação.",
+        "Seguro de Vida representou 51% do volume total pago."
+      ],
+      "highlight_reason": "Balanço robusto do segmento de pessoas com alta de 5,4% nas indenizações pagas."
+    },
+    {
+      "id": "c1_7f2a77",
+      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
+      "published_at": "2026-12-22T10:27:07-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
+      "body_paragraphs": [
+        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
+        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
+      ],
+      "key_facts": [
+        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
+        "12 seguradoras avaliadas inicialmente no levantamento."
+      ],
+      "highlight_reason": "Destaque para o desempenho e liderança da Tokio Marine no ranking de seguradoras de auto de 2026."
+    },
+    {
+      "id": "c4_b14101",
+      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
+      "published_at": "2026-12-22T08:10:27-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
+      "body_paragraphs": [
+        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
+        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
+      ],
+      "key_facts": [
+        "20 situações de risco reunidas na nova diretriz da Susep.",
+        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
+      ],
+      "highlight_reason": "Normativa da Susep introduz rigor inédito em PLD/FTP para o mercado segurador nacional."
+    },
+    {
+      "id": "c11_1d0daf",
+      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
+      "published_at": "2026-12-21T08:45:13-03:00",
+      "pillar": "players",
+      "impact_level": "alto",
+      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion. A transição consolida uma plataforma regional unificada em 16 mercados na América Latina.",
+      "body_paragraphs": [
+        "A Solunion é uma joint venture de seguro de crédito e garantia detida igualitariamente com a Mapfre. O contrato de compra e venda de ações foi assinado e aguarda aprovações regulatórias e concorrenciais, com conclusão prevista para o final de 2027.",
+        "O movimento unifica a presença da marca na região, uma vez que o Brasil representava uma operação isolada estruturalmente."
+      ],
+      "key_facts": [
+        "Integração das operações brasileiras da Allianz Trade à Solunion",
+        "Joint venture com participação igualitária da Mapfre",
+        "Previsão de conclusão da transação até o final de 2027"
+      ],
+      "highlight_reason": "Reestruturação societária e operacional de grande porte no mercado de seguro de crédito."
+    },
+    {
+      "id": "c3_652e43",
+      "title": "Seguros de danos: seguradoras têm nove dias para adaptação às novas regras",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguros-de-danos-seguradoras-tem-nove-dias-para-adaptacao-as-novas-regras",
+      "published_at": "2026-12-21T08:44:31-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Restam apenas nove dias úteis para a adaptação total das seguradoras à Resolução 496/26 do CNSP. A norma regulamenta a Lei do Contrato de Seguro e passa a valer em 5 de janeiro de 2027.",
+      "body_paragraphs": [
+        "Publicada originalmente em agosto, a resolução estabelece novas exigências de transparência e segurança jurídica para contratos de seguros de danos celebrados ou renovados. Corretores de seguros também devem revisar fluxos de atendimento e acompanhamento de sinistros.",
+        "A medida consolida as diretrizes da Lei 15.040/24, impondo um rito rigoroso para elaboração, comercialização e execução dos produtos comercializados no mercado brasileiro."
+      ],
+      "key_facts": [
+        "Obrigação a partir de 5 de janeiro de 2027",
+        "Aplica-se aos contratos de seguros de danos celebrados ou renovados"
+      ],
+      "highlight_reason": "Marco regulatório crítico da Lei do Contrato de Seguro com entrada em vigor em janeiro de 2027."
+    },
+    {
+      "id": "c3_cc5a5d",
+      "title": "Seguro Auto da Allianz cresce 21% em SP e a empresa treina 230 corretores",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/seguro-auto-da-allianz-cresce-21-em-sp-e-a-empresa-treina-230-corretores",
+      "published_at": "2026-12-18T16:31:18-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Allianz Seguros registrou crescimento de 21% no faturamento de Seguro Auto e 22% no Residencial na capital e na Grande São Paulo entre janeiro e agosto de 2026, acompanhando o forte ritmo de emplacamentos no país.",
+      "body_paragraphs": [
+        "Para sustentar esse ritmo de expansão, a seguradora realizou dois treinamentos técnicos na capital paulista voltados aos ramos de Automóvel e Residência, reunindo cerca de 230 corretores parceiros. A pauta privilegiou uma venda mais consultiva, ajustada às mudanças recentes no perfil de consumo e na demanda por coberturas personalizadas.",
+        "O desempenho da carteira acompanha diretamente o aquecimento do mercado automotivo brasileiro. Segundo dados da Fenabrave citados pela companhia, foram emplacados 1,5 milhão de automóveis no Brasil nos oito primeiros meses de 2026 — uma alta expressiva de 22,6% sobre o mesmo período de 2025.",
+        "Nos últimos anos, a Allianz promoveu ajustes estruturais em seu produto Auto, ampliando a modularidade de coberturas e serviços agregados para capturar tanto clientes de veículos zero-quilômetro quanto perfis que buscam assistência diferenciada."
+      ],
+      "key_facts": [
+        "Seguro Auto Allianz em SP: +21% no acumulado de jan–ago de 2026",
+        "Seguro Residencial Allianz em SP: +22% no mesmo período",
+        "Emplacamentos no Brasil (Fenabrave): 1,5 milhão de carros (+22,6%)",
+        "230 corretores capacitados em encontros na capital paulista"
+      ],
+      "highlight_reason": "Crescimento de 21% no Seguro Auto da Allianz em SP em linha com alta de 22,6% nos emplacamentos marca o fôlego comercial do setor no mês."
+    },
+    {
+      "id": "c1_36cb03",
+      "title": "Autoinsp é patrocinadora Inovação + do CQCS Inovação 2027",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/autoinsp-e-patrocinadora-inovacao-do-cqcs-inovacao-2027",
+      "published_at": "2026-12-18T12:15:07-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Autoinsp se consolida como plataforma de gestão de sinistros automotivos com mais de 19 milhões de veículos em carteira, atendendo grandes seguradoras e confirmando patrocínio Inovação + no CQCS Inovação 2027.",
+      "body_paragraphs": [
+        "Posicionando-se como um sistema operacional dedicado à jornada de sinistros de automóveis, a Autoinsp aposta na combinação de automação de processos e inteligência artificial para padronizar vistorias, reduzir fraudes e encurtar o tempo de regulação.",
+        "A capilaridade da plataforma já alcança boa parte das líderes do seguro auto no Brasil: entre os clientes listados estão Allianz, Bradesco, Mapfre, Porto, Suhai, SURA, Tokio Marine, Youse e Zurich, além de associações de proteção veicular.",
+        "Ao confirmar presença como patrocinadora Inovação + no CQCS Inovação 2027 (previsto para novembro em São Paulo), a empresa reforça a disputa tecnológica pela camada digital que conecta seguradoras, oficinas, peritos e segurados no momento do sinistro."
+      ],
+      "key_facts": [
+        "Mais de 19 milhões de veículos em carteira na plataforma",
+        "Base inclui Allianz, Bradesco, Mapfre, Porto, Suhai, SURA, Tokio Marine, Youse e Zurich",
+        "Foco: automação, IA e padronização da regulação de sinistros auto"
+      ],
+      "highlight_reason": "Plataforma Autoinsp supera 19 milhões de veículos em gestão de sinistros automotivos com adesão das principais seguradoras."
+    },
+    {
+      "id": "c13_0cfd91",
+      "title": "São Paulo lidera ranking de trocas de vidros automotivos",
+      "source": "R7",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVURWNUJjZHhia0l0d3V0VXZvTnBfejQ4WG84eGliY0Itd210c2FBY0dJcWxFbllsRlRsSnZCU3dtdnp0VFIxMjVpZy1kLUNkNUswRUktQmZaZVdTN0FvaU9zdmxlbzRXdHIzbmVGdGljRXdzSlBYa3RvLUI4RzFoOFc5dDBxVUdzUVJuTkwxdy1xOG1vcV9kZWNZSFdhVllGUWZDaTQtdzctZw?oc=5",
+      "published_at": "2026-12-18T09:59:01-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "São Paulo lidera o ranking brasileiro de trocas de vidros automotivos, refletindo a combinação da maior frota circulante do país com a pressão constante de furtos e quebra de vidros laterais em centros urbanos.",
+      "body_paragraphs": [
+        "O levantamento publicado pelo R7 coloca o estado paulista no topo nacional de substituições de vidros automotivos. A liderança está diretamente associada ao volume de ocorrências urbanas envolvendo quebra de vidros laterais em furtos rápidos de objetos no interior de veículos, além de danos rodoviários em para-brisas.",
+        "Com a crescente presença de veículos equipados com sensores e câmeras acoplados ao para-brisa (sistemas ADAS), cada substituição tende a exigir não apenas disponibilidade ágil de estoque por modelo, mas também procedimentos técnicos de recalibração.",
+        "Para as seguradoras, a cobertura de vidros permanece entre as cláusulas de maior frequência de acionamento no Seguro Auto, exigindo gestão fina de custos médios e prevenção a fraudes."
+      ],
+      "key_facts": [
+        "São Paulo ocupa o 1º lugar nacional em volume de trocas de vidros automotivos",
+        "Ocorrências urbanas de furtos em vidros laterais impulsionam a frequência",
+        "Crescimento de para-brisas com sensores ADAS eleva ticket médio de reparo"
+      ],
+      "highlight_reason": "São Paulo confirma liderança nacional nas trocas de vidros automotivos sob pressão de furtos urbanos."
+    },
+    {
+      "id": "c7_990ad9",
+      "title": "Indenizações do seguro do transportador crescem 70,6% em São Paulo, apesar da queda nos roubos de carga",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/indenizacoes-do-seguro-do-transportador-crescem-706-em-sao-paulo-apesar-da-queda-nos-roubos-de-carga",
+      "published_at": "2026-12-18T08:22:34-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "As indenizações do seguro do transportador no estado de São Paulo saltaram 70,6% entre janeiro e setembro de 2026, atingindo R$ 782,6 milhões segundo a CNseg — mesmo com queda acentuada nos roubos de carga.",
+      "body_paragraphs": [
+        "O contraste revelado pelo cruzamento de dados da CNseg com a Secretaria de Segurança Pública de São Paulo (SSP-SP) chama atenção dos atuários e gestores de risco. Nos nove primeiros meses de 2026, os roubos de carga no estado caíram 32,4%, recuando de 2.659 registros em 2025 para 1.798 ocorrências.",
+        "A melhora na segurança pública ficou ainda mais evidente em setembro, quando foram contabilizados 160 roubos de carga frente a 296 no mesmo mês do ano anterior — queda de 45,9% e o menor patamar da série histórica para o mês.",
+        "O fato de as indenizações terem crescido mais de 70% mesmo nesse cenário de recuo criminal indica que outros fatores — como severidade de acidentes rodoviários, avarias de carga, custos mais altos de reposição e ampliação da cobertura obrigatória — passaram a pesar de forma decisiva na sinistralidade do transporte rodoviário."
+      ],
+      "key_facts": [
+        "Indenizações em SP (jan–set 2026): R$ 782,6 milhões (+70,6% a/a)",
+        "Roubos de carga em SP (SSP-SP): 1.798 casos (-32,4% vs. 2.659 em 2025)",
+        "Setembro de 2026: 160 ocorrências (-45,9%, mínima histórica para o mês)"
+      ],
+      "highlight_reason": "Indenizações de transporte em SP sobem 70,6% (R$ 782,6 mi) na contramão da queda de roubos, trazendo alerta importante sobre severidade de sinistros."
+    },
+    {
+      "id": "c8_f146c3",
+      "title": "Mapfre e MAWDY montam ‘Operação Verão’ para o pico de assistências e sinistros",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/mapfre-e-mawdy-montam-operacao-verao-para-o-pico-de-assistencias-e-sinistros",
+      "published_at": "2026-12-17T14:31:51-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "A Mapfre e sua unidade de assistência 24 horas, a MAWDY, colocaram em ação a 'Operação Verão' com reforço de prestadores e equipes para absorver o pico sazonal de acionamentos nas rodovias, litoral e áreas atingidas por temporais.",
+      "body_paragraphs": [
+        "A operação foi desenhada para responder simultaneamente ao aumento do fluxo de viagens nas festas de fim de ano e férias escolares e à maior incidência de chuvas intensas no verão brasileiro. O plano contempla ampliação da malha de prestadores credenciados e reforço nas centrais de atendimento e aviso de sinistro.",
+        "O dimensionamento se baseia na curva de demanda da última temporada: entre o fim de dezembro de 2025 e a primeira quinzena de janeiro de 2026, os chamados emergenciais ligados a veículos cresceram 10,5% em relação ao verão anterior.",
+        "Regionalmente, o estado de São Paulo — com destaque para a capital, Ribeirão Preto e Campinas — concentrou o maior volume de acionamentos, exigindo prontidão reforçada de guinchos, socorro mecânico e atendimento em corredores rodoviários estratégicos."
+      ],
+      "key_facts": [
+        "Alta de 10,5% nos chamados emergenciais veiculares na última temporada de verão",
+        "Principais polos de demanda: São Paulo, Ribeirão Preto e Campinas",
+        "Foco duplo: rodovias/litoral e eventos climáticos severos (temporais)"
+      ],
+      "highlight_reason": "Lançamento da Operação Verão da Mapfre/MAWDY destaca o aumento de 10,5% nos acionamentos de assistência 24h na alta temporada."
+    },
+    {
+      "id": "c20_311d6c",
+      "title": "Sindipeças defende barreiras a veículos e peças da China",
+      "source": "AutoData Editora",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjhTRVpjN05tRm5zcHh0RnRIR19xZnVrNkMzdFVldlNYN1N1cnRsajVMVm40b09XYVpIVjkxS2dpa28yMWU4dUJOQmdVbldzdjJWRloxNktQNDlMNFZqWE9Kd2duT3pGdXBlUTlPMmZQQkpnbTE4TG9zVTllOXNDeVRmZ1dPelpwUzM4N1VVVXpYdFNsNE56RlZveVZjSjJnVDlGY1JYdkp5MGFtX3puOG1n?oc=5",
+      "published_at": "2026-12-17T14:00:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "O Sindipeças passou a defender a adoção de barreiras comerciais contra a entrada crescente de veículos e autopeças fabricados na China, alertando para perda de competitividade da cadeia industrial local.",
+      "body_paragraphs": [
+        "Segundo reportagem da AutoData Editora, a entidade que representa os fabricantes brasileiros de autopeças elevou o tom diante do avanço acelerado das importações asiáticas, tanto de automóveis prontos — especialmente eletrificados — quanto de componentes destinados ao mercado de reposição.",
+        "A indústria local argumenta que a entrada de peças importadas com custos subsidiados pressiona margens, reduz o ritmo de investimentos em fábricas nacionais e cria risco de dependência externa no fornecimento de componentes de pós-venda.",
+        "Por outro lado, qualquer alteração tarifária ou barreira comercial tem efeito direto sobre o preço final de peças de reposição e sobre a disponibilidade de itens para veículos de marcas chinesas que já ganham participação relevante na frota circulante brasileira."
+      ],
+      "key_facts": [
+        "Sindipeças pede medidas de defesa comercial contra veículos e autopeças da China",
+        "Pressão afeta tanto montadoras quanto o mercado independente de reposição",
+        "Impacto potencial sobre custo médio de sinistro e preço de peças em 2027"
+      ],
+      "highlight_reason": "Pedido do Sindipeças por barreiras a carros e peças da China movimenta a agenda industrial e de preços de reposição para 2027."
+    },
+    {
+      "id": "c32_7b427f",
+      "title": "RJ lidera 'mercado' de roubos de carros elétricos no país com quase 60% dos casos; estado tem apenas 7% da frota",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOem8tcU82LW1XTmVxZ2RLSHhIUDgzdUN0bWQzamtFWUc0VGU3R0dqdjBqbDNRaEtOOXVQMlZOU21fbkpyamliMFBZYVVieTlNQ1lkcGxwTkdiZ19nelJScnV3bkxGUmlzam5lYlFnMUFaT2QzUDVoMkV6OEZ4Szd6cUkyRnVUYm1vdndELWFKa05CeklfNXJxM2hOcXVjYUluVVRF0gGyAUFVX3lxTE4zQ1NzU25sNHdjVlFqVU5KNE5HRkdfTjZaN0Y1czFkaHAwdVVSZk1tOGJDcVRxTElBRFR3ZmdyR0NDdVBfTG90dkVUUVBZM0pGdjhvQVVUN2xyYWg0VFNFTEZ0d3NSZ0NjSkRnOTVwZHZjUzZ1Smotek5DT01ocFhqano2aFl1YW1GMkgyN3U2VmJpMXpDdGtHZEVVejAwbDJWd05ocTlFRy1oR2k4elc0X1E?oc=5",
+      "published_at": "2026-12-15T19:13:08-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "Levantamento divulgado pelo G1 revela que o Rio de Janeiro concentra quase 60% dos roubos de carros elétricos registrados no Brasil, mesmo respondendo por apenas 7% da frota nacional desses veículos.",
+      "body_paragraphs": [
+        "A desproporção entre participação na frota e incidência criminal acende um alerta vermelho para seguradoras, locadoras e empresas de rastreamento que precificam veículos eletrificados no país.",
+        "Embora a frota de carros elétricos venha crescendo rapidamente em todo o território nacional, a concentração de quase seis em cada dez roubos em um único estado demonstra a existência de dinâmicas criminosas altamente localizadas e direcionadas a peças de alto valor agregado e módulos eletrônicos.",
+        "Na prática, o dado ajuda a explicar por que as seguradoras têm adotado critérios mais rigorosos de subscrição, exigência de rastreadores e diferenciação geográfica mais aguda nas tarifas de veículos elétricos e híbridos."
+      ],
+      "key_facts": [
+        "Rio de Janeiro concentra quase 60% dos roubos de carros elétricos do país",
+        "Estado possui apenas 7% da frota brasileira de veículos elétricos",
+        "Forte impacto direto na precificação regional e exigência de rastreamento"
+      ],
+      "highlight_reason": "Concentração de quase 60% dos roubos de carros elétricos no RJ torna-se referência obrigatória para modelagem de risco em eletrificados."
+    },
+    {
+      "id": "c28_ff20ef",
+      "title": "Adesão ao open insurance ainda é baixa",
+      "source": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjZuMUFpSnJEOVlaeTB6eDFqMGMzSElveWM3UXhTT3BPNnYwZ2VFem9iYlk0blM2WDNyOEFnUTJfV2dndkpRX1RMR2thZy1SUEZwZlhuNVVwanNsWmV6NDdURkZnSFZUeE1jbU5iSU5PMXpiSUtlSEIxMDJCa2xRRV9rU1Byd3pReC1TRXI0RUdQcy1paDR4YWY5d0RWM3JtN1ctV01qM0RaRC1seWVsczZReGpVaTJyMDQtM0VTRkVXU3VkV1JpMtIB1wFBVV95cUxNMlpNNG1vSDVBOFlNTEcxRjRxWVpTZmVUWWJJZEdoYUY5ekdZNHBjSWhSZHMyeURvOVZkeFk1WEx5eTcwRkRkT21Kd2h4cTVlVExuWVUyWTB2LUFocUxPS2szcjVOemJIRkFpRFpqRHJyRVV3T2h5d3FpZEdzWTlkdVR4VmMweWhwd25WbXpseWpJSHNPMmFwN2dOaG1xM2FZZjhsZGc5Y3BqcDA2SVVWUm8zRG9HMERnczJmRjM1Qjl1Wkw4Qlk2TEtETW55Ql81V3JjdmN0OA?oc=5",
+      "published_at": "2026-12-09T05:00:00-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "Reportagem do Valor Econômico aponta que a adesão dos consumidores ao Open Insurance no Brasil ainda segue baixa, apesar dos investimentos regulatórios e tecnológicos das seguradoras.",
+      "body_paragraphs": [
+        "A constatação reforça um desafio já conhecido no ecossistema financeiro: enquanto a infraestrutura regulatória e técnica de compartilhamento de dados foi construída sob coordenação da SUSEP, o consumidor final ainda percebe pouco valor prático imediato para autorizar o compartilhamento de suas apólices.",
+        "Diferentemente do Pix ou de casos de crédito no Open Finance, a contratação de seguros ocorre em ciclos anuais e com forte intermediação consultiva, o que torna a jornada de consentimento menos frequente e mais dependente de casos de uso concretos — como cotações instantâneas mais baratas ou gestão consolidada de proteções.",
+        "Para times de dados e produto, o desafio de 2027 deixa de ser apenas cumprir a obrigação regulatória e passa a ser desenhar ofertas e descontos reais que incentivem o cliente a compartilhar seu histórico."
+      ],
+      "key_facts": [
+        "Adesão do consumidor ao Open Insurance permanece abaixo do potencial (Valor Econômico)",
+        "Falta de benefícios tangíveis imediatos freia consentimentos de compartilhamento"
+      ],
+      "highlight_reason": "Baixa adesão do consumidor ao Open Insurance reforça a distância entre regulação pronta e adoção comercial real."
+    },
+    {
+      "id": "c34_557cf7",
+      "title": "Automotivo: Veículos eletrificados ampliam mercado e exigem novos cuidados Alta de 125% nas vendas no primeiro semestre de 2026 impulsiona o setor e transforma a rotina da manutenção automotiva",
+      "source": "Portal Terra da Luz",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTR0RDFoX0hidEhvcHJDbkMtZDZQbmV3ZEhibGFzS1BjZ0NxNlZnTDk4YTJaWTZybmRHX0Y0T21HWVBpUjdBRlBYT0RDdksxSzdEYlFfd21TcVl6MWJDWjB2al9kT0gyNS0tbmFnd043aDM2dC02NF9kSzJ5RlRRWlBNeDZuRm55TUNaaFFiSHBCTXhsWjFIUEZhblF2WHVEQjlSSTRLMjJyemN2X3o5Rm5ucXRibGRYT05hOWdOUmFTZw?oc=5",
+      "published_at": "2026-12-07T15:34:17-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "Vendas de veículos eletrificados saltaram 125% no primeiro semestre de 2026, transformando a rotina da manutenção automotiva e expondo a defasagem da rede de oficinas capacitadas no Brasil.",
+      "body_paragraphs": [
+        "O avanço de 125% nas vendas de carros elétricos e híbridos nos seis primeiros meses do ano — somado a levantamentos que mostram a frota elétrica quase dobrando em dez meses — acelerou a chegada desses modelos às oficinas independentes e às carteiras das seguradoras.",
+        "A nova frota exige ferramental isolado para alta tensão, diagnóstico eletrônico avançado, calibração de sensores de segurança (ADAS) e técnicos certificados — recursos ainda escassos fora das concessionárias autorizadas.",
+        "Como consequência direta, o tempo médio de reparo e o valor das peças permanecem elevados, mantendo os prêmios de seguro de carros elétricos e híbridos sensivelmente acima dos modelos a combustão equivalentes."
+      ],
+      "key_facts": [
+        "Alta de 125% nas vendas de veículos eletrificados no 1º semestre de 2026",
+        "Frota de carros elétricos quase dobrou em dez meses no país",
+        "Oficinas especializadas ainda não acompanham o ritmo da frota"
+      ],
+      "highlight_reason": "Alta de 125% nas vendas de eletrificados no semestre e defasagem das oficinas desenham o maior gargalo técnico do pós-venda no mês."
+    },
+    {
+      "id": "c15_c25cc0",
+      "title": "TOKIO MARINE desenvolve agente de IA para análise de sinistros de invalidez e projeta economia de R$ 570...",
+      "source": "SEGS Portal Nacional",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM2NTQkRJTmZIR0NCeFc1OTMySmVoOTVpZGQtN3VDUDFGdGgtRjVxXzZGbjFueXVYdjJERG9SUTZ0ZkVEeF95WTg4dWVjSVlTejBXV1I5TVpjTHFjREVTMEZHa0NPeXRXWUFhMExDbU5PcGUyYnl2VnowcDRJOEpUYjFBcnJzb2FGbzd3NFRzSUg1eEtvcUtuR29ieU1yZ0x2SjFWaElLbFJmVXRlLWNILTAtdXpLd1IzM1FORTNEX0QtbDI3czVzWjJrU000aGExOHdPOTlHcWZMelNxRTdF0gHkAUFVX3lxTE5kdkZWYXRkaWxIQnhITGx3SF9KNWE4bDhpUnJsa21BOUs3R0lVeVRjTGRQb2RQUk81TS1KeTZScENrbEVOOWswZDJOYkZlazFqS0RPZVl1ZVZlLW5KNFVvYWdqTDJJYWRUcFFyUzRQVkF4clQ0cHBtY2NFYk9sQXJLQmJ2NnZQeWJ5RjRsejM5UElHcWF4Nm5jMW9LODhHUnh3NzZaeVlvVk1CT1JUclplb2FSWW5qRWRkVVkxajZ2QXVJQ1RQaEFQZW9CQlg0VFR5ZkNFSVpHLU1MYldTaE9aOWNMNw?oc=5",
+      "published_at": "2026-12-02T20:00:38-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Tokio Marine desenvolveu um agente de inteligência artificial para análise de sinistros de invalidez, projetando ganhos relevantes de eficiência e economia operacional.",
+      "highlight_reason": "Caso concreto de agente de IA aplicado diretamente à análise técnica de sinistros em grande seguradora brasileira."
+    },
+    {
+      "id": "c21_7fa4b1",
+      "title": "Localiza e Movida: ações caem até 12% após alerta sobre risco de depreciação da frota",
+      "source": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0tPT3N5dGkzYmRhNnk2cnVXTHFrdnc0eHY2a1ZsenlELVdHWWpEd1gwT1E4VUh2S2dSZDJLQnZDaWFSVGJxckIzQ1hlc0FPWU9mRDkzUGk5bUI4RW02eHVfV0pyeERtTUNMUDhJU2otbjg4Uml3Q3N6eEYyWnRWd3gxRmRpNl9lTG0tdGg1VllHem1qX05KQ2tQQ25pU0R5NXBhN2Ewb25BNDhENklaQkRraUJkSjNHNVFrNVJ30gHDAUFVX3lxTFBkZXdPaEhGRmw5bTlCbFdIc3FsZDFWV2pDd1diTWRDbG4wM0FPemJnbmczaG1YakNMX3R4a1R0RThfN2lqeUpfczc2dXpQOHRnUmdpR0hwYXZ1Xy1fRnl4UHVVMkNYaHJIZllzQU9peEQzTXZTYjFiQ0VXSFpWU0FLTnYzQUlialRGMVZfUzVfZkZJNjhZQ2tGc1ZIcXdpakFSWml3Si1WN3V0d3o0R0lCaUk3dDJWUTZkQUVGOUwyLWY4Yw?oc=5",
+      "published_at": "2026-12-01T05:00:00-03:00",
+      "pillar": "players",
+      "impact_level": "alto",
+      "summary": "As ações de Localiza (RENT3) e Movida recuaram até 12% na Bolsa após alertas de mercado sobre o risco de maior depreciação das frotas de veículos e pressão nas margens de seminovos.",
+      "body_paragraphs": [
+        "De acordo com o InfoMoney, relatórios e alertas de investidores reacenderam a preocupação com o valor residual dos automóveis usados no Brasil — variável crítica para o modelo de negócios das locadoras, que dependem da revenda de seminovos para girar capital e renovar a frota.",
+        "Quando a depreciação por carro acelera, as locadoras tendem a segurar veículos por mais tempo em operação antes de desmobilizá-los, o que aumenta a quilometragem média da frota ativa e eleva a necessidade de manutenção preventiva, corretiva, pneus, funilaria e vidros.",
+        "O episódio também reflete o impacto da entrada de modelos novos mais competitivos (incluindo marcas chinesas e eletrificados) sobre a curva de desvalorização dos carros seminovos no país."
+      ],
+      "key_facts": [
+        "Ações da Localiza e Movida caíram até 12% após alerta de depreciação de frota",
+        "Valor residual de seminovos pressiona estratégia de giro das locadoras"
+      ],
+      "highlight_reason": "Queda de até 12% em Localiza e Movida por risco de depreciação da frota sinaliza maior retenção de carros em uso e pressão por manutenção."
+    }
+  ],
+  "top_year": [
+    {
+      "id": "yr_2026_autoglass_aws_dados",
+      "title": "Grupo Autoglass ganha controle sobre onde seus dados ficam na AWS e quanto cada unidade de negócio gasta",
+      "source": "Revista Cobertura",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcW9yd0RvNlk2SHZOaVBMTWhHeTNyS0tyejJoUVhjYUZZbW43ODV6aU54QnhHNEw2WlNvbGRUVzFEZzFhMEdKZENTeEJkZXNPRzhaX3lGZkFmTm5ReTRwRlE1ajFvbTZ1ZGVBR0ZBQTRocnVac3JPejE5azNMOUtDQm1mTGt6WElxTmtsandRWmpDWms1R3dfeHRmMEFuVEo0RHFTMEFxN09HQk04QVU5WkhBOWluV3otNUlqT3BfdlhFZFRabnJzVnB1QW1UeG5uX3NQSXdDSExaZ19BQ0NmMFk4M08waFpfSFY1RXRINDg5Ui1sLUhrUzJaTnR5NjA?oc=5",
+      "published_at": "2026-10-16T10:00:00-03:00",
+      "pillar": "players",
+      "impact_level": "alto",
+      "summary": "O Grupo Autoglass estruturou arquitetura de governança de dados e FinOps na AWS com visibilidade detalhada de localização de dados e custos por unidade de negócio.",
+      "body_paragraphs": [
+        "Publicada pela Revista Cobertura, a iniciativa ilustra a profissionalização da engenharia de dados em grandes grupos do ecossistema automotivo e de serviços no Brasil. Ao mapear com precisão onde residem os dados e atribuir o consumo de nuvem a cada unidade de negócio, a organização ganha previsibilidade orçamentária e maior aderência a requisitos de segurança e LGPD.",
+        "Em operações multi-unidade que integram varejo de vidros e peças, centrais de atendimento e serviços para seguradoras, o controle fino de infraestrutura analítica reduz desperdícios em nuvem e acelera entregas de analytics e IA."
+      ],
+      "key_facts": [
+        "Governança de dados e controle de custos na AWS segmentado por unidade de negócio",
+        "Caso de referência em FinOps e arquitetura de dados no setor automotivo/serviços"
+      ],
+      "highlight_reason": "Referência prática de maturidade em governança de dados e FinOps em nuvem dentro de um grande player nacional do setor."
+    },
+    {
+      "id": "yr_2026_susep_desastres_9pct",
+      "title": "Seguro cobre apenas 9% das perdas causadas por desastres no Brasil, segundo relatório da Susep",
+      "source": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSjZyWEdGVWdQZ2J1MGE4RV9OOWRWVThqTFlodXFJQy03VFc0ZGt3cDY3UU5zMmpMa1EtRkdyNUFoU1FOTDVBZElzV2NUU28zOEZza3JIcnBoTlgydUh4bWtDM3F6T3pFdzhSLU8zUWNweTUzRlJYUTdwQVdLcU5fcFIyX1FvR0JLU1poXzJwNUE3RDB6QTFRNjZCSENlWVVIcDJvSVN4UEhUY19JZUlWS2JpcG9OLWFHYWZYZjNHMkpydw?oc=5",
+      "published_at": "2026-10-06T10:00:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Relatório oficial da SUSEP revelou que apenas 9% das perdas econômicas causadas por desastres climáticos no Brasil contam com cobertura securitária.",
+      "body_paragraphs": [
+        "O diagnóstico colocou em números concretos o tamanho da lacuna de proteção (protection gap) brasileira diante do avanço de eventos climáticos extremos — como enchentes, vendavais e granizo — que atingem simultaneamente residências, empresas e frotas de veículos.",
+        "A constatação impulsionou debates entre regulador, CNseg e resseguradores sobre seguros paramétricos, precificação climática georreferenciada e expansão de coberturas patrimoniais e automotivas contra catástrofes naturais."
+      ],
+      "key_facts": [
+        "91% das perdas por desastres no Brasil ainda não têm cobertura de seguro (SUSEP)",
+        "Impulsiona modelagem de risco climático e seguros paramétricos"
+      ],
+      "highlight_reason": "Expôs o tamanho estrutural da lacuna de proteção no país e acelerou a agenda climática no mercado segurador em 2026."
+    },
+    {
+      "id": "yr_2026_porto_ia_sinistros",
+      "title": "Porto Seguro implementa inteligência artificial generativa no WhatsApp para automação de sinistros automotivos",
+      "source": "Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWjFLNlpEWmZYQWFMckZVTkxJUmJBQm9jVkxsM3FiOGliSzVYbWY5MGFtUTI2ZHVKSnZNajQwcXMxUXcyRmdabFEwNl9aRndSNnZRcGdxRnlKek0wY3oxdlZDZ05VaFNOaTNwdG1NVmwxamg5Ymd0bDRpTUpjWDVGdjZJTzFrRDVxSkhEU2RZeGhPN0wwZHhPV3BhalZBTGtXWjN0S0MtNWFQZ3BvNzJVc2ZaZUx0SE5IVzhKTTZjS1FZUy12R1FfTVVBSWw1R0tmemcyeHJLMUE?oc=5",
+      "published_at": "2026-09-30T10:00:00-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "A Porto Seguro colocou inteligência artificial generativa em produção no WhatsApp para automatizar a abertura e triagem de sinistros automotivos em larga escala.",
+      "body_paragraphs": [
+        "O lançamento representou um divisor de águas no mercado brasileiro ao levar IA generativa conversacional diretamente para o canal mais usado pelos segurados no momento crítico de um sinistro — o WhatsApp.",
+        "Ao automatizar coleta de informações, documentos, fotos e direcionamento inicial do atendimento, o modelo reduz filas em centrais telefônicas, acelera a liberação de serviços e eleva a régua de eficiência exigida de todo o mercado de assistências e seguradoras."
+      ],
+      "key_facts": [
+        "IA generativa em produção no WhatsApp para jornada de sinistro auto",
+        "Redução de fricção na abertura, triagem e direcionamento de atendimentos"
+      ],
+      "highlight_reason": "Marco de adoção de IA generativa em escala real na jornada de sinistro auto no Brasil em 2026."
+    },
+    {
+      "id": "yr_2026_porto_assistencia_b2b",
+      "title": "Porto Seguro inova ao oferecer assistência automotiva para clientes de empresas seguradas",
+      "source": "Revista Cobertura",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdjJvclpOUFVLWktSb1plSmZOY2I3VGJ1S0QwbTQtZDBIWmU0RjNtSWlfUXRwV3NvQjk0UXd3UE8ySUMyTzVHS2R4Y1RranJwMW4xU210ODU1SG5uTnp6RDc2TTlqOEtyQUs1bUFRQ0lkcVNVZTVTakJibUM2VnBfYUwtQTkzakplRlhaR1VVSTgtR3BvMDFBWU5tQmQxekFpdnhaTWhhcjhLSFRWTzhZM1hVSlNHWDBud1lEVDhWYXRGczk3UlFVc3FxQkliaVlQMVJuOEdRMjJZbE1LY1dVZ213OA?oc=5",
+      "published_at": "2026-09-15T10:00:00-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "A Porto Seguro lançou oferta de assistência automotiva estendida aos clientes finais de empresas seguradas, expandindo o modelo B2B2C de serviços emergenciais.",
+      "body_paragraphs": [
+        "A estratégia transforma a assistência 24 horas em benefício de relacionamento que empresas corporativas podem oferecer a seus próprios clientes, descolando a prestação do serviço da contratação individual de um seguro auto tradicional.",
+        "O movimento intensifica a competição no mercado B2B2C de assistências integradas, onde grandes players disputam contratos corporativos com bancos, varejistas, montadoras e locadoras."
+      ],
+      "key_facts": [
+        "Expansão da assistência automotiva como benefício B2B2C para clientes de empresas seguradas",
+        "Reforça tendência de desacoplar serviços de assistência da apólice auto tradicional"
+      ],
+      "highlight_reason": "Consolidou o avanço estratégico de assistências 24h como produto B2B2C de fidelização corporativa."
+    },
+    {
+      "id": "yr_2026_susep_suspende_facta",
+      "title": "Susep suspende Facta Seguradora por falhas na emissão de apólices",
+      "source": "Finsiders Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUFNZemczaHFGcVZjZFA4TjBrM29uNUpyMERoS0ZveXJvLXhxYUxIdEFmSWlEdS1VVnRsZFd4aVphREVybXh5eld2dnVMd2RnRlZTZFFIOE00XzYxZGFVUllodTdxeEpqOFZFenRpOUtHV1hnNWNwNC14NDV5dmJ3Q0NUUUpYc0g5UG5CM2xWRHJUZnJmSXV3NW9wdFhpOGpsZldhcU9TVzdHSlJnSjhEMTByOHJrcm9YazJpdjdBcHBBQQ?oc=5",
+      "published_at": "2026-09-10T10:00:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A SUSEP determinou a suspensão temporária de operações da Facta Seguradora após apurar falhas relevantes no processo de emissão de apólices.",
+      "body_paragraphs": [
+        "A medida cautelar ganhou grande repercussão no mercado por sinalizar que a autarquia passou a exercer fiscalização muito mais assertiva sobre controles operacionais, integridade de emissão e rastreabilidade de dados regulatórios.",
+        "O episódio serviu de alerta para seguradoras digitais, MGAs e canais parceiros que operam altos volumes de emissão automatizada de apólices massificadas."
+      ],
+      "key_facts": [
+        "Suspensão determinada pela SUSEP em setembro de 2026",
+        "Sinal claro de rigor regulatório sobre emissão e integridade de dados"
+      ],
+      "highlight_reason": "Sinalizou o endurecimento prático da supervisão operacional da SUSEP no mercado brasileiro em 2026."
+    },
+    {
+      "id": "yr_2026_camara_livre_oficina",
+      "title": "Comissão da Câmara aprova livre escolha de oficina para contrato com seguradora de carro",
+      "source": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORUZLZUNCUDJseXZFWmxCemFlRTlOcndwV2ttaTBnSmgtVy1ic0ZuajYzNGZJUnlCejVBQ0pFem00SURXUlBkQWVZZ3VkWlB6UUR5dnhDRTlaOWtfcVdJSkcxNFhoSnNuT3haRllhbTVTcHM3amVreUVTUEFBbXVnUHE4UEd6NURrV085bWxXVkpCNTNoOEtRZzJiaXN5MGhrb2hlNUlUREZkOVJHZG1KVkFaT2RtZGhaSzJlWV83bkdDUXZjZVVFZC1MMXVYcTNsUkREYlhnUk9BZw?oc=5",
+      "published_at": "2026-07-05T10:00:00-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "alto",
+      "summary": "Comissão da Câmara dos Deputados aprovou proposta assegurando ao segurado a livre escolha de oficina mecânica em contratos de seguro de automóvel.",
+      "body_paragraphs": [
+        "O texto aprovado em comissão legislativa toca diretamente no coração econômico da regulação de sinistros automotivos: a relação entre seguradoras, oficinas credenciadas/referenciadas e reparadores independentes.",
+        "Defensores da proposta argumentam que a medida protege o direito de escolha do consumidor e fomenta concorrência no aftermarket independente; já o setor segurador alerta para possíveis efeitos sobre controle de qualidade, prazos de garantia e inflação de custos de reparo repassada aos prêmios."
+      ],
+      "key_facts": [
+        "Proposta de livre escolha de oficina avançou em comissão da Câmara em julho de 2026",
+        "Impacta diretamente redes credenciadas, controle de orçamento e precificação do Seguro Auto"
+      ],
+      "highlight_reason": "Um dos movimentos legislativos de maior potencial estrutural de 2026 para redes de oficinas, peças e seguradoras."
+    },
+    {
+      "id": "yr_2026_susep_mgas",
+      "title": "Insurtech Brasil: Susep reforça supervisão sobre MGAs",
+      "source": "Revista Apólice",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb3pDeWtGNlhOX3ZqeFg5RjhaeHQ3WmswRDkxQTNkZXdWMlJQY0hUUncyT0tBelI2MnM3TFJoQmNEVHhuRXpLbDNrSzVUbzI1bGxvdmp0aU1kLU5YRFNvWDdhVkRjdVktNVdSZDQ3dXJORWhiTmhmZjZDRXN0MXl4WlYteDRPdktva2kwc2VSYThmeDNvRkE?oc=5",
+      "published_at": "2026-05-28T10:00:00-03:00",
+      "pillar": "dados-ia",
+      "impact_level": "alto",
+      "summary": "Durante o Insurtech Brasil 2026, a SUSEP anunciou maior rigor na supervisão sobre Managing General Agents (MGAs) e estruturas digitais delegadas de subscrição.",
+      "body_paragraphs": [
+        "O posicionamento da autarquia responde ao crescimento acelerado de plataformas digitais e insurtechs que operam subscrição, emissão e gestão de sinistros em parceria com seguradoras tradicionais.",
+        "A sinalização exige maior clareza contratual, governança de dados e responsabilização na cadeia delegada — afetando diretamente o desenho de parcerias entre seguradoras, insurtechs e empresas de BPO."
+      ],
+      "key_facts": [
+        "SUSEP amplia foco regulatório sobre MGAs e operações delegadas",
+        "Impacta governança de insurtechs e parcerias B2B2C"
+      ],
+      "highlight_reason": "Redefiniu o padrão de supervisão e compliance para insurtechs e modelos digitais de distribuição no Brasil."
+    },
+    {
+      "id": "yr_2026_zurich_carrefour_pet",
+      "title": "Zurich cria seguro residencial com assistência pet em parceria com Banco Carrefour",
+      "source": "Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSi1WRHVQTnJWaDl5cjVJZ0h1cjJzdlJuMU1rb0Z2LTJUY2U2bFRCYnh3Y01kU2p0aG1Mb2hwaDkzREg2UlBFRFlINTRERV81YWFDSjhCZk96TXl0Vnp6QldJUmlGY2tjR1h0TGJLbUt2T2dqV25ydk5DeUI5ZFJDY1BvQlM5Q3ZHUTJBU3ZhWXVpOHZnZ2dSSjJnZnd6T2d4MC1xMlJSRHdpYkpSS0VpbnVXOUNJeFJpWFVjcVhzbWR3VmZuMHFEZE44a2l4aTA4RUd5SGxB0gHkAUFVX3lxTE5Xb3ZzZU1Ec251aTZvRUU2Q01aVFdGVU5faWpnX2E1WXp5dGo2Y0NHb2FTY3Q2UHhTMEVjWUl0N2Vnblc1dlZMczRDZjVhUTNIYkoxRzE4TWxsSjV5SS1HNGkyalBaaENZeGJlMnZmRExPN01zeExMemotTmNNZjJaTVBnbnV5eUpRcFdMb280aXlKaGN5S2ZPX3FJLVRMcjMweDlyZ3NGX1RPSXMtV3piMndaVUdYTG4zYXloS2VBMmdrUVZLTjRycFI0bFh5UlVKMDg0Qi1GYWlsdU9CRGdwckQ0Vw?oc=5",
+      "published_at": "2026-10-30T10:00:00-03:00",
+      "pillar": "assistencias",
+      "impact_level": "medio",
+      "summary": "Zurich e Banco Carrefour lançaram seguro residencial combinado com assistência pet para distribuição em massa na base de clientes do varejo financeiro.",
+      "body_paragraphs": [
+        "A parceria ilustra uma das tendências mais rentáveis do mercado de seguros massificados em 2026: empacotar assistências de uso recorrente e alto apelo emocional — como atendimento veterinário e cuidados pet — dentro de apólices residenciais.",
+        "Essa combinação melhora a percepção de valor pelo cliente e reduz o cancelamento precoce, além de gerar maior volume de acionamentos estruturados para redes especializadas de assistência pet e residencial."
+      ],
+      "key_facts": [
+        "Parceria Zurich + Banco Carrefour une seguro residencial e assistência pet",
+        "Expansão de assistências modulares como motor de retenção no varejo"
+      ],
+      "highlight_reason": "Simbolizou a consolidação da assistência pet como diferencial competitivo em seguros residenciais e bancassurance."
+    },
+    {
+      "id": "yr_2026_susep_registro_dados",
+      "title": "Susep propõe ampliar prazo para registro de dados e avança em novas regras para resseguro",
+      "source": "Gente Seguradora",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakxrV2hnZ2ZTdjFnUXRzQ01HYkw0OWY4NmlnUFFlRlVmNlVBeUR4Q0U5LVF2NERQSm5COFdyWXJwWWRGNnJlTXV0YS1RYVR3cXl5WHBFaXhKQ2oyVC1xd0dKa25SLV92QUduUkxHQm5jZ2dkQjJycFJHR3dTX2hETkZtUEZNVHR4ZHU0NEdTUjIzTTZTWHJoUEdJM0J5M3o0b1NWNEtUR0VCRmx1b3B2V3lYdGJHbHFteXZBb3Fn?oc=5",
+      "published_at": "2026-04-07T10:00:00-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A SUSEP propôs ajustes no cronograma de registro de operações de dados (SRO) ao mesmo tempo em que avançou na modernização das normas de resseguro.",
+      "body_paragraphs": [
+        "O Sistema de Registro de Operações (SRO) continua exigindo adaptações pesadas nos pipelines de engenharia de dados de seguradoras e registradoras autorizadas. O ajuste de prazo trouxe fôlego operacional sem alterar a direção estratégica de transparência em tempo quase real exigida pelo regulador.",
+        "Em paralelo, a atualização normativa do mercado de resseguro busca ampliar capacidade e eficiência na transferência de grandes riscos e exposições climáticas."
+      ],
+      "key_facts": [
+        "Ajustes no cronograma do Sistema de Registro de Operações (SRO)",
+        "Modernização das regras de resseguro pela SUSEP"
+      ],
+      "highlight_reason": "Marco regulatório direto para equipes de dados, compliance e arquitetura de reporting no setor segurador."
+    },
+    {
+      "id": "yr_2026_bradesco_reciclagem",
+      "title": "Bradesco Seguros transforma sinistros em mil toneladas recicladas",
+      "source": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzg0YlNmMGFscURnZC1zc0hYOHQxS2Mta0NMV3lMX1UyWnVqQWJrZGNMNXd1VmVXQXFaT0JkWGZVNVlQdmdPU3puVUZGYmM1M2dGYnZKVkl6elpnVDVKR0gzaDJNallENEJOSzNScV82RWFpRE9kR0tsMENqTjlValpMaFVWMFFxbVpNMHctUWdyMEk2YTAxdW03NUE5Q2ZiZnhOWHpDVlR1aVMyanppQWFR?oc=5",
+      "published_at": "2026-02-24T10:00:00-03:00",
+      "pillar": "players",
+      "impact_level": "medio",
+      "summary": "Programa de economia circular da Bradesco Seguros encaminhou mil toneladas de peças e resíduos provenientes de sinistros automotivos para reciclagem.",
+      "body_paragraphs": [
+        "Reportado pela Exame, o marco de mil toneladas recicladas mostra como a logística reversa de peças danificadas — para-choques, vidros, metais e componentes plásticos — saiu do campo experimental para virar métrica auditável de sustentabilidade.",
+        "Para redes credenciadas de oficinas e centros de reparação, a rastreabilidade do descarte correto de peças substituídas tende a se tornar critério crescente de homologação junto às grandes seguradoras."
+      ],
+      "key_facts": [
+        "1.000 toneladas de resíduos de sinistros destinadas à reciclagem",
+        "Logística reversa e rastreabilidade ganham peso na homologação de oficinas"
+      ],
+      "highlight_reason": "Apontou a consolidação de metas concretas de economia circular e rastreabilidade na cadeia de sinistros automotivos."
+    }
+  ]
+}
