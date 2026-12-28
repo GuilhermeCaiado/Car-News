@@ -1,27 +1,27 @@
 {
   "meta": {
     "brand": "Car News",
-    "edition_date": "2026-12-25",
-    "edition_number": 5,
-    "generated_at": "2026-12-25T14:14:09-03:00",
-    "window_label": "Últimas 48 horas",
+    "edition_date": "2026-12-28",
+    "edition_number": 6,
+    "generated_at": "2026-12-28T17:43:19-03:00",
+    "window_label": "Sexta a segunda (último dia útil + fim de semana)",
     "sources_checked": 18,
-    "sources_failed": 0
+    "sources_failed": 1
   },
   "daily_briefing": {
-    "headline": "Integração de seguros em concessões federais e nova regulação de autopeças moldam o fechamento regulatório de 2026",
+    "headline": "Aperto nas importações de autopeças e dispersão geográfica da frota elétrica tensionam custos de reparo e socorro mecânico",
     "summary_paragraphs": [
-      "O governo federal e a Superintendência de Seguros Privados (Susep) concluíram a semana de Natal com movimentações estruturais para o setor segurador. Por meio de portaria conjunta com o Ministério de Portos e Aeroportos, os seguros passam obrigatoriamente a compor a fase prévia de estruturação de concessões em aeroportos, hidrovias e portos, sincronizando exigências contratuais com a capacidade do mercado segurador, enquanto a Susep encerrou seu Grupo de Trabalho focado em infraestrutura.",
-      "No front automotivo e de aftermarket, a confirmação do endurecimento nas regras de importação de autopeças com alíquota zero para 2027 coincide com a marca histórica de 3 milhões de emplacamentos de veículos no Brasil, trazendo novo equilíbrio de custos para seguradoras, frotistas e oficinas na reposição de componentes importados."
+      "A virada de ano traz pressões operacionais imediatas sobre o ecossistema de pós-venda e seguradoras no Brasil. O aperto regulatório do governo federal sobre a importação de componentes com alíquota incentivada retira margem de manobra das montadoras e distribuidores, exigindo critérios adicionais além da inexistência de produção local a partir de janeiro e prometendo encarecer o custo médio de reposição.",
+      "Ao mesmo tempo, dados apontam que a eletrificação veicular acelera em regiões historicamente desprovidas de infraestrutura especializada, com Acre, Amapá e Paraíba triplicando suas frotas de elétricos em 11 meses. Esse movimento impõe desafios logísticos severos às redes de assistência 24 horas e oficinas, em um momento em que grandes players de seguro intensificam campanhas de relacionamento e monitoram lacunas de proteção em massa na alta temporada de verão."
     ],
     "key_takeaways": [
-      "Governo e Susep institucionalizam a análise de segurabilidade em concessões públicas federais.",
-      "Endurecimento na isenção de autopeças importadas a partir de 2027 pressionará custos de sinistros e reparação.",
-      "Seguro de pessoas atinge R$ 15,4 bilhões em indenizações até outubro, puxado por Vida e Prestamista."
+      "Endurecimento das exigências para importar autopeças com imposto reduzido entra em vigor em janeiro e pressionará custos de reparação em sinistros.",
+      "Estados do Norte e Nordeste registram salto superior a 200% na frota eletrificada em 11 meses, pressionando a capilaridade das assistências técnicas e guinchos homologados.",
+      "Sondagem da Allianz Partners indica que 41% dos viajantes no Brasil ainda abrem mão do seguro-viagem, apesar de recordes de preocupação com despesas e imprevistos de saúde."
     ],
     "radar_alert": {
-      "label": "CONCESSÕES E AFTERMARKET",
-      "text": "A inserção formal de apólices no planejamento de concessões abre espaço para grandes riscos, enquanto novas barreiras a autopeças exigirão revisão imediata do custo médio de reparo (sinistro Auto)."
+      "label": "CUSTO DE REPARAÇÃO E LOGÍSTICA",
+      "text": "A revisão aduaneira nas autopeças a partir de janeiro de 2027 exigirá recalibragem rápida de orçamentos e prazos de liquidação de sinistros nas frotas pesadas e leves."
     }
   },
   "weekly_briefing": {
@@ -80,245 +80,143 @@
   },
   "top_day": [
     {
-      "id": "c7_b62502",
-      "title": "Governo endurece regras para importar autopeças com imposto zero a partir de 2027",
-      "source": "Guru dos Carros",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTB4Yjl5cDZlVjU1YVd2VnNGWjg4NmtuQl9ERFctcDJVYnNMNjc3ZDlQMm5GeTQ2U3BERFgxN2JrMkFTLVdSMldYZEFJV01GbmZUWkoxQU8zcFVIaVA2SUhXN1pjbFhMejBOaEdNRGFBRWFNZjZjSEExS0pIZDJqbldNVW1fMThEa0tEWkYyV3BBUC1ZanlPTG84WU51ZmdBMm4xNFZrOFlqRkwxZC13R0l4ZXZodnZ3MXU1SWVFWQ?oc=5",
-      "published_at": "2026-12-25T07:00:00-03:00",
+      "id": "c4_8d06c2",
+      "title": "Governo aperta a importação de autopeças com imposto menor: a partir de janeiro, não basta provar que a peça não é feita no Brasil",
+      "source": "Notícias Automotivas",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclM2QlAybzB0QjBqcF91bmdiS204c0NxVm1KQUVtRGVQaTVubFRFUmE5VlZKLWlnLXFlZG42aU9pdjhNdTEwSGpYUXJ5eDBfejVTN0pHOVZUR3B0UmJKT1dOS1p6RVJQa0loMHlsU19rakxGOGZTaE1UTW16UmFaQjBkUnZfbUtCTmY5LVNKa2Y3YTNVS3c?oc=5",
+      "published_at": "2026-12-27T07:00:56-03:00",
       "pillar": "aftermarket",
       "impact_level": "alto",
-      "summary": "O governo federal estabeleceu critérios mais rigorosos para a importação de autopeças com isenção tarifária a partir de 2027. O endurecimento busca restringir o benefício fiscal e estimular o fornecimento doméstico.",
+      "summary": "O governo federal endureceu as exigências fiscais para a importação de autopeças com benefício de imposto reduzido, impondo novas condicionantes a partir de janeiro. De acordo com a nova determinação, não bastará apenas aos importadores comprovar a inexistência de produção similar na indústria nacional para usufruir da desoneração tarifária.",
       "body_paragraphs": [
-        "O governo federal determinou que as regras para importação de autopeças ao amparo do regime de imposto zero passem por critérios mais restritivos a partir do início de 2027. A determinação altera as exigências para enquadramento de peças automotivas sem produção nacional equivalente, reduzindo a flexibilidade tarifária até então utilizada por montadoras e importadores.",
-        "A alteração ocorre no momento em que a cadeia nacional de reposição automotiva e frotistas enfrentam mudanças na matriz de componentes veiculares. A restrição tende a afetar principalmente itens mecânicos e componentes eletroeletrônicos importados para suprir as linhas de manutenção e montagem."
+        "A revisão das exigências sobre os regimes especiais de autopeças sem similar nacional altera substancialmente a estratégia de suprimentos das montadoras e grandes distribuidores de reposição. Até então, o ateste técnico de ausência de fabricante local garantia acesso quase automático a tarifas alfandegárias atenuadas para suprir a demanda industrial e de manutenção no país.",
+        "Com as novas barreiras que entram em vigor no início de janeiro, a comprovação documental passa a depender de critérios complementares de homologação e enquadramento aduaneiro. A medida atende a antigas pressões de entidades da indústria de transformação nacional, que vinham apontando brechas excessivas na entrada de componentes importados, principalmente de origem asiática."
       ],
       "key_facts": [
-        "Entrada em vigor das regras mais rígidas confirmada para 2027.",
-        "Fim de facilidades na importação de autopeças sob alíquota zero.",
-        "Foco no controle de itens sem similaridade fabril nacional declarada."
+        "Novas regras de importação com alíquota reduzida entram em operação já no mês de janeiro.",
+        "Comprovação de ausência de fabricante similar nacional deixa de ser suficiente para a concessão do incentivo fiscal aduaneiro."
       ],
-      "sector_impact": "Impacta diretamente o custo médio de reparação (peças) de seguradoras de Auto, aumentando a severidade dos sinistros para frotas com alto índice de componentes importados."
+      "sector_impact": "O estreitamento do benefício tributário tende a elevar o custo médio de peças de reposição importadas, pressionando a severidade dos sinistros automotivos nas seguradoras e alongando prazos de reparação em oficinas mecânicas e concessionárias."
     },
     {
-      "id": "c13_adcd69",
-      "title": "Brasil supera 3 milhões de veículos emplacados pela primeira vez desde 2014, mas o avanço dos importados preocupa a indústria",
-      "source": "Crusoé",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEljU01OZVNjWUh3MXMzN1piSENWU3FaM3hUWmJMcUcxcmh3Q2ZpYjU5Z3BCSmZQVnhROTRvb1cycjZVcUVQSExOLTQ2djVnQnJQR095QnlDMzBBam01NDJrOU9pcnNTaWx5bnpyQjdOWU9mSTZzQTZnendYWkxwUg?oc=5",
-      "published_at": "2026-12-23T20:41:00-03:00",
-      "pillar": "aftermarket",
+      "id": "c6_0ec2ae",
+      "title": "Acre, Amapá e Paraíba triplicam a frota de carros elétricos em 11 meses; veja os 10 estados onde ela mais cresce",
+      "source": "Notícias Automotivas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUlhVRXJ3bXVnbWZ2d1l4d0hBTkRZUnRMbUVsZHQyc25xS1VUS2V6WG0yNUpZdGZqRU8xSW5tTGlLQ3FmUnQ2SDNZNjEwRHJnb3ZuRFdJMEJxeUNyTGR0Wno3WmFZUi1CSFl6am1naWl4WEIyRmZsaXY4Z2NyUXpQYWIxM1ZVZEg0UFNHZ0NtY1pjbG9IanNhV2l4Zk03dTMxSXhzRG9jbThkdHJpY2tpVTdmQzlrUlI0UVI2a05qNG5uaU9FVjFnNkVPT2tadDgtTHhqSkZWVk9qa1RTdDFEd2dzcE0?oc=5",
+      "published_at": "2026-12-26T15:00:39-03:00",
+      "pillar": "assistencias",
       "impact_level": "alto",
-      "summary": "O mercado brasileiro superou a marca de 3 milhões de veículos emplacados em 2026, atingindo um patamar não visto desde 2014. O rápido crescimento da fatia de modelos importados levanta preocupações no setor fabril.",
+      "summary": "Levantamento das frotas estaduais mostra que Acre, Amapá e Paraíba triplicaram a quantidade de veículos 100% elétricos em circulação no intervalo de 11 meses. Os dados evidenciam que a eletrificação automobilística no Brasil avança de forma proporcionalmente mais veloz fora das capitais tradicionais do Centro-Sul.",
       "body_paragraphs": [
-        "O volume total de emplacamentos de autoveículos no Brasil ultrapassou 3 milhões de unidades ao longo de 2026, rompendo uma barreira histórica que persistia há mais de uma década. A recomposição nos volumes de vendas reflete a retomada gradual do consumo e expansão de crédito no setor automotivo.",
-        "Apesar do marco quantitativo, representantes da indústria local expressam apreensão com a escalada na participação de veículos importados no total comercializado. O influxo massivo de importações pressiona as cadeias locais de suprimentos e desafia as redes independentes de peças e serviços."
+        "Embora em números absolutos os três estados concentrem volumes menores em comparação a São Paulo e Rio de Janeiro, o crescimento percentual de mais de 200% em menos de um ano expõe transformações drásticas na dinâmica automotiva regional. O movimento revela que a capilaridade da mobilidade elétrica deixou de ser um fenômeno exclusivo dos polos metropolitanos do Sudeste e Sul.",
+        "A expansão acelerada nestes mercados periféricos acarreta, contudo, um descompasso estrutural evidente. A velocidade de vendas dos veículos elétricos novos e usados nesses estados superou em muito o ritmo de abertura de eletropostos rápidos e a qualificação técnica de oficinas e frotas de guincho homologadas para atender ocorrências de alta voltagem."
       ],
       "key_facts": [
-        "Superação da marca de 3 milhões de veículos licenciados pela primeira vez desde 2014.",
-        "Crescimento acentuado de modelos importados dentro do mix de emplacamentos.",
-        "Alerta de associações industriais automotivas sobre a competitividade fabril local."
+        "Acre, Amapá e Paraíba registram triplicação da frota de veículos elétricos no acumulado de 11 meses.",
+        "Estados do Norte e Nordeste lideram o ritmo percentual de expansão da frota eletrificada no país."
       ],
-      "sector_impact": "Expande a frota circulante segurável em Auto, mas acentua os desafios de fornecimento de peças sobressalentes e vidros para veículos importados nas oficinas credenciadas."
+      "sector_impact": "O crescimento exige das empresas de assistência 24 horas e frotas de reboque investimentos emergenciais em treinamentos de segurança para desenergização e socorro específico nessas praças, onde o custo e a escassez de prestadores homologados elevam a sinistralidade operacional."
     },
     {
-      "id": "c4_9be79e",
-      "title": "Susep divulga relatório final do Grupo de Trabalho sobre Seguros de Infraestrutura",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/susep-divulga-relatorio-final-do-grupo-de-trabalho-sobre-seguros-de-infraestrutura",
-      "published_at": "2026-12-23T19:57:55-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A Susep publicou o relatório final do Grupo de Trabalho sobre Seguros de Infraestrutura, apresentando recomendações para o ambiente legal do setor. O documento consolida discussões mantidas com entidades públicas e operadoras de mercado.",
-      "body_paragraphs": [
-        "O relatório final sintetiza os diagnósticos elaborados ao longo de cinco reuniões técnicas promovidas pelo Grupo de Trabalho de Seguros de Infraestrutura da Susep. Coordenada pelo superintendente da autarquia, Alessandro Octaviani, a iniciativa contou com representantes do setor produtivo, associações do setor de infraestrutura, poder público e companhias de seguros.",
-        "O documento estabelece um plano de ações destinado a modernizar as regras vigentes e potencializar a participação do mercado segurador no financiamento e na execução de projetos de infraestrutura no Brasil. O diagnóstico servirá de base técnica para novos marcos regulatórios e resoluções contratuais a serem emitidos pela autoridade seguradora."
-      ],
-      "key_facts": [
-        "GT coordenado pelo superintendente da Susep, Alessandro Octaviani.",
-        "Cinco encontros técnicos realizados entre governo, entidades setoriais e seguradoras.",
-        "Publicação de plano de ação para aprimoramento legal e regulatório em infraestrutura."
-      ],
-      "sector_impact": "Alinha as exigências de solvência, produtos de garantia e seguros de engenharia com as novas necessidades de captação e execução dos grandes projetos de infraestrutura do país."
-    },
-    {
-      "id": "c5_ee43dc",
-      "title": "Governo inclui seguros na estruturação de concessões",
+      "id": "c1_3eb8d6",
+      "title": "Yelum e HDI impactam mais de 4,7 mi de participantes em projetos incentivados",
       "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/governo-inclui-seguros-na-estruturacao-de-concessoes",
-      "published_at": "2026-12-23T14:13:15-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "O Ministério de Portos e Aeroportos formalizou portaria que integra a análise de segurabilidade ao planejamento de concessões federais. A medida busca adequar as exigências contratuais à capacidade real de cobertura do mercado segurador nacional.",
-      "body_paragraphs": [
-        "A formalização das novas regras ocorreu em Brasília, com a assinatura de portaria no Ministério de Portos e Aeroportos (MPor). O documento determina que a identificação de riscos passíveis de cobertura e a verificação prévia de disponibilidade de apólices no mercado façam parte obrigatória dos estudos de concessão em aeroportos, hidrovias e portos federais, além de arrendamentos de terminais portuários.",
-        "A Confederação Nacional das Seguradoras (CNseg) participou da cerimônia de assinatura, representada pelo diretor de Assuntos Corporativos e Relações Sindicais, André Nunes. Segundo a entidade, a medida aproxima as cláusulas contratuais de mitigação de risco das condições efetivas de subscrição das seguradoras e resseguradores, reduzindo insegurança jurídica em certames federais."
-      ],
-      "key_facts": [
-        "Portaria assinada formalmente no Ministério de Portos e Aeroportos em Brasília.",
-        "Aplica-se a concessões de aeroportos, hidrovias, portos federais e arrendamentos portuários.",
-        "Apoio institucional da CNseg na definição dos parâmetros de segurabilidade."
-      ],
-      "sector_impact": "Permite que seguradoras de grandes riscos e garantias atuem desde a modelagem dos editais, evitando cláusulas inviáveis de subscrição e acelerando a contratação de apólices de garantia e riscos operacionais nas concessões."
-    },
-    {
-      "id": "c1_0511a8",
-      "title": "Seguros entram em 2027 diante do desafio de proteger a renda das famílias e os investimentos do Brasil",
-      "source": "Sonho Seguro",
-      "url": "https://www.sonhoseguro.com.br/2026/12/seguros-entram-em-2027-diante-do-desafio-de-proteger-a-renda-das-familias-e-os-investimentos-do-brasil",
-      "published_at": "2026-12-24T12:24:18-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "A transição para 2027 impõe ao mercado segurador o desafio de atuar diretamente na blindagem da renda familiar e proteção dos investimentos nacionais. O ambiente político reforça o papel do seguro como estabilizador macroeconômico.",
-      "body_paragraphs": [
-        "Com o início do quarto mandato do presidente Luiz Inácio Lula da Silva fixado para 5 de janeiro de 2027, o setor de seguros é convocado a ampliar seu alcance social e econômico. Especialistas apontam que a manutenção do poder aquisitivo das famílias e a viabilização de investimentos públicos e privados demandarão maior cobertura securitária.",
-        "O cenário abre oportunidades para o desenvolvimento de apólices sociais, previdência e garantias contratuais de grande porte, demandando uma interlocução estreita entre as lideranças de seguradoras, Ministério da Fazenda e órgãos supervisores."
-      ],
-      "key_facts": [
-        "Quarto mandato presidencial do governo Lula tem início previsto para 5 de janeiro de 2027.",
-        "Agenda do mercado segurador visa expandir a proteção de renda das famílias brasileiras.",
-        "Foco na convergência de seguros privados com planos de investimento estatais."
-      ],
-      "sector_impact": "Pode abrir frentes para novos produtos populares de proteção de renda e reforço no apetite para garantias de projetos ligados ao orçamento federal."
-    },
-    {
-      "id": "c3_3304b8",
-      "title": "Susep nomeia mais 35 servidores aprovados em concurso público",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/susep-nomeia-mais-35-servidores-aprovados-em-concurso-publico",
-      "published_at": "2026-12-23T20:01:53-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "A Susep publicou portaria nomeando 35 novos Analistas Técnicos decorrentes de concurso público. O reforço faz parte de um contingente autorizado de 75 profissionais acima da previsão inicial.",
-      "body_paragraphs": [
-        "A Portaria Susep nº 8.631/2026 formalizou o ingresso de 35 novos servidores efetivos para a carreira de Analista Técnico da autoridade de supervisão. A nomeação soma-se a outras 40 publicadas em 15 de dezembro, completando a convocação de 75 profissionais além do quantitativo original do certame, viabilizada pelo Decreto federal nº 13.208.",
-        "Os novos analistas atuarão nas áreas de Tecnologia da Informação e Ciência de Dados, Supervisão e Regulação de Mercados, Contabilidade Pública, e Direito com foco em Políticas Públicas e Desenho Institucional. O contingente amplia a capacidade técnica da autarquia em monitoramento e dados."
-      ],
-      "key_facts": [
-        "35 novos Analistas Técnicos nomeados pela Portaria Susep nº 8.631/2026.",
-        "Total de 75 servidores empossados além da previsão inicial do edital.",
-        "Alocação focada em TI, Ciência de Dados, Supervisão, Regulação e Contabilidade."
-      ],
-      "sector_impact": "Aumenta a capacidade operacional da Susep para processar dados de regulação, fiscalizar modelos atuariais complexos e conduzir projetos ligados a ecossistemas digitais."
-    },
-    {
-      "id": "c10_745e12",
-      "title": "Susep divulga nova versão do Manual de Orientações de Sustentabilidade",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/susep-divulga-nova-versao-do-manual-de-orientacoes-de-sustentabilidade",
-      "published_at": "2026-12-23T19:54:09-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "A Susep atualizou o Manual de Orientações de Sustentabilidade aplicável às entidades supervisionadas. O material estabelece modelos padronizados de tabelas para a prestação de informações ESG.",
-      "body_paragraphs": [
-        "A nova versão do Manual de Orientações de Sustentabilidade foi publicada pela Susep para regulamentar a Resolução Susep nº 103/2026. A documentação instrui as seguradoras quanto à formatação e aos critérios técnicos que devem nortear o preenchimento dos relatórios periódicos de sustentabilidade das companhias.",
-        "Estruturado em quatro tabelas analíticas, o manual visa garantir a padronização e a comparabilidade estatística dos indicadores de risco socioambiental e climático reportados ao mercado. A autarquia busca com isso mitigar divergências metodológicas entre os balanços ESG apresentados pelas instituições."
-      ],
-      "key_facts": [
-        "Manual complementa os termos da Resolução Susep nº 103/2026.",
-        "Quatro tabelas estruturadas de reporte padronizado de indicadores.",
-        "Foco na comparabilidade e precisão técnica das métricas ESG do setor."
-      ],
-      "sector_impact": "Exige adequação das áreas de risco e ESG das seguradoras aos padrões regulatórios de prestação de contas, impactando a subscrição com métricas padronizadas de risco climático."
-    },
-    {
-      "id": "c6_a306f5",
-      "title": "Diversificação deve ganhar força em 2027",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/versao-texto/diversificacao-deve-ganhar-forca-em-2027",
-      "published_at": "2026-12-23T17:07:21-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "O mercado segurador brasileiro projeta o ano de 2027 centrado na diversificação de carteiras e equilíbrio entre expansão e rentabilidade. Executivos avaliam que reforma tributária e eventos climáticos demandarão ajustes operacionais.",
-      "body_paragraphs": [
-        "Empresas de seguros e serviços vinculados avaliam que o avanço sobre parcelas da população e empresas desprovidas de cobertura securitária constitui a maior via de expansão para 2027. Contudo, o movimento de crescimento precisará lidar com a volatilidade gerada por desastres climáticos e pressões de custos operacionais.",
-        "A adoção intensiva de ferramentas de inteligência artificial e as adequações exigidas pelas diretrizes da reforma tributária figuram entre as prioridades apontadas pelo setor para manter as margens atuares e viabilizar novos modelos de produtos massificados."
-      ],
-      "key_facts": [
-        "Planejamento das seguradoras para 2027 prioriza crescimento com proteção de margem de lucro.",
-        "Impactos de eventos climáticos extremos e reforma tributária mapeados como riscos centrais.",
-        "Expansão tecnológica ancorada em IA para aprimorar atendimento e jornada de sinistros."
-      ],
-      "sector_impact": "Sinaliza que as operadoras priorizarão eficiência em custos de sinistros e investimentos em IA para conter despesas operacionais no próximo ciclo anual."
-    },
-    {
-      "id": "c8_93588f",
-      "title": "Susep estabelece novas regras para guarda de documentos de auditoria independente",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/susep-estabelece-novas-regras-para-guarda-de-documentos-de-auditoria-independente",
-      "published_at": "2026-12-23T15:02:34-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "A Susep regulamentou novas diretrizes para guarda e apresentação de documentos de auditoria contábil e atuarial independente. A norma impõe prazo mínimo de custódia de cinco anos para todas as supervisionadas.",
-      "body_paragraphs": [
-        "A Superintendência de Seguros Privados publicou no Diário Oficial a Resolução Susep nº 112/2026, introduzindo alterações na Circular Susep nº 605/2020. O novo texto regula o procedimento de arquivamento e fornecimento de documentação de suporte a trabalhos de auditoria atuarial e contábil independente realizados nas entidades do setor.",
-        "Pela regra, sociedades seguradoras, de capitalização, resseguradores locais e entidades abertas de previdência devem conservar por cinco anos, a partir da emissão do parecer, toda documentação repassada aos auditores e recebida deles. Além disso, as companhias passam a ser obrigadas a compor relação analítica estruturada de todos os arquivos pertinentes."
-      ],
-      "key_facts": [
-        "Publicação da Resolução Susep nº 112/2026 alterando a Circular 605/2020.",
-        "Prazo obrigatório de 5 anos para guarda dos relatórios e dados de suporte de auditoria.",
-        "Obrigatoriedade de catálogo analítico para conferência da autoridade fiscalizatória."
-      ],
-      "sector_impact": "Eleva os requisitos de governança de dados e compliance atuarial/contábil, exigindo controles documentais mais rígidos das seguradoras frente a eventuais fiscalizações da autarquia."
-    },
-    {
-      "id": "c2_5ae4cf",
-      "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/seguros-de-pessoas-pagam-r-154-bilhoes-ate-outubro",
-      "published_at": "2026-12-23T14:18:56-03:00",
-      "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "Os seguros de pessoas acumularam R$ 15,4 bilhões em indenizações pagas no Brasil entre janeiro e outubro de 2026. O volume pago cresceu 5,4% em comparação ao mesmo período do ano anterior.",
-      "body_paragraphs": [
-        "De acordo com dados compilados pela Federação Nacional de Previdência Privada e Vida (Fenaprevi), a partir de registros da Susep, a arrecadação dos seguros de pessoas alcançou R$ 69,6 bilhões nos primeiros dez meses de 2026, representando um avanço de 6,3% na comparação com o intervalo correspondente de 2025. O montante de R$ 15,4 bilhões foi vertido aos beneficiários na forma de indenizações.",
-        "O seguro de Vida (somadas as categorias individual e coletiva) liderou as indenizações, respondendo por 51% do total, o que correspondeu a cerca de R$ 7,85 bilhões. A modalidade Prestamista representou 23% dos valores pagos, enquanto o seguro de Acidentes Pessoais foi responsável por 11%, concentrando coletivamente 85% de toda a sinistralidade paga pelo ramo no período."
-      ],
-      "key_facts": [
-        "R$ 15,4 bilhões em indenizações pagas até outubro (+5,4% anual).",
-        "R$ 69,6 bilhões arrecadados em prêmios pelo segmento de pessoas (+6,3%).",
-        "Vida, Prestamista e Acidentes Pessoais concentraram 85% do total indenizado."
-      ],
-      "sector_impact": "Demonstra sustentação do resultado operacional das seguradoras do ramo Vida e Prestamista, com sinistralidade estável em relação à expansão da arrecadação de prêmios."
-    },
-    {
-      "id": "c12_d0cda7",
-      "title": "50 carros mais vendidos em dezembro de 2026 – até o dia 23",
-      "source": "Webmotors",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmpodEQtRlFpcnZvQ05VN05BSDlRSDlTLTBNRjcyVktpdnE4R2hoVW9DSElDbEpaVmxKZFo5ZHBVSmVJZUZjR3BjOVI0NWFycE9IbktnSC1UeTBRSDZjeGZ2S01aUzhJUW1OcU5LUDBpVlJLZFF3cWFYWFZOUkF4cVlhTEhJWndyelg2M3JR?oc=5",
-      "published_at": "2026-12-24T08:37:06-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "monitorar",
-      "summary": "Levantamento setorial mapeou o desempenho dos 50 veículos mais comercializados no Brasil na parcial de dezembro de 2026. A listagem consolida a preferência de consumo no fechamento do ano.",
-      "body_paragraphs": [
-        "Os dados de emplacamentos computados até o dia 23 de dezembro desenham a distribuição dos 50 modelos mais vendidos do mercado automotivo no último mês do ano. O levantamento é acompanhado de perto por seguradoras e empresas de reposição para mensurar a composição da frota entrante.",
-        "A consolidação do ranking reflete as tendências de consumo que influenciam diretamente a frequência de demanda por serviços de pós-venda, reparo de lataria e substituição de componentes envidraçados ao longo do ano seguinte."
-      ],
-      "key_facts": [
-        "Mapeamento dos 50 carros mais vendidos computado até o dia 23 de dezembro de 2026.",
-        "Indicador direto de direcionamento da demanda automotiva urbana e rodoviária."
-      ],
-      "sector_impact": "Auxilia companhias de seguro Auto e redes de autopeças a programarem estoque de componentes e dimensionarem o risco atuarial dos modelos de maior circulação."
-    },
-    {
-      "id": "c11_5ad791",
-      "title": "Tokio Marine patrocina a Brasil Jazz Sinfônica",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-patrocina-a-brasil-jazz-sinfonica",
-      "published_at": "2026-12-23T15:00:00-03:00",
+      "url": "https://revistaapolice.com.br/2026/12/yelum-e-hdi-impactam-mais-de-47-mi-de-participantes-em-projetos-incentivados",
+      "published_at": "2026-12-28T10:56:56-03:00",
       "pillar": "players",
-      "impact_level": "monitorar",
-      "summary": "A Tokio Marine firmou parceria cultural com a TV Cultura para patrocinar a orquestra Brasil Jazz Sinfônica. O projeto apoia iniciativas musicais de projeção nacional.",
+      "impact_level": "medio",
+      "summary": "O Grupo HDI, vice-líder do mercado segurador nacional, divulgou o balanço de seus investimentos incentivados em esporte e cultura ao longo de 2026 sob as marcas Yelum e HDI Seguros. A holding alcançou mais de 4,7 milhões de pessoas em oito iniciativas promovidas em dez municípios brasileiros.",
       "body_paragraphs": [
-        "A Tokio Marine Seguradora oficializou o patrocínio à orquestra Brasil Jazz Sinfônica em conjunto com a TV Cultura, reforçando seus aportes em iniciativas artísticas brasileiras. O projeto tem como objetivo divulgar produções sinfônicas populares no país.",
-        "A seguradora informou que a ação integra suas estratégias institucionais de relacionamento e posicionamento de marca diante do público consumidor e parceiros de negócios em território nacional."
+        "A estratégia institucional da companhia associou a consolidação de seu novo posicionamento de marcas corporativas ao fortalecimento do relacionamento com stakeholders prioritários. As ações geraram ativações diretas para 1.889 convidados estratégicos, reunindo corretores, parceiros de negócio, clientes, funcionários e profissionais de imprensa.",
+        "No plano de comunicação integrada, a presença da seguradora gerou mais de 400 matérias jornalísticas na mídia, cerca de 38 milhões de impressões em canais de mídias sociais do grupo e aproximadamente 50 milhões de impactos em mídia externa geolocalizada e rádio. O balanço encerra o ciclo de reposicionamento das operações adquiridas pelo grupo com tração comercial relevante."
       ],
       "key_facts": [
-        "Patrocínio oficial firmado entre Tokio Marine e a TV Cultura para apoiar a orquestra.",
-        "Ação institucional de consolidação e visibilidade da marca no mercado nacional."
+        "4,7 milhões de pessoas foram impactadas em 8 projetos culturais e esportivos realizados em 10 cidades.",
+        "1.889 convidados estratégicos participaram das ações diretas promovidas pelo Grupo HDI com corretores e parceiros.",
+        "Ações acumularam 400 inserções na imprensa, 38 milhões de impressões em redes sociais e 50 milhões de impactos em mídia exterior e rádio."
       ],
-      "sector_impact": "Fortalece a exposição institucional da seguradora em praças-chave de comercialização de apólices no território nacional."
+      "sector_impact": "Reflete a mobilização maciça de orçamento institucional para fidelização e engajamento da rede de corretores de seguros, essencial para garantir a rentabilidade e retenção da carteira após a integração operacional sob as marcas HDI e Yelum."
+    },
+    {
+      "id": "c3_4c2ee7",
+      "title": "9 em cada 10 viajantes brasileiros dizem que férias são indispensáveis, aponta Allianz Travel",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/9-em-cada-10-viajantes-brasileiros-dizem-que-ferias-sao-indispensaveis-aponta-allianz-travel",
+      "published_at": "2026-12-28T10:54:09-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Estudo inédito no Brasil encomendado pela Allianz Partners apontou que 88% dos viajantes nacionais consideram tirar férias um hábito indispensável em 2026. Paradoxalmente, cerca de 41% dos brasileiros ouvidos ainda viajam sem proteção contratada ou permanecem indecisos sobre a contratação de seguro-viagem.",
+      "body_paragraphs": [
+        "A segunda edição do Global Travel Confidence Index (GTCI), desenvolvida pela Ipsos para a Allianz Partners (marca Allianz Travel, que opera no país como representante da Allianz Seguros), detalha o comportamento do consumidor na temporada de verão. Além dos 88% que afirmam a relevância das viagens anuais, 86% afirmaram que realmente necessitavam de uma pausa no exercício corrente.",
+        "Os índices brasileiros de preocupação com custos, estabilidade de saúde, condições climáticas e segurança estão entre os mais altos observados entre todos os países analisados na pesquisa. Ainda assim, 41% admitem que pretendem viajar desprotegidos ou hesitam em contratar a apólice, demonstrando a persistência de um gap cultural em produtos de proteção pessoal contra riscos externos e despesas hospitalares."
+      ],
+      "key_facts": [
+        "88% dos brasileiros ouvidos consideram tirar férias anualmente um elemento fundamental e 86% relataram necessidade urgente de descanso.",
+        "41% dos entrevistados admitiram que não pretendem contratar seguro-viagem ou continuam sem decisão tomada.",
+        "Consumidores do Brasil apresentaram os índices mais elevados de preocupação com custos, saúde, clima e segurança no estudo da Ipsos/Allianz."
+      ],
+      "sector_impact": "O descompasso entre a alta consciência de risco e a subcontratação de seguro abre amplo espaço para canais de bancassurance, parcerias B2B com companhias aéreas e corretores ampliarem a conversão com apólices integradas de baixo atrito."
+    },
+    {
+      "id": "c5_27d80b",
+      "title": "Robô humanoide Unitree G1-D opera em linha de autopeças com IA embarcada",
+      "source": "Brasil Inovador",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzhjdmxSalBpR3BlOUJBOTA1NXJSaWtSN1J4Ui11T0RsS0xjMjB1MDUzR0ZoaWRGbm56V21nTFoxZDR6MkVkdUhMWTZIblFUZWthbVhYT1ZCMWNscVJodEZNV3ZWbGg2d0RjX2xSaWJBVUd4Y3FzMzR1ZWRuajFLelhqbkdSeWRzeG4xSWtYaVhFZ0wxdksxa1lTeDVxc0VzS0FIc2tn?oc=5",
+      "published_at": "2026-12-25T22:17:45-03:00",
+      "pillar": "aftermarket",
+      "impact_level": "medio",
+      "summary": "O robô humanoide Unitree G1-D passou a operar em linhas fabris de autopeças integrado com modelos de inteligência artificial embarcada. A aplicação marca um novo estágio de maturidade no uso de robótica inteligente para movimentação e montagem de componentes na indústria automotiva.",
+      "body_paragraphs": [
+        "Equipado com processamento de IA em nível de hardware e sistemas de visão computacional avançados, o modelo robótico executa tarefas de manuseio, transporte e acoplamento de peças com alto grau de precisão. O dispositivo opera em ambientes industriais dinâmicos sem a necessidade de isolamento completo em células enclausuradas.",
+        "O avanço do uso de robôs com IA embarcada na manufatura de autopeças visa reduzir desvios de tolerância dimensional, diminuir índices de retrabalho e acelerar o ritmo de fornecimento de componentes técnicos para montadoras e mercado de reposição. A transição acompanha a demanda global por processos mais ágeis e menos dependentes de processos manuais repetitivos."
+      ],
+      "key_facts": [
+        "Robô humanoide Unitree G1-D inicia operação regular com inteligência artificial embarcada na fabricação de peças automotivas.",
+        "Equipamento atua diretamente no manuseio e conferência técnica de peças com redução de gargalos de tolerância."
+      ],
+      "sector_impact": "A incorporação de IA física em fábricas de autopeças sinaliza ganhos graduais de produtividade e padronização de peças, o que no médio prazo tende a mitigar quebras prematuras de componentes no aftermarket e otimizar a cadeia fabril."
+    },
+    {
+      "id": "c2_a37882",
+      "title": "GBOEX encerra o ano com lançamento de campanha para corretores de seguros",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2026/12/gboex-encerra-o-ano-com-lancamento-de-campanha-para-corretores-de-seguros",
+      "published_at": "2026-12-28T10:50:12-03:00",
+      "pillar": "seguros",
+      "impact_level": "monitorar",
+      "summary": "O GBOEX anunciou o início da campanha comercial Desafio 2027 direcionada para corretores de seguros parceiros e assessorias de mercado. O programa premia o volume de vendas de planos de pecúlio e coberturas securitárias acumuladas até o fim de 2027 com viagens internacionais.",
+      "body_paragraphs": [
+        "Com vigência estruturada para cobrir todo o ano de 2027, a campanha é aberta a corretores devidamente cadastrados com produção ativa na carteira de planos de previdência, pecúlio e serviços correlatos. O sistema de pontuação converterá a comercialização de novos contratos em créditos classificatórios para a premiação principal.",
+        "Paralelamente, a instituição desenhou uma frente específica voltada para plataformas e assessorias de seguros, buscando ampliar o volume de prêmios emitidos por meio de canais atacadistas e escritórios parceiros. O destino da viagem internacional da nova etapa será anunciado oficialmente em fevereiro de 2027, durante a entrega de prêmios do ciclo recém-encerrado."
+      ],
+      "key_facts": [
+        "Campanha Desafio 2027 terá vigência contínua até 31 de dezembro de 2027.",
+        "Participação destinada a corretores com cadastro ativo e assessorias comerciais na carteira de pecúlio e seguros.",
+        "Vencedores finais receberão premiação em viagem internacional cujo destino será homologado em fevereiro de 2027."
+      ],
+      "sector_impact": "Mostra a agressividade das instituições tradicionais de pecúlio e proteção familiar para reter a fidelidade da corretagem independente diante da proliferação de plataformas e insurtechs de vida."
     }
   ],
   "top_week": [
+    {
+      "id": "c6_0ec2ae",
+      "title": "Acre, Amapá e Paraíba triplicam a frota de carros elétricos em 11 meses; veja os 10 estados onde ela mais cresce",
+      "source": "Notícias Automotivas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUlhVRXJ3bXVnbWZ2d1l4d0hBTkRZUnRMbUVsZHQyc25xS1VUS2V6WG0yNUpZdGZqRU8xSW5tTGlLQ3FmUnQ2SDNZNjEwRHJnb3ZuRFdJMEJxeUNyTGR0Wno3WmFZUi1CSFl6am1naWl4WEIyRmZsaXY4Z2NyUXpQYWIxM1ZVZEg0UFNHZ0NtY1pjbG9IanNhV2l4Zk03dTMxSXhzRG9jbThkdHJpY2tpVTdmQzlrUlI0UVI2a05qNG5uaU9FVjFnNkVPT2tadDgtTHhqSkZWVk9qa1RTdDFEd2dzcE0?oc=5",
+      "published_at": "2026-12-26T15:00:39-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "Levantamento das frotas estaduais mostra que Acre, Amapá e Paraíba triplicaram a quantidade de veículos 100% elétricos em circulação no intervalo de 11 meses. Os dados evidenciam que a eletrificação automobilística no Brasil avança de forma proporcionalmente mais veloz fora das capitais tradicionais do Centro-Sul.",
+      "body_paragraphs": [
+        "Embora em números absolutos os três estados concentrem volumes menores em comparação a São Paulo e Rio de Janeiro, o crescimento percentual de mais de 200% em menos de um ano expõe transformações drásticas na dinâmica automotiva regional. O movimento revela que a capilaridade da mobilidade elétrica deixou de ser um fenômeno exclusivo dos polos metropolitanos do Sudeste e Sul.",
+        "A expansão acelerada nestes mercados periféricos acarreta, contudo, um descompasso estrutural evidente. A velocidade de vendas dos veículos elétricos novos e usados nesses estados superou em muito o ritmo de abertura de eletropostos rápidos e a qualificação técnica de oficinas e frotas de guincho homologadas para atender ocorrências de alta voltagem."
+      ],
+      "key_facts": [
+        "Acre, Amapá e Paraíba registram triplicação da frota de veículos elétricos no acumulado de 11 meses.",
+        "Estados do Norte e Nordeste lideram o ritmo percentual de expansão da frota eletrificada no país."
+      ],
+      "highlight_reason": "Fornece dados concretos sobre a rápida descentralização da frota elétrica para estados periféricos (Acre, Amapá e Paraíba), expondo gargalos estruturais de assistência 24h fora dos grandes centros."
+    },
     {
       "id": "c7_b62502",
       "title": "Governo endurece regras para importar autopeças com imposto zero a partir de 2027",
@@ -435,125 +333,28 @@
         "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
       ],
       "highlight_reason": "Susep estabelece novas diretrizes de PLD/FTP com 20 situações de maior risco para o setor de seguros."
-    },
-    {
-      "id": "c2_e109db",
-      "title": "Zurich prevê alta de até 20% nos acionamentos de assistência e reforça operação de verão",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/zurich-preve-alta-de-ate-20-nos-acionamentos-de-assistencia-e-reforca-operacao-de-verao",
-      "published_at": "2026-12-21T13:50:06-03:00",
-      "pillar": "assistencias",
-      "impact_level": "alto",
-      "summary": "A Zurich Seguros estruturou o Plano Integrado de Verão esperando salto de 20% nas chamadas de socorro automotivo. A ação envolve mais de 750 colaboradores dedicados e 19 mil prestadores parceiros.",
-      "body_paragraphs": [
-        "A Zurich Seguros projetou uma expansão de 20% nos atendimentos de assistência veicular e de 10% nos serviços residenciais ao longo do verão 2026/2027. Para suportar a concentração sazonal de viagens rodoviárias e intempéries climáticas, a companhia iniciou em 14 de dezembro a execução do Plano Integrado de Verão (PIV), mantendo prontidão estendida até 16 de janeiro de 2027 com um contingente de 750 profissionais.",
-        "O dimensionamento operacional ampliou a capacidade de atendimento em 20% no modal auto e 15% na carteira residencial, apoiando-se em uma malha nacional composta por mais de 19 mil parceiros credenciados. Historicamente, os dias compreendidos entre o Natal e o Ano-Novo concentram a maior densidade de acionamentos, com predominância para reboques de veículos avariados, socorros mecânicos emergenciais e consertos elétricos e hidráulicos."
-      ],
-      "key_facts": [
-        "Previsão de crescimento de 20% nos acionamentos de socorro automotivo e 10% no residencial.",
-        "Operação mobiliza mais de 750 profissionais e rede de 19 mil prestadores de 14 de dezembro a 16 de janeiro de 2027.",
-        "Capacidade operacional reforçada em 20% para a frota segurada e 15% para residências."
-      ],
-      "highlight_reason": "Reforça a capacidade de assistência rodoviária e residencial no pico de verão com mais de 750 técnicos e rede de 19 mil prestadores diante da alta prevista de 20% em atendimentos veiculares."
-    },
-    {
-      "id": "c3_a291f4",
-      "title": "CNSP fixa multa de até R$ 500 mil para corretagem sem registro a partir de 2027",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/cnsp-fixa-multa-de-ate-r-500-mil-para-corretagem-sem-registro-a-partir-de-2027",
-      "published_at": "2026-12-21T13:25:35-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "O CNSP estabeleceu multas administrativas de até R$ 500 mil para a prática de corretagem sem registro prévio na Susep. A penalidade faz parte da Resolução 498, que entra em vigor em janeiro de 2027.",
-      "body_paragraphs": [
-        "O Conselho Nacional de Seguros Privados publicou a Resolução nº 498, de 13 de novembro de 2026, instituindo o novo regime administrativo sancionador para os mercados supervisionados pela Superintendência de Seguros Privados (Susep). A nova regulamentação substitui formalmente a Resolução CNSP nº 393/2020 e regulamenta os dispositivos introduzidos pela Lei Complementar nº 213/2025 no Decreto-Lei nº 73/1966.",
-        "Para a intermediação de seguros, a norma tipificou sanções pecuniárias severas para agentes não autorizados. A punição máxima prevista atinge quem exercer a atividade sem registro, credenciamento ou autorização cabível, alcançando R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica. Irregularidades no repasse financeiro de prêmios à seguradora ou atrasos na prestação de contas acarretarão multas de R$ 100 mil para profissionais individuais e R$ 300 mil para corretoras constituídas como pessoas jurídicas."
-      ],
-      "key_facts": [
-        "Multa de R$ 250 mil para pessoa natural e R$ 500 mil para pessoa jurídica operando sem registro da Susep.",
-        "Penalidade de R$ 100 mil (PF) e R$ 300 mil (PJ) para falta ou atraso no repasse de prêmios às seguradoras.",
-        "Vigência estabelecida para 1º de janeiro de 2027, substituindo a Resolução CNSP nº 393/2020."
-      ],
-      "highlight_reason": "Institui o novo regime sancionador do CNSP/Susep a partir de 2027 com multas de até R$ 500 mil para intermediação não autorizada, afetando diretamente a operação de proteção veicular irregular."
-    },
-    {
-      "id": "c2_5455a7",
-      "title": "SGCOR se antecipa às mudanças fiscais nas corretoras",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/sgcor-se-antecipa-as-mudancas-fiscais-nas-corretoras",
-      "published_at": "2026-12-21T09:20:00-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A SGCOR Tecnologia integrou a emissão de NFS-e ao Sistema Nacional por meio de API para atender às exigências fiscais de 2027. A mudança decorrente da Reforma Tributária exigirá notas individualizadas por apólice em diversas operações.",
-      "body_paragraphs": [
-        "Tradicionalmente estruturadas para emitir uma única nota fiscal mensal agregando as comissões de cada seguradora, as corretoras precisarão se reorganizar administrativamente e contábilmente com o novo modelo tributário. A alteração tende a ampliar expressivamente o volume de emissões documentais.",
-        "Para mitigar impactos operacionais, a tecnologia de gestão integrou-se diretamente ao padrão nacional via interface de programação de aplicações, antecipando as necessidades de adaptação dos corretores."
-      ],
-      "key_facts": [
-        "Migração para emissão de notas individualizadas por apólice a partir de 2027",
-        "Integração via API ao Sistema Nacional de NFS-e"
-      ],
-      "highlight_reason": "Antecipação de corretoras à emissão individualizada de NFS-e decorrente da Reforma Tributária."
-    },
-    {
-      "id": "c7_b0f774",
-      "title": "Susep veda reajuste unilateral por mudança tributária",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/susep-veda-reajuste-unilateral-por-mudanca-tributaria",
-      "published_at": "2026-12-21T09:04:00-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A Susep vedou a alteração unilateral das condições econômicas de contratos vigentes em razão da Reforma Tributária. A orientação disciplina a transição para o novo regime de IBS e CBS.",
-      "body_paragraphs": [
-        "O posicionamento regulatório detalha os efeitos da substituição de tributos como PIS, Cofins e IOF sobre contratos celebrados até dezembro de 2026 com parcelas vincendas em 2027. O órgão regulador ressalva apenas hipóteses de previsão contratual válida.",
-        "A manifestação complementa os trabalhos do Grupo de Trabalho instituído pela Portaria Susep nº 8.587 para monitorar a transição fiscal no setor."
-      ],
-      "key_facts": [
-        "Proibição de reajuste unilateral por mudança tributária sem previsão contratual válida",
-        "Acompanhamento da transição para o novo regime de CBS e IBS"
-      ],
-      "highlight_reason": "Manifestação oficial da Susep vedando reajustes unilaterais de contratos por mudança tributária."
-    },
-    {
-      "id": "c15_1d0daf",
-      "title": "Allianz Trade anuncia a integração de suas operações no Brasil com a Solunion",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/allianz-trade-anuncia-a-integracao-de-suas-operacoes-no-brasil-com-a-solunion",
-      "published_at": "2026-12-21T08:45:13-03:00",
-      "pillar": "players",
-      "impact_level": "alto",
-      "summary": "A Allianz Trade firmou acordo para integrar suas operações de seguro de crédito no Brasil à Solunion, joint venture da qual a Mapfre detém participação igualitária. A conclusão está prevista para o final de 2027.",
-      "body_paragraphs": [
-        "A Allianz Trade assinou contrato para incorporar suas operações brasileiras à Solunion, joint venture de seguro de crédito e garantia compartilhada com a Mapfre. A transação está condicionada a aprovações regulatórias e concorrenciais.",
-        "Com a conclusão prevista para o final de 2027, a unificação ampliará a atuação da Solunion para 16 mercados na América Latina, padronizando a oferta de serviços na região."
-      ],
-      "key_facts": [
-        "16 mercados alcançados pela plataforma regional na América Latina com a integração.",
-        "Previsão de conclusão da operação até o final de 2027."
-      ],
-      "highlight_reason": "Allianz Trade integra operações brasileiras à Solunion, redefinindo o mercado de seguro de crédito."
-    },
-    {
-      "id": "c3_652e43",
-      "title": "Seguros de danos: seguradoras têm nove dias para adaptação às novas regras",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/seguros-de-danos-seguradoras-tem-nove-dias-para-adaptacao-as-novas-regras",
-      "published_at": "2026-12-21T08:44:31-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "Restam apenas nove dias úteis para a adaptação total das seguradoras à Resolução 496/26 do CNSP. A norma regulamenta a Lei do Contrato de Seguro e passa a valer em 5 de janeiro de 2027.",
-      "body_paragraphs": [
-        "Publicada originalmente em agosto, a resolução estabelece novas exigências de transparência e segurança jurídica para contratos de seguros de danos celebrados ou renovados. Corretores de seguros também devem revisar fluxos de atendimento e acompanhamento de sinistros.",
-        "A medida consolida as diretrizes da Lei 15.040/24, impondo um rito rigoroso para elaboração, comercialização e execução dos produtos comercializados no mercado brasileiro."
-      ],
-      "key_facts": [
-        "Obrigação a partir de 5 de janeiro de 2027",
-        "Aplica-se aos contratos de seguros de danos celebrados ou renovados"
-      ],
-      "highlight_reason": "Contagem regressiva final para a adaptação obrigatória à Resolução 496/26 do CNSP."
     }
   ],
   "top_month": [
+    {
+      "id": "c6_0ec2ae",
+      "title": "Acre, Amapá e Paraíba triplicam a frota de carros elétricos em 11 meses; veja os 10 estados onde ela mais cresce",
+      "source": "Notícias Automotivas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUlhVRXJ3bXVnbWZ2d1l4d0hBTkRZUnRMbUVsZHQyc25xS1VUS2V6WG0yNUpZdGZqRU8xSW5tTGlLQ3FmUnQ2SDNZNjEwRHJnb3ZuRFdJMEJxeUNyTGR0Wno3WmFZUi1CSFl6am1naWl4WEIyRmZsaXY4Z2NyUXpQYWIxM1ZVZEg0UFNHZ0NtY1pjbG9IanNhV2l4Zk03dTMxSXhzRG9jbThkdHJpY2tpVTdmQzlrUlI0UVI2a05qNG5uaU9FVjFnNkVPT2tadDgtTHhqSkZWVk9qa1RTdDFEd2dzcE0?oc=5",
+      "published_at": "2026-12-26T15:00:39-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "Levantamento das frotas estaduais mostra que Acre, Amapá e Paraíba triplicaram a quantidade de veículos 100% elétricos em circulação no intervalo de 11 meses. Os dados evidenciam que a eletrificação automobilística no Brasil avança de forma proporcionalmente mais veloz fora das capitais tradicionais do Centro-Sul.",
+      "body_paragraphs": [
+        "Embora em números absolutos os três estados concentrem volumes menores em comparação a São Paulo e Rio de Janeiro, o crescimento percentual de mais de 200% em menos de um ano expõe transformações drásticas na dinâmica automotiva regional. O movimento revela que a capilaridade da mobilidade elétrica deixou de ser um fenômeno exclusivo dos polos metropolitanos do Sudeste e Sul.",
+        "A expansão acelerada nestes mercados periféricos acarreta, contudo, um descompasso estrutural evidente. A velocidade de vendas dos veículos elétricos novos e usados nesses estados superou em muito o ritmo de abertura de eletropostos rápidos e a qualificação técnica de oficinas e frotas de guincho homologadas para atender ocorrências de alta voltagem."
+      ],
+      "key_facts": [
+        "Acre, Amapá e Paraíba registram triplicação da frota de veículos elétricos no acumulado de 11 meses.",
+        "Estados do Norte e Nordeste lideram o ritmo percentual de expansão da frota eletrificada no país."
+      ],
+      "highlight_reason": "Complementa a análise mensal de eletrificação ao mostrar que a expansão da frota em estados menores supera em muito a estrutura regional de oficinas e atendimento emergencial."
+    },
     {
       "id": "c4_5ae4cf",
       "title": "Seguros de pessoas pagam R$ 15,4 bilhões até outubro",
@@ -850,26 +651,6 @@
       "impact_level": "alto",
       "summary": "A Tokio Marine desenvolveu um agente de inteligência artificial para análise de sinistros de invalidez, projetando ganhos relevantes de eficiência e economia operacional.",
       "highlight_reason": "Caso concreto de agente de IA aplicado diretamente à análise técnica de sinistros em grande seguradora brasileira."
-    },
-    {
-      "id": "c21_7fa4b1",
-      "title": "Localiza e Movida: ações caem até 12% após alerta sobre risco de depreciação da frota",
-      "source": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0tPT3N5dGkzYmRhNnk2cnVXTHFrdnc0eHY2a1ZsenlELVdHWWpEd1gwT1E4VUh2S2dSZDJLQnZDaWFSVGJxckIzQ1hlc0FPWU9mRDkzUGk5bUI4RW02eHVfV0pyeERtTUNMUDhJU2otbjg4Uml3Q3N6eEYyWnRWd3gxRmRpNl9lTG0tdGg1VllHem1qX05KQ2tQQ25pU0R5NXBhN2Ewb25BNDhENklaQkRraUJkSjNHNVFrNVJ30gHDAUFVX3lxTFBkZXdPaEhGRmw5bTlCbFdIc3FsZDFWV2pDd1diTWRDbG4wM0FPemJnbmczaG1YakNMX3R4a1R0RThfN2lqeUpfczc2dXpQOHRnUmdpR0hwYXZ1Xy1fRnl4UHVVMkNYaHJIZllzQU9peEQzTXZTYjFiQ0VXSFpWU0FLTnYzQUlialRGMVZfUzVfZkZJNjhZQ2tGc1ZIcXdpakFSWml3Si1WN3V0d3o0R0lCaUk3dDJWUTZkQUVGOUwyLWY4Yw?oc=5",
-      "published_at": "2026-12-01T05:00:00-03:00",
-      "pillar": "players",
-      "impact_level": "alto",
-      "summary": "As ações de Localiza (RENT3) e Movida recuaram até 12% na Bolsa após alertas de mercado sobre o risco de maior depreciação das frotas de veículos e pressão nas margens de seminovos.",
-      "body_paragraphs": [
-        "De acordo com o InfoMoney, relatórios e alertas de investidores reacenderam a preocupação com o valor residual dos automóveis usados no Brasil — variável crítica para o modelo de negócios das locadoras, que dependem da revenda de seminovos para girar capital e renovar a frota.",
-        "Quando a depreciação por carro acelera, as locadoras tendem a segurar veículos por mais tempo em operação antes de desmobilizá-los, o que aumenta a quilometragem média da frota ativa e eleva a necessidade de manutenção preventiva, corretiva, pneus, funilaria e vidros.",
-        "O episódio também reflete o impacto da entrada de modelos novos mais competitivos (incluindo marcas chinesas e eletrificados) sobre a curva de desvalorização dos carros seminovos no país."
-      ],
-      "key_facts": [
-        "Ações da Localiza e Movida caíram até 12% após alerta de depreciação de frota",
-        "Valor residual de seminovos pressiona estratégia de giro das locadoras"
-      ],
-      "highlight_reason": "Queda de até 12% em Localiza e Movida por risco de depreciação da frota sinaliza maior retenção de carros em uso e pressão por manutenção."
     }
   ],
   "top_year": [

@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-25T14:14:09-03:00",
+  "updated_at": "2026-12-28T17:43:19-03:00",
   "editions": [
+    {
+      "edition_date": "2026-12-28",
+      "edition_number": 6,
+      "headline": "Aperto nas importações de autopeças e dispersão geográfica da frota elétrica tensionam custos de reparo e socorro mecânico",
+      "file": "data/editions/2026-12-28.json"
+    },
     {
       "edition_date": "2026-12-25",
       "edition_number": 5,
