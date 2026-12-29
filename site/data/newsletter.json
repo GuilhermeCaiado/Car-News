@@ -1,27 +1,27 @@
 {
   "meta": {
     "brand": "Car News",
-    "edition_date": "2026-12-28",
-    "edition_number": 6,
-    "generated_at": "2026-12-28T17:43:19-03:00",
-    "window_label": "Sexta a segunda (último dia útil + fim de semana)",
+    "edition_date": "2026-12-29",
+    "edition_number": 7,
+    "generated_at": "2026-12-29T14:51:42-03:00",
+    "window_label": "Últimas 48 horas",
     "sources_checked": 18,
-    "sources_failed": 1
+    "sources_failed": 0
   },
   "daily_briefing": {
-    "headline": "Aperto nas importações de autopeças e dispersão geográfica da frota elétrica tensionam custos de reparo e socorro mecânico",
+    "headline": "Tarifas comerciais globais recuam pelo nono trimestre e cartões reformulam assistências massificadas",
     "summary_paragraphs": [
-      "A virada de ano traz pressões operacionais imediatas sobre o ecossistema de pós-venda e seguradoras no Brasil. O aperto regulatório do governo federal sobre a importação de componentes com alíquota incentivada retira margem de manobra das montadoras e distribuidores, exigindo critérios adicionais além da inexistência de produção local a partir de janeiro e prometendo encarecer o custo médio de reposição.",
-      "Ao mesmo tempo, dados apontam que a eletrificação veicular acelera em regiões historicamente desprovidas de infraestrutura especializada, com Acre, Amapá e Paraíba triplicando suas frotas de elétricos em 11 meses. Esse movimento impõe desafios logísticos severos às redes de assistência 24 horas e oficinas, em um momento em que grandes players de seguro intensificam campanhas de relacionamento e monitoram lacunas de proteção em massa na alta temporada de verão."
+      "O mercado corporativo internacional de seguros registrou no terceiro trimestre de 2026 o nono trimestre consecutivo de deflação nos prêmios comerciais, apontando queda média de 5% impulsionada por excesso de capital e liquidez no resseguro, segundo levantamento da Marsh Risk. Enquanto coberturas patrimoniais recuaram 10%, ramos de responsabilidade civil mantiveram pressão altista pontual de 1%.",
+      "No cenário de serviços de assistência, o reposicionamento de benefícios em cartões de bandeira Mastercard Platinum substituiu apólices de seguro-viagem por assistências residenciais, automotivas/tecnológicas e pet, evidenciando o redirecionamento das verbas corporativas para conveniências de uso frequente em detrimento de garantias indenizatórias tradicionais."
     ],
     "key_takeaways": [
-      "Endurecimento das exigências para importar autopeças com imposto reduzido entra em vigor em janeiro e pressionará custos de reparação em sinistros.",
-      "Estados do Norte e Nordeste registram salto superior a 200% na frota eletrificada em 11 meses, pressionando a capilaridade das assistências técnicas e guinchos homologados.",
-      "Sondagem da Allianz Partners indica que 41% dos viajantes no Brasil ainda abrem mão do seguro-viagem, apesar de recordes de preocupação com despesas e imprevistos de saúde."
+      "Marsh Risk registra retração global média de 5% nos prêmios de seguros corporativos no 3T26, com patrimoniais caindo 10%.",
+      "Remodelação do catálogo de assistências de cartões migra investimentos de seguro-viagem para suporte residencial e pet.",
+      "FenaSaúde articula junto ao Congresso agenda regulatória 2027–2030 voltada à contenção de sinistralidade e fraudes."
     ],
     "radar_alert": {
-      "label": "CUSTO DE REPARAÇÃO E LOGÍSTICA",
-      "text": "A revisão aduaneira nas autopeças a partir de janeiro de 2027 exigirá recalibragem rápida de orçamentos e prazos de liquidação de sinistros nas frotas pesadas e leves."
+      "label": "CAPACIDADE E PRÊMIOS CORPORATIVOS",
+      "text": "A sequência de nove trimestres de redução nas taxas de seguros comerciais globais amplia o aperto sobre as margens técnicas de grandes riscos, exigindo rigor redobrado na subscrição de responsabilidade civil e retenção patrimonial."
     }
   },
   "weekly_briefing": {
@@ -80,124 +80,244 @@
   },
   "top_day": [
     {
-      "id": "c4_8d06c2",
-      "title": "Governo aperta a importação de autopeças com imposto menor: a partir de janeiro, não basta provar que a peça não é feita no Brasil",
-      "source": "Notícias Automotivas",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPclM2QlAybzB0QjBqcF91bmdiS204c0NxVm1KQUVtRGVQaTVubFRFUmE5VlZKLWlnLXFlZG42aU9pdjhNdTEwSGpYUXJ5eDBfejVTN0pHOVZUR3B0UmJKT1dOS1p6RVJQa0loMHlsU19rakxGOGZTaE1UTW16UmFaQjBkUnZfbUtCTmY5LVNKa2Y3YTNVS3c?oc=5",
-      "published_at": "2026-12-27T07:00:56-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "alto",
-      "summary": "O governo federal endureceu as exigências fiscais para a importação de autopeças com benefício de imposto reduzido, impondo novas condicionantes a partir de janeiro. De acordo com a nova determinação, não bastará apenas aos importadores comprovar a inexistência de produção similar na indústria nacional para usufruir da desoneração tarifária.",
-      "body_paragraphs": [
-        "A revisão das exigências sobre os regimes especiais de autopeças sem similar nacional altera substancialmente a estratégia de suprimentos das montadoras e grandes distribuidores de reposição. Até então, o ateste técnico de ausência de fabricante local garantia acesso quase automático a tarifas alfandegárias atenuadas para suprir a demanda industrial e de manutenção no país.",
-        "Com as novas barreiras que entram em vigor no início de janeiro, a comprovação documental passa a depender de critérios complementares de homologação e enquadramento aduaneiro. A medida atende a antigas pressões de entidades da indústria de transformação nacional, que vinham apontando brechas excessivas na entrada de componentes importados, principalmente de origem asiática."
-      ],
-      "key_facts": [
-        "Novas regras de importação com alíquota reduzida entram em operação já no mês de janeiro.",
-        "Comprovação de ausência de fabricante similar nacional deixa de ser suficiente para a concessão do incentivo fiscal aduaneiro."
-      ],
-      "sector_impact": "O estreitamento do benefício tributário tende a elevar o custo médio de peças de reposição importadas, pressionando a severidade dos sinistros automotivos nas seguradoras e alongando prazos de reparação em oficinas mecânicas e concessionárias."
-    },
-    {
-      "id": "c6_0ec2ae",
-      "title": "Acre, Amapá e Paraíba triplicam a frota de carros elétricos em 11 meses; veja os 10 estados onde ela mais cresce",
-      "source": "Notícias Automotivas",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUlhVRXJ3bXVnbWZ2d1l4d0hBTkRZUnRMbUVsZHQyc25xS1VUS2V6WG0yNUpZdGZqRU8xSW5tTGlLQ3FmUnQ2SDNZNjEwRHJnb3ZuRFdJMEJxeUNyTGR0Wno3WmFZUi1CSFl6am1naWl4WEIyRmZsaXY4Z2NyUXpQYWIxM1ZVZEg0UFNHZ0NtY1pjbG9IanNhV2l4Zk03dTMxSXhzRG9jbThkdHJpY2tpVTdmQzlrUlI0UVI2a05qNG5uaU9FVjFnNkVPT2tadDgtTHhqSkZWVk9qa1RTdDFEd2dzcE0?oc=5",
-      "published_at": "2026-12-26T15:00:39-03:00",
+      "id": "c10_b37ce8",
+      "title": "Mastercard Platinum corta seguro viagem e ganha assistência pet, casa e tecnologia",
+      "source": "gamepad.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50VThhc2g1SzdFY0xLekFUVENMUUR4WHdQOGZITHZYQUV3WVVaYXNBZjA5dFo1UjNtd3YzSUhDVTBLaEVuNEE?oc=5",
+      "published_at": "2026-12-29T10:10:12-03:00",
       "pillar": "assistencias",
       "impact_level": "alto",
-      "summary": "Levantamento das frotas estaduais mostra que Acre, Amapá e Paraíba triplicaram a quantidade de veículos 100% elétricos em circulação no intervalo de 11 meses. Os dados evidenciam que a eletrificação automobilística no Brasil avança de forma proporcionalmente mais veloz fora das capitais tradicionais do Centro-Sul.",
+      "summary": "A bandeira Mastercard Platinum retirou a cobertura de seguro-viagem do pacote padrão e introduziu serviços de assistência residencial, pet e tecnologia. A mudança ilustra a repactuação de custos nos programas massificados de benefícios bancários.",
       "body_paragraphs": [
-        "Embora em números absolutos os três estados concentrem volumes menores em comparação a São Paulo e Rio de Janeiro, o crescimento percentual de mais de 200% em menos de um ano expõe transformações drásticas na dinâmica automotiva regional. O movimento revela que a capilaridade da mobilidade elétrica deixou de ser um fenômeno exclusivo dos polos metropolitanos do Sudeste e Sul.",
-        "A expansão acelerada nestes mercados periféricos acarreta, contudo, um descompasso estrutural evidente. A velocidade de vendas dos veículos elétricos novos e usados nesses estados superou em muito o ritmo de abertura de eletropostos rápidos e a qualificação técnica de oficinas e frotas de guincho homologadas para atender ocorrências de alta voltagem."
+        "A reestruturação dos benefícios do cartão Mastercard Platinum removeu o tradicional seguro-viagem para incluir assistências de conveniência imediata voltadas a reparos residenciais, suporte técnico e cuidados com animais de estimação. A reconfiguração atende a uma demanda por serviços de frequência recorrente, em detrimento de coberturas sazonais de baixa ativação pelo portador.",
+        "A alteração força operadoras de assistência 24h e seguradoras especializadas em linhas financeiras a adaptarem suas redes prestadoras, ampliando o credenciamento de técnicos de linha branca, eletricistas, suporte remoto e serviços veterinários para dar vazão à nova base de clientes transacionais."
       ],
       "key_facts": [
-        "Acre, Amapá e Paraíba registram triplicação da frota de veículos elétricos no acumulado de 11 meses.",
-        "Estados do Norte e Nordeste lideram o ritmo percentual de expansão da frota eletrificada no país."
+        "Exclusão do seguro-viagem da cesta básica de benefícios Platinum.",
+        "Inclusão mandatória de assistência pet, domiciliar e suporte tecnológico."
       ],
-      "sector_impact": "O crescimento exige das empresas de assistência 24 horas e frotas de reboque investimentos emergenciais em treinamentos de segurança para desenergização e socorro específico nessas praças, onde o custo e a escassez de prestadores homologados elevam a sinistralidade operacional."
+      "sector_impact": "A troca de produtos altera a equação atuarial dos prestadores de assistência massificada, migrando a sinistralidade de eventos indenizatórios esporádicos para ocorrências cotidianas de alto volume operacional."
     },
     {
-      "id": "c1_3eb8d6",
-      "title": "Yelum e HDI impactam mais de 4,7 mi de participantes em projetos incentivados",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/yelum-e-hdi-impactam-mais-de-47-mi-de-participantes-em-projetos-incentivados",
-      "published_at": "2026-12-28T10:56:56-03:00",
-      "pillar": "players",
-      "impact_level": "medio",
-      "summary": "O Grupo HDI, vice-líder do mercado segurador nacional, divulgou o balanço de seus investimentos incentivados em esporte e cultura ao longo de 2026 sob as marcas Yelum e HDI Seguros. A holding alcançou mais de 4,7 milhões de pessoas em oito iniciativas promovidas em dez municípios brasileiros.",
+      "id": "c4_becdc4",
+      "title": "Preços globais de seguros comerciais caem 5% no terceiro trimestre de 2026, marcando o nono trimestre consecutivo de queda",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/precos-globais-de-seguros-comerciais-caem-5-no-terceiro-trimestre-de-2026-marcando-o-nono-trimestre-consecutivo-de-queda",
+      "published_at": "2026-12-28T20:03:01-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Os preços globais dos seguros comerciais recuaram 5% no terceiro trimestre de 2026, estendendo o ciclo de queda pelo nono trimestre consecutivo. O levantamento da Marsh Risk reflete a pressão combinada da abundante capacidade de capital e da forte concorrência entre seguradoras.",
       "body_paragraphs": [
-        "A estratégia institucional da companhia associou a consolidação de seu novo posicionamento de marcas corporativas ao fortalecimento do relacionamento com stakeholders prioritários. As ações geraram ativações diretas para 1.889 convidados estratégicos, reunindo corretores, parceiros de negócio, clientes, funcionários e profissionais de imprensa.",
-        "No plano de comunicação integrada, a presença da seguradora gerou mais de 400 matérias jornalísticas na mídia, cerca de 38 milhões de impressões em canais de mídias sociais do grupo e aproximadamente 50 milhões de impactos em mídia externa geolocalizada e rádio. O balanço encerra o ciclo de reposicionamento das operações adquiridas pelo grupo com tração comercial relevante."
+        "Divulgado pela Marsh Risk, o Relatório Global do Mercado de Seguros (GIMI) indicou recuo médio de 5% nos preços comerciais no 3T26, após decréscimo de 6% apurado no segundo trimestre do ano. A dinâmica foi puxada prioritariamente pelo segmento patrimonial (Property), cujas taxas despencaram 10% no período.",
+        "Em contrapartida, as coberturas de responsabilidade civil (Casualty) apresentaram ligeira elevação de 1%, pressionadas por litígios judiciais e perdas severas nos Estados Unidos. O excesso de capital acumulado nas companhias e custos favoráveis nas renovações de resseguro sustentam a disputa comercial e impedem correções tarifárias mais firmes."
       ],
       "key_facts": [
-        "4,7 milhões de pessoas foram impactadas em 8 projetos culturais e esportivos realizados em 10 cidades.",
-        "1.889 convidados estratégicos participaram das ações diretas promovidas pelo Grupo HDI com corretores e parceiros.",
-        "Ações acumularam 400 inserções na imprensa, 38 milhões de impressões em redes sociais e 50 milhões de impactos em mídia exterior e rádio."
+        "Queda média global de 5% nos preços comerciais no 3T26.",
+        "Recuo de 10% nos preços de seguros patrimoniais.",
+        "Aumento pontual de 1% nas apólices de responsabilidade civil.",
+        "Nono trimestre consecutivo de contração tarifária no segmento corporativo."
       ],
-      "sector_impact": "Reflete a mobilização maciça de orçamento institucional para fidelização e engajamento da rede de corretores de seguros, essencial para garantir a rentabilidade e retenção da carteira após a integração operacional sob as marcas HDI e Yelum."
+      "sector_impact": "O afrouxamento contínuo nas taxas comerciais desafia o resultado técnico das seguradoras de grandes riscos e resseguradoras, ao mesmo tempo em que reduz custos de transferência de risco para frotistas e operadores logísticos."
     },
     {
-      "id": "c3_4c2ee7",
-      "title": "9 em cada 10 viajantes brasileiros dizem que férias são indispensáveis, aponta Allianz Travel",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/9-em-cada-10-viajantes-brasileiros-dizem-que-ferias-sao-indispensaveis-aponta-allianz-travel",
-      "published_at": "2026-12-28T10:54:09-03:00",
+      "id": "c6_f2873a",
+      "title": "32 milhões têm plano de saúde sem cobertura nacional: 6 pontos antes de viajar",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/32-milhoes-tem-plano-de-saude-sem-cobertura-nacional-6-pontos-antes-de-viajar",
+      "published_at": "2026-12-28T19:54:34-03:00",
       "pillar": "seguros",
       "impact_level": "medio",
-      "summary": "Estudo inédito no Brasil encomendado pela Allianz Partners apontou que 88% dos viajantes nacionais consideram tirar férias um hábito indispensável em 2026. Paradoxalmente, cerca de 41% dos brasileiros ouvidos ainda viajam sem proteção contratada ou permanecem indecisos sobre a contratação de seguro-viagem.",
+      "summary": "Cerca de 32,3 milhões de beneficiários de planos de saúde no Brasil contam exclusivamente com cobertura regional ou municipal, segundo levantamento da Click Planos. A restrição impõe limites severos de atendimento durante o período de viagens de férias.",
       "body_paragraphs": [
-        "A segunda edição do Global Travel Confidence Index (GTCI), desenvolvida pela Ipsos para a Allianz Partners (marca Allianz Travel, que opera no país como representante da Allianz Seguros), detalha o comportamento do consumidor na temporada de verão. Além dos 88% que afirmam a relevância das viagens anuais, 86% afirmaram que realmente necessitavam de uma pausa no exercício corrente.",
-        "Os índices brasileiros de preocupação com custos, estabilidade de saúde, condições climáticas e segurança estão entre os mais altos observados entre todos os países analisados na pesquisa. Ainda assim, 41% admitem que pretendem viajar desprotegidos ou hesitam em contratar a apólice, demonstrando a persistência de um gap cultural em produtos de proteção pessoal contra riscos externos e despesas hospitalares."
+        "O estudo aponta que 6 em cada 10 segurados da saúde suplementar estão vinculados a contratos sem extensão nacional. Deste contingente, 25,8 milhões pertencem a planos limitados a um município ou grupo restrito de cidades, correspondendo a 48,6% de todos os usuários no país.",
+        "Nos contratos individuais e familiares, a concentração geográfica atinge patamares ainda mais elevados, com 85,4% dos vínculos mantendo abrangência regional e 77,2% restritos à comarca de contratação, o que restringe deslocamentos emergenciais e impulsiona a contratação complementar de seguros-viagem e socorro 24h."
       ],
       "key_facts": [
-        "88% dos brasileiros ouvidos consideram tirar férias anualmente um elemento fundamental e 86% relataram necessidade urgente de descanso.",
-        "41% dos entrevistados admitiram que não pretendem contratar seguro-viagem ou continuam sem decisão tomada.",
-        "Consumidores do Brasil apresentaram os índices mais elevados de preocupação com custos, saúde, clima e segurança no estudo da Ipsos/Allianz."
+        "32,3 milhões de brasileiros possuem plano de saúde com cobertura exclusivamente regional.",
+        "25,8 milhões estão limitados a atendimento municipal ou microrregional.",
+        "85,4% dos planos individuais e familiares operam com delimitação regional."
       ],
-      "sector_impact": "O descompasso entre a alta consciência de risco e a subcontratação de seguro abre amplo espaço para canais de bancassurance, parcerias B2B com companhias aéreas e corretores ampliarem a conversão com apólices integradas de baixo atrito."
+      "sector_impact": "A alta concentração de planos regionais amplia a oportunidade de distribuição de apólices de seguro-viagem nacional com cobertura médica emergencial e serviços de telemedicina por seguradoras e insurtechs."
     },
     {
-      "id": "c5_27d80b",
-      "title": "Robô humanoide Unitree G1-D opera em linha de autopeças com IA embarcada",
-      "source": "Brasil Inovador",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzhjdmxSalBpR3BlOUJBOTA1NXJSaWtSN1J4Ui11T0RsS0xjMjB1MDUzR0ZoaWRGbm56V21nTFoxZDR6MkVkdUhMWTZIblFUZWthbVhYT1ZCMWNscVJodEZNV3ZWbGg2d0RjX2xSaWJBVUd4Y3FzMzR1ZWRuajFLelhqbkdSeWRzeG4xSWtYaVhFZ0wxdksxa1lTeDVxc0VzS0FIc2tn?oc=5",
-      "published_at": "2026-12-25T22:17:45-03:00",
-      "pillar": "aftermarket",
+      "id": "c7_cad84c",
+      "title": "FenaSaúde apresenta agenda para 2027 com foco em ampliação do acesso à saúde, integração com o SUS e combate a fraudes e desperdícios",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/fenasaude-apresenta-agenda-para-2027-com-foco-em-ampliacao-do-acesso-a-saude-integracao-com-o-sus-e-combate-a-fraudes-e-desperdicios",
+      "published_at": "2026-12-28T19:39:15-03:00",
+      "pillar": "seguros",
       "impact_level": "medio",
-      "summary": "O robô humanoide Unitree G1-D passou a operar em linhas fabris de autopeças integrado com modelos de inteligência artificial embarcada. A aplicação marca um novo estágio de maturidade no uso de robótica inteligente para movimentação e montagem de componentes na indústria automotiva.",
+      "summary": "A Federação Nacional de Saúde Suplementar estruturou a 'Agenda 2027–2030' para apresentação aos poderes Executivo e Legislativo. O plano concentra medidas de integração tecnológica com o SUS e mecanismos rígidos de combate a fraudes.",
       "body_paragraphs": [
-        "Equipado com processamento de IA em nível de hardware e sistemas de visão computacional avançados, o modelo robótico executa tarefas de manuseio, transporte e acoplamento de peças com alto grau de precisão. O dispositivo opera em ambientes industriais dinâmicos sem a necessidade de isolamento completo em células enclausuradas.",
-        "O avanço do uso de robôs com IA embarcada na manufatura de autopeças visa reduzir desvios de tolerância dimensional, diminuir índices de retrabalho e acelerar o ritmo de fornecimento de componentes técnicos para montadoras e mercado de reposição. A transição acompanha a demanda global por processos mais ágeis e menos dependentes de processos manuais repetitivos."
+        "Visando mitigar a espiral inflacionária nos custos assistenciais e assegurar a solvência das operadoras, a FenaSaúde elaborou um pacote de reformas institucionais para o ciclo 2027–2030. Entre as prioridades constam a implementação do Prontuário Eletrônico Unificado e a criação de uma agência reguladora central para avaliação de incorporação de novas tecnologias médicas.",
+        "O documento foca na eliminação de redundâncias de exames e tratamentos que sobrecarregam o Sistema Único de Saúde e a rede privada. As operadoras também demandam canais expeditos para responsabilização e investigação de padrões fraudulentos em reembolsos e solicitações de procedimentos."
       ],
       "key_facts": [
-        "Robô humanoide Unitree G1-D inicia operação regular com inteligência artificial embarcada na fabricação de peças automotivas.",
-        "Equipamento atua diretamente no manuseio e conferência técnica de peças com redução de gargalos de tolerância."
+        "Proposta de implementação do Prontuário Eletrônico Unificado em âmbito nacional.",
+        "Criação de órgão único dedicado à avaliação de tecnologias em saúde.",
+        "Plano formal entregue ao Congresso Nacional e aos órgãos reguladores para 2027-2030."
       ],
-      "sector_impact": "A incorporação de IA física em fábricas de autopeças sinaliza ganhos graduais de produtividade e padronização de peças, o que no médio prazo tende a mitigar quebras prematuras de componentes no aftermarket e otimizar a cadeia fabril."
+      "sector_impact": "Iniciativas de prontuário único e rastreabilidade transacional impactam diretamente as áreas de auditoria médica e regulação de sinistros, diminuindo a sinistralidade artificial provocada por fraudes em reembolsos."
     },
     {
-      "id": "c2_a37882",
-      "title": "GBOEX encerra o ano com lançamento de campanha para corretores de seguros",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/gboex-encerra-o-ano-com-lancamento-de-campanha-para-corretores-de-seguros",
-      "published_at": "2026-12-28T10:50:12-03:00",
+      "id": "c11_5b39b9",
+      "title": "Férias de verão: 9 em cada 10 viajantes brasileiros dizem que férias são indispensáveis, aponta Allianz Travel",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/ferias-de-verao-9-em-cada-10-viajantes-brasileiros-dizem-que-ferias-sao-indispensaveis-aponta-allianz-travel",
+      "published_at": "2026-12-28T19:07:17-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "Pesquisa inédita da Ipsos para a Allianz Partners revelou que 88% dos viajantes brasileiros consideram as férias anuais indispensáveis. O estudo destacou alta percepção sobre imprevistos sanitários, climáticos e financeiros.",
+      "body_paragraphs": [
+        "O Global Travel Confidence Index (GTCI) apontou que os consumidores brasileiros apresentam índices elevados de conscientização securitária, simultaneamente à decisão de manter viagens mesmo sob restrições orçamentárias. Cerca de 86% afirmaram necessitar de pausa na rotina durante a temporada.",
+        "O levantamento da seguradora de viagens Allianz Travel sublinha que o consumidor local figura entre os que mais demandam proteção contra cancelamento, assistência médica remota e coberturas para eventos climáticos severos, servindo de base para as campanhas de verão das companhias do setor."
+      ],
+      "key_facts": [
+        "88% dos respondentes afirmam que tirar férias anuais é indispensável.",
+        "86% dos brasileiros declararam necessidade premente de descanso no ano.",
+        "Brasil figura entre os países com maior índice de preocupação com custos, saúde e clima em deslocamentos."
+      ],
+      "sector_impact": "O perfil atento aos riscos fortalece a conversão de canais digitais de seguro-viagem, exigindo das seguradoras agilidade no atendimento de assistências médicas e indenizações por atrasos de voo."
+    },
+    {
+      "id": "c8_03cf5d",
+      "title": "Grupo Bradesco Seguros reforça tradição com patrocínio à 22ª edição do Jogo das Estrelas",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/grupo-bradesco-seguros-reforca-tradicao-com-patrocinio-a-22a-edicao-do-jogo-das-estrelas",
+      "published_at": "2026-12-28T19:30:56-03:00",
+      "pillar": "players",
+      "impact_level": "monitorar",
+      "summary": "O Grupo Bradesco Seguros renovou seu patrocínio institucional à 22ª edição do evento beneficente Jogo das Estrelas, sediado no Estádio do Pacaembu. O apoio reforça a política de visibilidade esportiva da companhia.",
+      "body_paragraphs": [
+        "O tradicional encontro beneficente reuniu ex-atletas e jogadores em atividade do futebol brasileiro na capital paulista após 14 anos fora da cidade. O patrocínio da Bradesco Seguros integra as estratégias de sustentação da marca e vinculação a ações sociais de final de ano.",
+        "A presença da seguradora em praças esportivas de grande porte mantém a fidelização da carteira institucional e sustenta a lembrança de marca junto aos corretores e consumidores no encerramento do exercício contábil."
+      ],
+      "key_facts": [
+        "22ª edição do Jogo das Estrelas realizada no Estádio do Pacaembu em São Paulo.",
+        "Evento solidário liderado pelo ex-jogador Zico reúne nomes históricos do futebol nacional."
+      ],
+      "sector_impact": "Investimentos contínuos em branding esportivo asseguram presença institucional e fortalecem o relacionamento com parceiros comerciais e corretores no encerramento de 2026."
+    },
+    {
+      "id": "c9_40adc6",
+      "title": "Eventos climáticos extremos reforçam a importância do planejamento e da proteção financeira das famílias",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/eventos-climaticos-extremos-reforcam-a-importancia-do-planejamento-e-da-protecao-financeira-das-familias",
+      "published_at": "2026-12-28T19:24:12-03:00",
       "pillar": "seguros",
       "impact_level": "monitorar",
-      "summary": "O GBOEX anunciou o início da campanha comercial Desafio 2027 direcionada para corretores de seguros parceiros e assessorias de mercado. O programa premia o volume de vendas de planos de pecúlio e coberturas securitárias acumuladas até o fim de 2027 com viagens internacionais.",
+      "summary": "A Brasilseg intensificou a conscientização sobre proteção orçamentária contra afastamentos e sinistros decorrentes de eventos climáticos severos. A executiva da empresa destacou o papel do seguro de vida no equilíbrio das despesas familiares.",
       "body_paragraphs": [
-        "Com vigência estruturada para cobrir todo o ano de 2027, a campanha é aberta a corretores devidamente cadastrados com produção ativa na carteira de planos de previdência, pecúlio e serviços correlatos. O sistema de pontuação converterá a comercialização de novos contratos em créditos classificatórios para a premiação principal.",
-        "Paralelamente, a instituição desenhou uma frente específica voltada para plataformas e assessorias de seguros, buscando ampliar o volume de prêmios emitidos por meio de canais atacadistas e escritórios parceiros. O destino da viagem internacional da nova etapa será anunciado oficialmente em fevereiro de 2027, durante a entrega de prêmios do ciclo recém-encerrado."
+        "Em análise divulgada no videocast institucional 'Papo Seguro', a superintendente executiva de Produtos Vida da Brasilseg, Tatiene Rokkaku, apontou o impacto desestabilizador de doenças graves e incapacidades temporárias sobre o orçamento das famílias no início do ano.",
+        "A seguradora do Grupo BB Seguros tem reposicionado suas coberturas de pessoas para abranger suporte financeiro imediato em situações de desastres naturais e interrupção forçada de renda, conectando os desafios de resiliência climática à solvência individual."
       ],
       "key_facts": [
-        "Campanha Desafio 2027 terá vigência contínua até 31 de dezembro de 2027.",
-        "Participação destinada a corretores com cadastro ativo e assessorias comerciais na carteira de pecúlio e seguros.",
-        "Vencedores finais receberão premiação em viagem internacional cujo destino será homologado em fevereiro de 2027."
+        "Iniciativa foca na conscientização financeira contra perda de renda temporária no pós-recesso.",
+        "Brasilseg enfatiza coberturas associadas a despesas emergenciais por acidentes e afastamentos."
       ],
-      "sector_impact": "Mostra a agressividade das instituições tradicionais de pecúlio e proteção familiar para reter a fidelidade da corretagem independente diante da proliferação de plataformas e insurtechs de vida."
+      "sector_impact": "A conscientização sobre invalidez e afastamento temporário impulsiona as vendas de DIT (Diária por Incapacidade Temporária) no canal bancassurance, ampliando a margem operacional das seguradoras de vida."
+    },
+    {
+      "id": "c1_b1a273",
+      "title": "Golpes digitais durante viagens: como proteger seus dados ao utilizar redes Wi-Fi públicas",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/golpes-digitais-durante-viagens-como-proteger-seus-dados-ao-utilizar-redes-wi-fi-publicas",
+      "published_at": "2026-12-28T19:19:57-03:00",
+      "pillar": "assistencias",
+      "impact_level": "monitorar",
+      "summary": "A Universal Assistance emitiu alerta sobre a vulnerabilidade de dados em redes Wi-Fi públicas durante a temporada de férias de verão. A empresa do Grupo Zurich orienta sobre prevenção de fraudes bancárias no exterior e aeroportos.",
+      "body_paragraphs": [
+        "A provedora de assistência a viajantes destacou que conexões não autenticadas em terminais aéreos, hotéis e restaurantes são alvos frequentes para a captura de credenciais financeiras e documentos digitais. O crescimento de transações virtuais durante viagens elevou o risco de clonagem e invasões cibernéticas.",
+        "Para conter as ocorrências durante o recesso de fim de ano, as companhias de assistência têm integrado módulos de suporte digital, orientação antifraude remota e monitoramento de dispositivos nos pacotes de proteção ao passageiro."
+      ],
+      "key_facts": [
+        "Universal Assistance vincula serviços de orientação cibernética ao portfólio de assistência ao viajante.",
+        "Grupo Zurich amplia ações de prevenção a fraudes em conexões públicas nos destinos turísticos."
+      ],
+      "sector_impact": "A inclusão de orientações e serviços de proteção cibernética no escopo de assistência 24h agrega valor consultivo ao portfólio e mitiga acionamentos decorrentes de fraudes patrimoniais no exterior."
+    },
+    {
+      "id": "c5_0a65e0",
+      "title": "GBOEX encerra o ano com lançamento de campanha para corretores de seguros",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/vida-previdencia-e-ap/gboex-encerra-o-ano-com-lancamento-de-campanha-para-corretores-de-seguros",
+      "published_at": "2026-12-28T19:09:53-03:00",
+      "pillar": "seguros",
+      "impact_level": "monitorar",
+      "summary": "A GBOEX anunciou o início da campanha 'Desafio 2027', focada em incentivos comerciais para corretores ativos e assessorias parceiras. A iniciativa visa impulsionar a distribuição de pecúlio e coberturas de pessoas.",
+      "body_paragraphs": [
+        "Com vigência estendida até 31 de dezembro de 2027, a campanha estruturada pela entidade de previdência aberta premiará corretores credenciados conforme a pontuação obtida na venda de apólices individuais e pecúlios. A premiação final contemplará uma viagem ao exterior.",
+        "A iniciativa busca assegurar a recorrência na produção de corretores independentes e fidelizar assessorias, em um momento de acirrada competição com grandes seguradoras pelo canal de distribuição de coberturas de vida e acidentes pessoais."
+      ],
+      "key_facts": [
+        "Campanha Desafio 2027 tem encerramento programado para 31 de dezembro de 2027.",
+        "Destino da premiação internacional de 2026 será anunciado formalmente em fevereiro.",
+        "Pontuação cumulativa aplicável à venda de pecúlio, seguros de pessoas e serviços agregados."
+      ],
+      "sector_impact": "A mobilização de campanhas plurianuais de vendas pelo canal de assessorias eleva a barreira de saída de corretores especializados no segmento de previdência e seguro de pessoas."
+    },
+    {
+      "id": "c2_7694d0",
+      "title": "Yelum e HDI impactam mais de 4,7 milhões de participantes em projetos incentivados ao longo de 2026",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/yelum-e-hdi-impactam-mais-de-47-milhoes-de-participantes-em-projetos-incentivados-ao-longo-de-2026",
+      "published_at": "2026-12-28T19:00:48-03:00",
+      "pillar": "players",
+      "impact_level": "monitorar",
+      "summary": "O Grupo HDI encerrou 2026 registrando o impacto de 4,7 milhões de pessoas por meio de oito projetos culturais e esportivos incentivados. A iniciativa envolveu as marcas Yelum e HDI Seguros em 10 cidades do país.",
+      "body_paragraphs": [
+        "Consolidado como o segundo maior grupo segurador do Brasil após a incorporação das operações da Yelum, a instituição detalhou o alcance de sua política de responsabilidade e relacionamento institucional. Ao longo do exercício, foram atendidos 1.889 convidados estratégicos, entre corretores, segurados e parceiros comerciais.",
+        "A estratégia de fortalecimento de marca gerou mais de 400 inserções na imprensa, alcançou 37,8 milhões de usuários em canais proprietários nas redes sociais e contabilizou perto de 50 milhões de impactos em mídia exterior e rádio."
+      ],
+      "key_facts": [
+        "4,7 milhões de participantes impactados por 8 projetos incentivados.",
+        "Ativações realizadas em 10 cidades com participação de 1.889 corretores e convidados.",
+        "Volume de 37,8 milhões de visualizações e interações nas plataformas digitais do grupo."
+      ],
+      "sector_impact": "As ações de investimento institucional sustentam o relacionamento com a rede de distribuição de corretores, elemento central para a retenção de carteiras de Auto e Ramos Elementares do Grupo HDI."
     }
   ],
   "top_week": [
+    {
+      "id": "c10_b37ce8",
+      "title": "Mastercard Platinum corta seguro viagem e ganha assistência pet, casa e tecnologia",
+      "source": "gamepad.com.br",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50VThhc2g1SzdFY0xLekFUVENMUUR4WHdQOGZITHZYQUV3WVVaYXNBZjA5dFo1UjNtd3YzSUhDVTBLaEVuNEE?oc=5",
+      "published_at": "2026-12-29T10:10:12-03:00",
+      "pillar": "assistencias",
+      "impact_level": "alto",
+      "summary": "A bandeira Mastercard Platinum retirou a cobertura de seguro-viagem do pacote padrão e introduziu serviços de assistência residencial, pet e tecnologia. A mudança ilustra a repactuação de custos nos programas massificados de benefícios bancários.",
+      "body_paragraphs": [
+        "A reestruturação dos benefícios do cartão Mastercard Platinum removeu o tradicional seguro-viagem para incluir assistências de conveniência imediata voltadas a reparos residenciais, suporte técnico e cuidados com animais de estimação. A reconfiguração atende a uma demanda por serviços de frequência recorrente, em detrimento de coberturas sazonais de baixa ativação pelo portador.",
+        "A alteração força operadoras de assistência 24h e seguradoras especializadas em linhas financeiras a adaptarem suas redes prestadoras, ampliando o credenciamento de técnicos de linha branca, eletricistas, suporte remoto e serviços veterinários para dar vazão à nova base de clientes transacionais."
+      ],
+      "key_facts": [
+        "Exclusão do seguro-viagem da cesta básica de benefícios Platinum.",
+        "Inclusão mandatória de assistência pet, domiciliar e suporte tecnológico."
+      ],
+      "highlight_reason": "Mudança estrutural no catálogo de benefícios do Mastercard Platinum ilustra transição de seguro viagem para assistências domiciliares, pet e suporte técnico."
+    },
+    {
+      "id": "c4_becdc4",
+      "title": "Preços globais de seguros comerciais caem 5% no terceiro trimestre de 2026, marcando o nono trimestre consecutivo de queda",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/precos-globais-de-seguros-comerciais-caem-5-no-terceiro-trimestre-de-2026-marcando-o-nono-trimestre-consecutivo-de-queda",
+      "published_at": "2026-12-28T20:03:01-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Os preços globais dos seguros comerciais recuaram 5% no terceiro trimestre de 2026, estendendo o ciclo de queda pelo nono trimestre consecutivo. O levantamento da Marsh Risk reflete a pressão combinada da abundante capacidade de capital e da forte concorrência entre seguradoras.",
+      "body_paragraphs": [
+        "Divulgado pela Marsh Risk, o Relatório Global do Mercado de Seguros (GIMI) indicou recuo médio de 5% nos preços comerciais no 3T26, após decréscimo de 6% apurado no segundo trimestre do ano. A dinâmica foi puxada prioritariamente pelo segmento patrimonial (Property), cujas taxas despencaram 10% no período.",
+        "Em contrapartida, as coberturas de responsabilidade civil (Casualty) apresentaram ligeira elevação de 1%, pressionadas por litígios judiciais e perdas severas nos Estados Unidos. O excesso de capital acumulado nas companhias e custos favoráveis nas renovações de resseguro sustentam a disputa comercial e impedem correções tarifárias mais firmes."
+      ],
+      "key_facts": [
+        "Queda média global de 5% nos preços comerciais no 3T26.",
+        "Recuo de 10% nos preços de seguros patrimoniais.",
+        "Aumento pontual de 1% nas apólices de responsabilidade civil.",
+        "Nono trimestre consecutivo de contração tarifária no segmento corporativo."
+      ],
+      "highlight_reason": "Relatório Global da Marsh Risk confirma 9 trimestres de deflação nos prêmios comerciais mundiais, dado de grande relevância para taxas corporativas e resseguro no Brasil."
+    },
     {
       "id": "c6_0ec2ae",
       "title": "Acre, Amapá e Paraíba triplicam a frota de carros elétricos em 11 meses; veja os 10 estados onde ela mais cresce",
@@ -295,44 +415,6 @@
         "Apoio institucional da CNseg na definição dos parâmetros de segurabilidade."
       ],
       "highlight_reason": "Inclusão formal de seguros na estruturação de concessões federais de infraestrutura altera estruturalmente o mercado de grandes riscos e garantias."
-    },
-    {
-      "id": "c1_7f2a77",
-      "title": "Tokio Marine lidera ranking de seguradoras de Auto em 2026",
-      "source": "Revista Apólice",
-      "url": "https://revistaapolice.com.br/2026/12/tokio-marine-lidera-ranking-de-seguradoras-de-auto-em-2026",
-      "published_at": "2026-12-22T10:27:07-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A Tokio Marine Seguradora conquistou a primeira colocação no ranking de melhores seguradoras de automóvel de 2026, elaborado pelo portal iDinheiro. A companhia obteve 90,2 pontos, destacando-se em solidez financeira, presença de mercado e eficiência nos sinistros.",
-      "body_paragraphs": [
-        "A Tokio Marine Seguradora conquistou a primeira posição no ranking das melhores seguradoras de automóvel de 2026, elaborado pelo iDinheiro. A companhia obteve 90,2 pontos em uma escala de 100, liderando a avaliação que considerou dez seguradoras finalistas.",
-        "O levantamento utilizou informações públicas, incluindo indicadores da Susep e índices de solução de reclamações, apontando pontuação máxima da seguradora em solidez financeira, transparência e processos de sinistro."
-      ],
-      "key_facts": [
-        "90,2 pontos obtidos pela Tokio Marine na avaliação.",
-        "12 seguradoras avaliadas inicialmente no levantamento."
-      ],
-      "highlight_reason": "Tokio Marine assume a liderança do ranking de seguradoras de automóveis de 2026 com nota de 90,2 pontos."
-    },
-    {
-      "id": "c4_b14101",
-      "title": "Lavagem de dinheiro: fique atento às operações de maior risco",
-      "source": "CQCS",
-      "url": "https://cqcs.com.br/noticia/lavagem-de-dinheiro-fique-atento-as-operacoes-de-maior-risco",
-      "published_at": "2026-12-22T08:10:27-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A Susep divulgou uma lista com 20 situações de maior risco voltadas à prevenção à lavagem de dinheiro e ao financiamento do terrorismo (PLD/FTP). As regras exigem cautela redobrada de seguradoras e corretores em operações atípicas.",
-      "body_paragraphs": [
-        "Corretores de seguros e seguradoras contam com um novo instrumento orientativo divulgado pela Susep, detalhando 20 situações de risco em PLD/FTP. A medida decorre da Resolução 99/26 e abrange operações incompatíveis com o perfil socioeconômico e propostas fora dos padrões de mercado.",
-        "A iniciativa visa blindar o setor segurador contra tentativas de utilização de apólices e pagamentos para ocultação de ativos ou fraudes complexas."
-      ],
-      "key_facts": [
-        "20 situações de risco reunidas na nova diretriz da Susep.",
-        "Resolução 99/26 atualiza as regras de PLD/FTP no mercado."
-      ],
-      "highlight_reason": "Susep estabelece novas diretrizes de PLD/FTP com 20 situações de maior risco para o setor de seguros."
     }
   ],
   "top_month": [
