@@ -1,27 +1,27 @@
 {
   "meta": {
     "brand": "Car News",
-    "edition_date": "2026-12-30",
-    "edition_number": 8,
-    "generated_at": "2026-12-30T18:29:09-03:00",
+    "edition_date": "2026-12-31",
+    "edition_number": 9,
+    "generated_at": "2026-12-31T14:49:49-03:00",
     "window_label": "Últimas 48 horas",
     "sources_checked": 18,
-    "sources_failed": 1
+    "sources_failed": 2
   },
   "daily_briefing": {
-    "headline": "Ajuste tarifário no mercado corporativo global e reformulação em assistências marcam o fechamento do ano",
+    "headline": "Alessandro Octaviani deixa o comando da Susep e Sompo conclui aquisição da Fator Seguradora",
     "summary_paragraphs": [
-      "O setor de seguros encerra o ano de 2026 sob dinâmicas de arrefecimento de preços nos grandes riscos e revisão de portfólios no varejo massificado. O Relatório Global do Mercado de Seguros (GIMI), divulgado pela Marsh Risk, confirmou que as taxas comerciais globais recuaram 5% no terceiro trimestre de 2026, atingindo a nona retração trimestral consecutiva, com quedas expressivas de 10% nas apólices patrimoniais sustentadas pela ampla capacidade de capital e rentabilidade das companhias.",
-      "Em paralelo, o desenho de benefícios e coberturas pessoais passa por reconfiguração estratégica. Enquanto a bandeira Mastercard Platinum reestrutura seu portfólio substituindo o tradicional seguro-viagem por assistências de uso frequente — como serviços para pets, residência e suporte tecnológico —, entidades como FenaSaúde e operadoras debatem a regionalização da cobertura de saúde e o enfrentamento de fraudes cibernéticas impulsionadas por inteligência artificial no comércio digital de fim de ano."
+      "O mercado segurador brasileiro encerra o ano de 2026 com mudanças relevantes na regulação e consolidação corporativa. Alessandro Serafin Octaviani Luis deixou o cargo de superintendente da Susep após mais de três anos e meio à frente da autarquia federal.",
+      "Paralelamente, a Sompo concluiu a aquisição da Fator Seguradora, alterando a posição do grupo japonês no ranking brasileiro de seguros corporativos e de agronegócio."
     ],
     "key_takeaways": [
-      "Preços de seguros comerciais globais registraram queda de 5% no 3T26, impulsionados pela baixa de 10% nos seguros patrimoniais, segundo levantamento da Marsh.",
-      "Bandeiras de meios de pagamento e seguradoras adaptam assistências ao cotidiano do cliente, priorizando serviços domésticos, suporte tecnológico e cuidados com animais em detrimento de apólices pontuais.",
-      "A FenaSaúde protocolou a 'Agenda 2027–2030' com diretrizes para implementação de Prontuário Eletrônico Unificado e aperto na contenção a fraudes na saúde suplementar."
+      "Alessandro Octaviani foi exonerado a pedido do cargo de superintendente da Susep, com efeitos a partir de 28 de dezembro de 2026.",
+      "A Sompo concluiu a compra da Fator Seguradora, reforçando sua atuação em seguros corporativos e no agronegócio.",
+      "Fraudes comprovadas no setor segurador somaram R$ 1,3 bilhão em 2025, impulsionando debates sobre cooperação intersetorial."
     ],
     "radar_alert": {
-      "label": "SUBVERSÃO OPERACIONAL EM ASSISTÊNCIAS",
-      "text": "A substituição de seguros de viagem por assistências pet, residenciais e tech em cartões premium sinaliza que emissores buscam prestadores com maior frequência de acionamento para justificar a retenção de clientes."
+      "label": "Regulação e Mercado",
+      "text": "A saída de Octaviani da Susep deixa pendentes discussões regulatórias importantes, como o Marco Legal dos Seguros e o Universal Life."
     }
   },
   "weekly_briefing": {
@@ -80,224 +80,177 @@
   },
   "top_day": [
     {
-      "id": "c10_b37ce8",
-      "title": "Mastercard Platinum corta seguro viagem e ganha assistência pet, casa e tecnologia",
-      "source": "gamepad.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50VThhc2g1SzdFY0xLekFUVENMUUR4WHdQOGZITHZYQUV3WVVaYXNBZjA5dFo1UjNtd3YzSUhDVTBLaEVuNEE?oc=5",
-      "published_at": "2026-12-29T10:10:12-03:00",
-      "pillar": "assistencias",
-      "impact_level": "alto",
-      "summary": "A bandeira Mastercard Platinum retirou a cobertura de seguro-viagem de seu catálogo de benefícios, substituindo-a por pacotes de assistência residencial, pet e suporte a tecnologia. A migração privilegia serviços de alta recorrência e consumo doméstico em detrimento de proteções sazonais de deslocamento.",
-      "body_paragraphs": [
-        "A reformulação dos pacotes de benefícios atrelados ao segmento Platinum da Mastercard remove a garantia tradicional de seguro-viagem e transfere o foco para a prestação contínua de serviços operacionais. A nova grade contempla assistências focadas no bem-estar de animais de estimação, reparos de emergência no domicílio e atendimento especializado para configuração e suporte de aparelhos tecnológicos.",
-        "A decisão reflete uma transformação no modelo de parceria entre emissores de cartões, operadoras de assistência e seguradoras massificadas. Serviços com acionamento periódico geram maior percepção de valor imediato aos portadores de cartões do que coberturas de sinistros pontuais no exterior, alterando o volume de chamados direcionados às redes terceirizadas de atendimento."
-      ],
-      "key_facts": [
-        "Exclusão definitiva do seguro-viagem na modalidade Mastercard Platinum.",
-        "Inclusão de frentes de assistência pet, residencial e tecnologia para os titulares.",
-        "Reorientação de verbas de benefícios bancários para redes de serviços emergenciais e cotidianos."
-      ],
-      "sector_impact": "Redireciona a demanda operacional das empresas de assistência para prestadores de serviços de conveniência urbana, encanamento, eletricistas e socorro veterinário, enquanto reduz a emissão de apólices de viagem nos cartões intermediários."
-    },
-    {
-      "id": "c4_becdc4",
-      "title": "Preços globais de seguros comerciais caem 5% no terceiro trimestre de 2026, marcando o nono trimestre consecutivo de queda",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/estudos-de-mercado/precos-globais-de-seguros-comerciais-caem-5-no-terceiro-trimestre-de-2026-marcando-o-nono-trimestre-consecutivo-de-queda",
-      "published_at": "2026-12-28T20:03:01-03:00",
+      "id": "c5_111ccd",
+      "title": "Sompo conclui compra da Fator Seguradora e assume vice-liderança em seguros corporativos e agro",
+      "source": "Sonho Seguro",
+      "url": "https://www.sonhoseguro.com.br/2026/12/sompo-conclui-compra-da-fator-seguradora-e-assume-vice-lideranca-em-seguros-corporativos-e-agro",
+      "published_at": "2026-12-31T12:31:42-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "Os preços globais de seguros comerciais apresentaram retração média de 5% no terceiro trimestre de 2026, acumulando nove trimestres consecutivos de desvalorização tarifária. O movimento foi puxado pela linha patrimonial e pela ampla capacidade de capital das seguradoras internacionais.",
+      "summary": "A Sompo concluiu a aquisição da Fator Seguradora no final de dezembro de 2026. Com a transação, o grupo japonês assume a vice-liderança em seguros corporativos e agronegócio.",
       "body_paragraphs": [
-        "Segundo o mais recente Relatório Global do Mercado de Seguros (GIMI), elaborado pela Marsh Risk, os prêmios de seguros corporativos globais caíram 5% no 3T26, dando continuidade à retração de 6% registrada no segundo trimestre. O recuo foi liderado pelo ramo patrimonial (property), cujos prêmios cederam 10% no período, sustentados por alta rentabilidade, excesso de capital acumulado e menores custos de contratação no resseguro.",
-        "Em contrapartida, o segmento de responsabilidade civil seguiu trajetória divergente, registrando alta de 1% nas taxas globais, impulsionado sobretudo pelos litígios e perdas judiciais persistentes no mercado dos Estados Unidos. A forte liquidez internacional intensifica a concorrência entre seguradoras nas principais carteiras, mantendo os programas corporativos sob ambiente francamente comprador no fechamento do ano."
+        "Anunciada originalmente em julho e dependente de aval regulatório, a operação foi finalizada e reconfigura o posicionamento de mercado da Sompo no Brasil. O movimento consolida a estratégia de expansão em linhas comerciais.",
+        "A integração das carteiras deve gerar sinergias operacionais e ampliar a oferta de produtos especializados para empresas e produtores rurais."
       ],
       "key_facts": [
-        "Queda média de 5% nos preços globais de seguros comerciais no terceiro trimestre de 2026.",
-        "Nono trimestre consecutivo de declínio tarifário verificado pelo índice GIMI da Marsh.",
-        "Prêmios patrimoniais recuaram 10%, enquanto responsabilidade civil subiu 1%."
+        "Negócio foi anunciado em 21 de julho de 2026 e concluído em 30 de dezembro."
       ],
-      "sector_impact": "Para grandes corretoras e subscritores corporativos, a manutenção de ciclos de baixa exige disciplina tarifária e diversificação de margens em linhas especializadas diante do capital excedente."
+      "sector_impact": "A consolidação altera o cenário competitivo no segmento corporativo e agro, exigindo ajustes estratégicos dos concorrentes."
     },
     {
-      "id": "c7_cad84c",
-      "title": "FenaSaúde apresenta agenda para 2027 com foco em ampliação do acesso à saúde, integração com o SUS e combate a fraudes e desperdícios",
+      "id": "c1_c71b39",
+      "title": "Seguradoras apostam na tecnologia para ampliar acesso em 20% até 2030",
       "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/fenasaude-apresenta-agenda-para-2027-com-foco-em-ampliacao-do-acesso-a-saude-integracao-com-o-sus-e-combate-a-fraudes-e-desperdicios",
-      "published_at": "2026-12-28T19:39:15-03:00",
+      "url": "https://www.revistacobertura.com.br/noticias/tecnologia-servicos/seguradoras-apostam-na-tecnologia-para-ampliar-acesso-em-20-ate-2030",
+      "published_at": "2026-12-31T10:01:29-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Federação Nacional de Saúde Suplementar (FenaSaúde) estruturou uma agenda de propostas para o ciclo 2027–2030 direcionada ao Congresso Nacional e órgãos federais. O foco reside na interoperabilidade com o SUS, prontuário unificado e repressão sistêmica a desperdícios e fraudes.",
+      "summary": "O mercado de seguros automotivos busca ampliar a base de clientes e alcançar 20% a mais da população até 2030. A estratégia envolve a digitalização e a expansão de produtos para públicos de menor renda.",
       "body_paragraphs": [
-        "Sob o título de 'Propostas FenaSaúde para o futuro da saúde suplementar brasileira (Agenda 2027–2030)', o documento propõe intervenções regulatórias voltadas à sustentabilidade atuarial do segmento. Entre os pilares apresentados estão a criação de um órgão unificado de avaliação tecnológica em saúde, a expansão de modalidades assistenciais flexíveis e a estruturação de um Prontuário Eletrônico Unificado.",
-        "A entidade também estabelece a contenção a ilícitos operacionais como prioridade, visando conter desvios de recursos que comprometem os balanços das operadoras e elevam os reajustes coletivos. O plano defende ainda mecanismos institucionais de cooperação técnica para desafogar filas do Sistema Único de Saúde (SUS) por meio de capacidades ociosas e integração tecnológica."
+        "O seguro automotivo no Brasil visa ampliar o acesso para faixas de menor poder aquisitivo nos próximos anos, conforme diretrizes da Confederação Nacional das Seguradoras (CNseg). A meta é atingir uma penetração que cubra uma fatia significativamente maior da frota nacional.",
+        "Segundo dados da CNseg referentes a dezembro de 2025, apenas 27,8% da frota de automóveis contava com cobertura securitária, demonstrando o potencial inexplorado para novos entrantes e modelos de negócios voltados à inclusão."
       ],
       "key_facts": [
-        "Agenda estratégica 2027–2030 apresentada a reguladores, Congresso e governo federal.",
-        "Proposta de implementação obrigatória de Prontuário Eletrônico Unificado.",
-        "Foco institucional na criação de agência única de tecnologia e repressão a fraudes financeiras na saúde."
+        "Meta de ampliar em 20% a parcela da população atendida por seguros até 2030.",
+        "Apenas 27,8% da frota de automóveis contava com seguro em dezembro de 2025."
       ],
-      "sector_impact": "Pode ditar a regulação sanitária e de reembolso nos próximos anos, forçando investimentos em cibersegurança e auditoria digital analítica nas operadoras de saúde."
+      "sector_impact": "O crescimento da frota segurada impacta diretamente a capilaridade da rede credenciada de oficinas e o volume de acionamento de assistências 24h e vidros."
     },
     {
-      "id": "c1_3d55d8",
+      "id": "c2_c32427",
+      "title": "FenSeg defende cooperação entre setores e autoridades contra fraudes sem fronteiras",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/fenseg-defende-cooperacao-entre-setores-e-autoridades-contra-fraudes-sem-fronteiras",
+      "published_at": "2026-12-31T09:40:08-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Federação Nacional de Seguros Gerais (FenSeg) destacou a importância da cooperação intersetorial no combate a fraudes. As fraudes comprovadas no setor alcançaram a marca de R$ 1,3 bilhão em 2025.",
+      "body_paragraphs": [
+        "Representantes da FenSeg participaram de discussões em Foz do Iguaçu (PR) para debater o avanço de quadrilhas digitais e crimes sem fronteiras. A entidade ressaltou que a troca de inteligência entre empresas e autoridades públicas é essencial para mitigar perdas.",
+        "O volume expressivo de fraudes mapeadas reforça a necessidade de ferramentas analíticas avançadas e validação cadastral rigorosa pelas seguradoras e prestadoras de serviços."
+      ],
+      "key_facts": [
+        "Fraudes comprovadas no setor de seguros somaram R$ 1,3 bilhão em 2025."
+      ],
+      "sector_impact": "O cerco às fraudes reduz a sinistralidade artificial e otimiza o fluxo de liquidação de sinistros para os segurados legítimos."
+    },
+    {
+      "id": "c4_b425eb",
+      "title": "Octaviani deixa o comando da Susep",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/octaviani-deixa-o-comando-da-susep",
+      "published_at": "2026-12-31T09:23:11-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Casa Civil oficializou a exoneração, a pedido, de Alessandro Serafin Octaviani Luis do cargo de superintendente da Susep. A saída ocorreu após mais de três anos e meio de gestão na autarquia.",
+      "body_paragraphs": [
+        "A Portaria nº 1.215, assinada pela ministra Miriam Belchior, oficializou a saída de Octaviani com efeitos a partir de 28 de dezembro de 2026. Durante seu mandato iniciado em março de 2023, o executivo conduziu debates sobre o Marco Legal dos Seguros e normas de autorregulação da corretagem.",
+        "Até o momento, o governo federal não anunciou o nome do substituto para o comando do órgão regulador do mercado de seguros brasileiro."
+      ],
+      "key_facts": [
+        "Gestão de Alessandro Octaviani à frente da Susep durou mais de três anos e meio."
+      ],
+      "sector_impact": "A transição na autarquia pode influenciar o cronograma de implementação de novas resoluções do CNSP e da Susep."
+    },
+    {
+      "id": "c8_769d64",
+      "title": "YIA lança agência de negócios e marketing especializada em corretores de planos de saúde e seguros",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/yia-lanca-agencia-de-negocios-e-marketing-especializada-em-corretores-de-planos-de-saude-e-seguros",
+      "published_at": "2026-12-31T09:55:21-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A plataforma YIA lançou a agência MetodologYIA para apoiar a profissionalização de corretoras de seguros e saúde. A nova marca oferece serviços de gestão, marketing e terceirização.",
+      "body_paragraphs": [
+        "A iniciativa foi apresentada durante o encerramento da Casa YIA 2026, em São Paulo. O objetivo é guiar corretores na transição de um modelo focado apenas em vendas para uma estrutura empresarial sólida.",
+        "O suporte abrange aspectos estratégicos e operacionais para impulsionar o crescimento dos parceiros de distribuição."
+      ],
+      "sector_impact": "A profissionalização da corretagem contribui para a expansão de canais de distribuição qualificados e maior eficiência na captação de clientes."
+    },
+    {
+      "id": "c6_3d55d8",
       "title": "Compras de fim de ano pela internet: como identificar golpes e proteger seu cartão",
       "source": "Revista Cobertura",
       "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/compras-de-fim-de-ano-pela-internet-como-identificar-golpes-e-proteger-seu-cartao",
       "published_at": "2026-12-30T12:28:45-03:00",
       "pillar": "dados-ia",
       "impact_level": "medio",
-      "summary": "Com metade dos consumidores realizando compras digitais de fim de ano, alertas sobre fraudes avançadas impulsionam a busca por seguro de cartão protegido. A proliferação de ataques utilizando inteligência artificial levou a dezenas de milhares de bloqueios preventivos no período natalino.",
+      "summary": "O aquecimento das compras online no fim de ano eleva os alertas de segurança digital e proteção de cartões. O uso de inteligência artificial por golpistas impulsiona a demanda por seguros específicos.",
       "body_paragraphs": [
-        "Dados divulgados pela CNDL revelam que 50% dos consumidores recorreram ao comércio eletrônico durante as compras de fim de ano, criando um ambiente crítico para ataques cibernéticos. Levantamento da Serasa Experian apontou que 86.228 tentativas de fraudes haviam sido bloqueadas até 24 de novembro, número impulsionado pelo uso de engenharia social automatizada por IA, conforme alerta técnico emitido pela Kev Seguros.",
-        "O cenário tem sido aproveitado pelas seguradoras para acelerar a venda de apólices de proteção financeira e seguro de cartão protegido. As operadoras buscam mitigar prejuízos gerados por transações induzidas e clonagens, implementando travas baseadas em inteligência analítica que barram fluxos anômalos antes da confirmação do débito."
+        "Com metade da população engajada em compras pela internet no período festivo, entidades e seguradoras intensificam orientações de prevenção a fraudes. Dados da Serasa Experian apontam dezenas de milhares de tentativas de fraude bloqueadas.",
+        "A adoção de tecnologias de IA por criminosos torna os ataques mais sofisticados, elevando a relevância de proteções financeiras e assistências contra roubo de identidade e cartões."
       ],
       "key_facts": [
-        "50% dos consumidores declararam realizar compras de fim de ano pela internet segundo a CNDL.",
-        "86.228 tentativas de fraudes bloqueadas pela Serasa Experian até o final de novembro.",
-        "Uso intensivo de inteligência artificial generativa em abordagens criminosas citado pela consultoria Kev Seguros e Reclame Aqui."
+        "50% das pessoas pretendiam realizar compras online no período, segundo a CNDL.",
+        "Serasa Experian registrou 86.228 tentativas de fraude bloqueadas até 24 de novembro."
       ],
-      "sector_impact": "Aumenta a sinistralidade nas coberturas de transações bancárias indevidas e impõe maior integração técnica entre os modelos de scoring antifraude dos birôs e as seguradoras massificadas."
+      "sector_impact": "Cresce a venda de seguros massificados focados em transações digitais, exigindo sistemas antifraude integrados."
     },
     {
-      "id": "c6_f2873a",
-      "title": "32 milhões têm plano de saúde sem cobertura nacional: 6 pontos antes de viajar",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/32-milhoes-tem-plano-de-saude-sem-cobertura-nacional-6-pontos-antes-de-viajar",
-      "published_at": "2026-12-28T19:54:34-03:00",
+      "id": "c3_afb62a",
+      "title": "Octaviani deixa a Susep com pacote regulatório e Universal Life pendente",
+      "source": "Sonho Seguro",
+      "url": "https://www.sonhoseguro.com.br/2026/12/octaviani-deixa-a-susep-com-pacote-regulatorio-e-universal-life-pendente",
+      "published_at": "2026-12-31T12:42:55-03:00",
       "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "Mapeamento setorial identificou que cerca de 32,3 milhões de brasileiros possuem planos de saúde de alcance estritamente regional, acendendo alertas para o deslocamento nas férias de verão. Nos contratos familiares e individuais, o índice de restrição territorial atinge 85,4%.",
+      "impact_level": "monitorar",
+      "summary": "A Susep concentrou a publicação de normas e estudos em dezembro, coincidindo com o final da gestão de Alessandro Octaviani. O pacote regulatório deixa tópicos em aberto para o próximo superintendente.",
       "body_paragraphs": [
-        "O levantamento da plataforma Click Planos demonstrou que 6 em cada 10 beneficiários de saúde suplementar no Brasil (32,3 milhões de pessoas) contratam produtos sem abrangência nacional. Deste contingente, 25,8 milhões estão vinculados a planos restritos a um único município ou agrupamento específico de cidades, representando 48,6% de todos os usuários do sistema privado.",
-        "A concentração regional é ainda mais acentuada nos contratos individuais e familiares, onde 85,4% dos vínculos são regionais e 77,2% cobrem unicamente a localidade de origem. O diagnóstico evidencia que urgências médicas fora da área de abrangência dependem estritamente de cobertura de seguro-viagem complementar ou atendimento pelo SUS, expondo o usuário a riscos de despesas médicas imprevisíveis."
+        "O encerramento do ano regulatório na Susep veio acompanhado de orientações aguardadas pelo mercado. A transição na liderança da autarquia coloca em evidência o andamento de pautas normativas complexas.",
+        "Especialistas acompanham de perto quais diretrizes serão priorizadas pela nova gestão a partir de 2027."
       ],
-      "key_facts": [
-        "32,3 milhões de beneficiários possuem planos de saúde de abrangência regional (60% do mercado).",
-        "25,8 milhões de pessoas contam com planos restritos a um município ou grupo de municípios (48,6%).",
-        "85,4% dos contratos individuais/familiares têm cobertura geográfica restrita."
-      ],
-      "sector_impact": "Expande o mercado endereçável para seguradoras especializadas em apólices de seguro-viagem nacional durante a alta temporada e pressiona operadoras a desenharem redes de urgência compartilhadas."
+      "sector_impact": "Mudanças na cúpula da Susep exigem monitoramento contínuo de compliance por parte das seguradoras e corretoras reguladas."
     },
     {
-      "id": "c9_40adc6",
-      "title": "Eventos climáticos extremos reforçam a importância do planejamento e da proteção financeira das famílias",
+      "id": "c7_1871fc",
+      "title": "Comunicação, presença e relacionamento: um ano de avanços para o mercado de seguros",
       "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/eventos-climaticos-extremos-reforcam-a-importancia-do-planejamento-e-da-protecao-financeira-das-familias",
-      "published_at": "2026-12-28T19:24:12-03:00",
+      "url": "https://www.revistacobertura.com.br/noticias/artigos/comunicacao-presenca-e-relacionamento-um-ano-de-avancos-para-o-mercado-de-seguros",
+      "published_at": "2026-12-31T10:07:10-03:00",
       "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "A Brasilseg intensificou a conscientização sobre segurança financeira familiar diante de despesas de início de ano e da recorrência de eventos climáticos extremos. A seguradora do grupo BB Seguros debateu o papel do seguro de vida como repositor de renda emergencial.",
+      "impact_level": "monitorar",
+      "summary": "O Sindicato das Seguradoras Norte e Nordeste (Sindsegnne) destacou o balanço de suas iniciativas de comunicação em 2026. A entidade expandiu sua presença digital e disseminação da cultura do seguro.",
       "body_paragraphs": [
-        "Em debate veiculado no videocast Papo Seguro, Tatiene Rokkaku, superintendente executiva de Produtos Vida da Brasilseg, destacou o risco financeiro imposto a lares dependentes de uma única renda principal caso ocorram afastamentos por acidentes ou doenças súbitas. A conjuntura de janeiro, sobrecarregada por tributos e matrículas, amplia a vulnerabilidade de famílias desprovidas de reservas imediatas.",
-        "O impacto de eventos meteorológicos severos sobre a infraestrutura e rotinas laborais foi apontado como fator catalisador para a revisão das coberturas de diárias por incapacidade e invalidez. A companhia ressalta a transição do seguro de vida de mero amparo por morte para um instrumento de liquidez e estabilização orçamentária em vida."
+        "O Sindsegnne investiu em canais de comunicação ao longo do ano para aproximar o setor da sociedade. A estratégia resultou em crescimento na audiência de plataformas digitais.",
+        "A iniciativa reflete um movimento mais amplo das entidades regionais para fortalecer a conscientização sobre a importância dos produtos securitários."
       ],
       "key_facts": [
-        "Iniciativa liderada pela superintendência de Produtos Vida da Brasilseg (BB Seguros).",
-        "Enfoque na cobertura de perda de renda temporária em períodos de pressão fiscal de início de ano.",
-        "Vulnerabilidades agravadas pela crescente frequência de catástrofes climáticas no território nacional."
+        "Sindsegnne alcançou a marca de 4 mil seguidores no Instagram."
       ],
-      "sector_impact": "Fomenta a penetração das linhas de Seguro de Vida individual com coberturas em vida (DIT) e acelera a renovação de apólices no canal bancassurrance."
+      "sector_impact": "O fortalecimento da comunicação regional favorece o engajamento de novos públicos e o fortalecimento da imagem institucional do mercado."
     },
     {
-      "id": "c3_b1a273",
-      "title": "Golpes digitais durante viagens: como proteger seus dados ao utilizar redes Wi-Fi públicas",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/golpes-digitais-durante-viagens-como-proteger-seus-dados-ao-utilizar-redes-wi-fi-publicas",
-      "published_at": "2026-12-28T19:19:57-03:00",
-      "pillar": "assistencias",
-      "impact_level": "medio",
-      "summary": "A Universal Assistance, pertencente ao Grupo Zurich, emitiu diretrizes e alertas técnicos sobre vulnerabilidades de dados em redes Wi-Fi abertas durante a temporada de viagens. A companhia ressalta a integração entre segurança cibernética e assistência ao viajante.",
-      "body_paragraphs": [
-        "Durante deslocamentos de lazer em aeroportos, hotéis e estabelecimentos gastronômicos, a conexão contínua a redes públicas sem autenticação robusta expõe turistas ao sequestro de dados e roubo de credenciais financeiras. A Universal Assistance alertou que o manuseio desprotegido de reservas, pagamentos e navegação expõe o consumidor a fraudes bancárias de alto impacto durante as férias.",
-        "A empresa do Grupo Zurich aponta que a prestação de assistência integral contemporânea transcende emergências médicas convencionais, exigindo a inclusão de suportes operacionais e canais de resposta a fraudes de identidade. A iniciativa visa diminuir litígios e solicitações de indenizações geradas por incidentes cibernéticos transfronteiriços."
-      ],
-      "key_facts": [
-        "Alerta focado na proliferação de conexões não criptografadas em aeroportos e redes hoteleiras.",
-        "Companhia integra o conglomerado global do Grupo Zurich na linha de assistências a viajantes.",
-        "Adoção de protocolos de cibersegurança como complemento à assistência pessoal de saúde no turismo."
-      ],
-      "sector_impact": "Incentiva fornecedores de assistência em viagens a embutirem coberturas e suportes remotos para incidentes digitais nos produtos de mobilidade turística."
-    },
-    {
-      "id": "c11_5b39b9",
-      "title": "Férias de verão: 9 em cada 10 viajantes brasileiros dizem que férias são indispensáveis, aponta Allianz Travel",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/ferias-de-verao-9-em-cada-10-viajantes-brasileiros-dizem-que-ferias-sao-indispensaveis-aponta-allianz-travel",
-      "published_at": "2026-12-28T19:07:17-03:00",
+      "id": "c10_4446a6",
+      "title": "Franquia do seguro auto: o que muda na nova proposta e no meio do contrato",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaURlQzNUbjVmVG5qSUxXMThNQ0lOdUxiVEtkUEtuRExuSy12emNNOERwS1VQaHRiUlVuX3g0NnE2S1VPckQ2c09BSmNSLVZwRUNKNkZsTXBIN3BDWGNfTGpoYWpxT2h1MGlraHMzcUJHSE5udEszLXo0R0pyemgzVnEza1pmUWtBLXNFSkFvRWpYSVJYcFNidnFTOTg5bWVUOUNQYzgxZmt1NEkxOVNGT3h3?oc=5",
+      "published_at": "2026-12-31T05:00:04-03:00",
       "pillar": "seguros",
-      "impact_level": "medio",
-      "summary": "Pesquisa inédita conduzida pela Ipsos para a Allianz Partners revelou que 88% dos viajantes brasileiros consideram as férias indispensáveis, apesar do aumento de preocupações com custos e imprevistos. O levantamento indica uma propensão recorde à contratação de seguros de proteção para deslocamento.",
+      "impact_level": "monitorar",
+      "summary": "A CNN Brasil abordou as mudanças nas regras de franquia de seguro automotivo e sua aplicação durante a vigência dos contratos.",
       "body_paragraphs": [
-        "O estudo Global Travel Confidence Index (GTCI), encomendado pela Allianz Partners e executado pela Ipsos, mostrou que 86% dos respondentes no Brasil afirmam necessitar de uma pausa neste encerramento de ano. O público nacional também se destacou globalmente entre os que apresentam maiores índices de preocupação relativa a emergências de saúde, flutuações de custos e eventos climáticos adversos durante os trajetos.",
-        "Esse índice elevado de percepção de risco estimula diretamente o canal de distribuição da Allianz Travel, operada em representação à Allianz Seguros no território nacional. A busca crescente por apólices de viagem reflete a consciência de cobertura diante de cancelamentos de voos e custos exorbitantes de assistência hospitalar em destinos internacionais e interestaduais."
+        "A matéria detalhou os impactos práticos das variações de franquia para os motoristas que contratam proteções veiculares. O tema é central na relação de consumo entre segurados e seguradoras.",
+        "A clareza nas condições contratuais evita conflitos na hora da regulação de sinistros."
       ],
-      "key_facts": [
-        "88% dos brasileiros consideram importante tirar férias anualmente segundo índice GTCI/Ipsos.",
-        "86% dos entrevistados expressaram necessidade explícita de pausa nas atividades neste ano.",
-        "Brasil registrou as taxas mais elevadas de preocupação com custos, saúde e clima entre os países monitorados."
-      ],
-      "sector_impact": "Sustenta o tíquete médio e impulsiona a conversão das apólices de seguro-viagem nos canais digitais das grandes seguradoras ao longo de todo o primeiro trimestre de 2027."
+      "sector_impact": "Exige transparência redobrada das companhias no momento da emissão da apólice e na comunicação com o segurado."
     },
     {
-      "id": "c2_39ac99",
+      "id": "c9_39ac99",
       "title": "ENS conquista selo de “Instituição Socialmente Responsável” pela oitava vez",
       "source": "Revista Cobertura",
       "url": "https://www.revistacobertura.com.br/noticias/instituicoes/ens-conquista-selo-de-instituicao-socialmente-responsavel-pela-oitava-vez",
       "published_at": "2026-12-30T12:34:17-03:00",
       "pillar": "seguros",
       "impact_level": "monitorar",
-      "summary": "A Escola de Negócios e Seguros (ENS) recebeu pela oitava vez consecutiva o selo de Instituição Socialmente Responsável, concedido pela Associação Brasileira de Mantenedoras de Ensino Superior. O reconhecimento destaca programas de capacitação técnica inclusiva para o setor securitário.",
+      "summary": "A Escola de Negócios e Seguros (ENS) recebeu o selo de Instituição Socialmente Responsável pela oitava vez consecutiva. A certificação reconhece projetos educacionais e de saúde.",
       "body_paragraphs": [
-        "A outorga do selo resultou da atuação da ENS na 22ª Campanha da Responsabilidade Social do Ensino Superior Particular, promovida pela ABMES. A instituição qualificou sua participação por meio de campanhas comunitárias de doação com o Hemorio e Instituto Nacional de Câncer (INCA), além de iniciativas educacionais proprietárias.",
-        "Entre os projetos destacados na área de formação profissional estão o 'Amigo do Seguro' e o programa de capacitação tecnológica 'Programadores: Futuro Seguro'. Tais programas atuam na formação de mão de obra técnica para abastecer a crescente demanda de desenvolvedores e analistas nas operadoras de seguros e corretoras do país."
+        "A premiação foi concedida pela ABMES com base na participação da ENS em campanhas de responsabilidade social. Entre as iniciativas destacadas estão parcerias com o Hemorio e o INCA.",
+        "A instituição também mantém programas de inclusão educacional voltados à formação profissional."
       ],
       "key_facts": [
-        "Oitava certificação consecutiva concedida pela ABMES à ENS.",
-        "Participação validada na 22ª Campanha da Responsabilidade Social do Ensino Superior Particular.",
-        "Destaque para os projetos 'Amigo do Seguro' e 'Programadores: Futuro Seguro'."
+        "Oitava vez consecutiva que a ENS recebe o selo da ABMES."
       ],
-      "sector_impact": "Garante continuidade na qualificação de profissionais técnicos para as áreas de TI e subscrição, minimizando o déficit de talentos no ecossistema segurador."
-    },
-    {
-      "id": "c8_03cf5d",
-      "title": "Grupo Bradesco Seguros reforça tradição com patrocínio à 22ª edição do Jogo das Estrelas",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/grupo-bradesco-seguros-reforca-tradicao-com-patrocinio-a-22a-edicao-do-jogo-das-estrelas",
-      "published_at": "2026-12-28T19:30:56-03:00",
-      "pillar": "players",
-      "impact_level": "monitorar",
-      "summary": "O Grupo Bradesco Seguros renovou seu patrocínio institucional à 22ª edição do Jogo das Estrelas, realizado no estádio do Pacaembu, em São Paulo. O evento beneficente reforça a presença da marca em ações culturais e esportivas no encerramento do exercício.",
-      "body_paragraphs": [
-        "Idealizado pelo ex-jogador Zico, o Jogo das Estrelas retornou à cidade de São Paulo após 14 anos de edições no Rio de Janeiro, estreando no remodelado estádio do Pacaembu no último domingo (27). A seguradora figurou como patrocinadora oficial do encontro solidário, associando sua logomarca a atletas históricos e personalidades do esporte.",
-        "A participação integra a estratégia continuada de fortalecimento institucional e notoriedade de marca mantida pela Bradesco Seguros no calendário de final de ano. O apoio a iniciativas beneficentes atua como vetor de relacionamento com clientes, corretores e o público geral, sustentando a visibilidade do grupo nos meios de comunicação de massa."
-      ],
-      "key_facts": [
-        "Patrocínio oficial à 22ª edição da partida beneficente organizada por Zico.",
-        "Retorno do evento esportivo à capital paulista após 14 anos, sendo sediado no Pacaembu.",
-        "Presença institucional do conglomerado no calendário de ações sociais e visibilidade esportiva."
-      ],
-      "sector_impact": "Fortalece a percepção institucional do maior grupo segurador do país em momento de renovação de apólices e contratações de fim de ano."
-    },
-    {
-      "id": "c5_0a65e0",
-      "title": "GBOEX encerra o ano com lançamento de campanha para corretores de seguros",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/vida-previdencia-e-ap/gboex-encerra-o-ano-com-lancamento-de-campanha-para-corretores-de-seguros",
-      "published_at": "2026-12-28T19:09:53-03:00",
-      "pillar": "seguros",
-      "impact_level": "monitorar",
-      "summary": "O GBOEX apresentou a campanha comercial Desafio 2027 voltada para corretores parceiros e assessorias de previdência e pecúlio. A iniciativa prevê prêmios mensais e premiação internacional com vigência estendida até o final de 2027.",
-      "body_paragraphs": [
-        "Especializada em previdência privada aberta e seguros de pessoas, a instituição lançou o 'Desafio 2027' com a finalidade de estimular o volume de produção de planos de pecúlio e serviços associados. Todos os corretores cadastrados com produção ativa acumularão pontos durante o período de vigência contratual.",
-        "Os vencedores gerais serão contemplados com viagens internacionais, cujo destino para a rodada seguinte será divulgado em fevereiro durante a entrega de troféus da campanha Desafio 2026. A ação contempla também estruturas comerciais de assessorias em âmbito nacional, visando blindar a carteira de segurados."
-      ],
-      "key_facts": [
-        "Campanha comercial 'Desafio 2027' do GBOEX com vigência até 31 de dezembro de 2027.",
-        "Pontuação cumulativa aplicada a planos de pecúlio, coberturas de pessoas e serviços.",
-        "Premiação de encerramento com destino internacional a ser anunciado em fevereiro de 2027."
-      ],
-      "sector_impact": "Intensifica a fidelização de corretores independentes no nicho de pecúlios e benefícios familiares, disputando espaço com os grandes conglomerados seguradores."
+      "sector_impact": "Reforça o compromisso educacional e institucional com o desenvolvimento de talentos para o mercado de seguros."
     }
   ],
   "top_week": [
