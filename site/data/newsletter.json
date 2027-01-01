@@ -1,43 +1,44 @@
 {
   "meta": {
     "brand": "Car News",
-    "edition_date": "2026-12-31",
-    "edition_number": 9,
-    "generated_at": "2026-12-31T14:49:49-03:00",
+    "edition_date": "2027-01-01",
+    "edition_number": 10,
+    "generated_at": "2027-01-01T15:04:54-03:00",
     "window_label": "Últimas 48 horas",
     "sources_checked": 18,
-    "sources_failed": 2
+    "sources_failed": 0
   },
   "daily_briefing": {
-    "headline": "Alessandro Octaviani deixa o comando da Susep e Sompo conclui aquisição da Fator Seguradora",
+    "headline": "Sompo conclui compra da Fator e Octaviani deixa a Susep na virada regulatória para 2027",
     "summary_paragraphs": [
-      "O mercado segurador brasileiro encerra o ano de 2026 com mudanças relevantes na regulação e consolidação corporativa. Alessandro Serafin Octaviani Luis deixou o cargo de superintendente da Susep após mais de três anos e meio à frente da autarquia federal.",
-      "Paralelamente, a Sompo concluiu a aquisição da Fator Seguradora, alterando a posição do grupo japonês no ranking brasileiro de seguros corporativos e de agronegócio."
+      "A abertura do calendário corporativo de 2027 é marcada por duas movimentações estruturais de grande relevância no mercado segurador brasileiro: a conclusão formal da aquisição da Fator Seguradora pela Sompo Seguros, unindo uma carteira conjunta de R$ 3,4 bilhões nos ramos corporativo e agronegócio, e a exoneração a pedido de Alessandro Octaviani do cargo de superintendente da Susep.",
+      "Em paralelo, diretrizes setoriais da CNseg e balanços de entidades representativas reforçam o plano de ampliar em 20% o contingente segurado no país até 2030, em um cenário em que 72,2% da frota nacional de automóveis permanece desprovida de apólices e as fraudes anuais comprovadas drenaram R$ 1,3 bilhão dos caixas das seguradoras."
     ],
     "key_takeaways": [
-      "Alessandro Octaviani foi exonerado a pedido do cargo de superintendente da Susep, com efeitos a partir de 28 de dezembro de 2026.",
-      "A Sompo concluiu a compra da Fator Seguradora, reforçando sua atuação em seguros corporativos e no agronegócio.",
-      "Fraudes comprovadas no setor segurador somaram R$ 1,3 bilhão em 2025, impulsionando debates sobre cooperação intersetorial."
+      "Sompo conclui integração da Fator Seguradora, atingindo 8,5% de participação conjunta em seguros corporativos e agro.",
+      "Casa Civil oficializa exoneração a pedido de Alessandro Octaviani da liderança da Susep após mais de três anos e meio de gestão.",
+      "Setor mapeia R$ 1,3 bilhão em fraudes comprovadas em 2025 e articula cooperação interestadual e digital contra quadrilhas organizadas.",
+      "CNseg projeta elevar faturamento do seguro para 10% do PIB até 2030 ancorada em processos digitais e produtos simplificados."
     ],
     "radar_alert": {
-      "label": "Regulação e Mercado",
-      "text": "A saída de Octaviani da Susep deixa pendentes discussões regulatórias importantes, como o Marco Legal dos Seguros e o Universal Life."
+      "label": "TRANSIÇÃO REGULATÓRIA",
+      "text": "A saída de Octaviani da Susep sem anúncio imediato de sucessor impõe compasso de espera sobre o cronograma de implementação do Marco Legal dos Seguros e a validação do Universal Life junto à Receita Federal."
     }
   },
   "weekly_briefing": {
-    "headline": "Semana consolida aperto regulatório em infraestrutura, vigilância em corretagem e pressão cambial sobre autopeças",
+    "headline": "Semana fecha 2026 com consolidação em grandes riscos, transição na Susep e agenda contra fraudes",
     "summary_paragraphs": [
-      "A penúltima semana de 2026 evidenciou uma convergência entre medidas regulatórias da Susep e diretrizes do governo federal. O mercado acompanhou a oficialização do seguro na modelagem de concessões de transporte, o fechamento dos relatórios de infraestrutura e o endurecimento das penalidades do CNSP para a intermediação sem registro prévio.",
-      "Paralelamente, a cadeia automotiva fechou o período operando sob alerta duplo: o recorde anual de emplacamentos contrastou com as restrições fiscais à importação de componentes para 2027 e com a necessidade de contingência operacional nas redes de assistência 24h durante o início da Operação Verão."
+      "A última semana de 2026 redesenhou o posicionamento competitivo nos ramos industriais e agropecuários com a autorização regulatória final para a aquisição da Fator Seguradora pela Sompo. A integração consolida R$ 3,4 bilhões em prêmios emitidos na carteira do grupo japonês, elevando as exigências de capital e capacidade de subscrição no segmento corporativo.",
+      "No ambiente institucional, a transição de liderança na Susep encerra um ciclo de três anos e meio pautado por novos marcos operacionais, enquanto a FenSeg intensifica o compartilhamento de inteligência contra fraudes que somaram R$ 1,3 bilhão no setor, desenhando as prioridades que moldarão as margens operacionais em 2027."
     ],
     "key_takeaways": [
-      "Parâmetros de segurabilidade tornam-se pré-requisito para leilões federais de infraestrutura.",
-      "Susep reforça capacidade técnica com 75 analistas além do edital e atualiza normas de auditoria e sustentabilidade.",
-      "Cadeia de reparação automotiva enfrentará encarecimento de peças importadas no próximo ciclo."
+      "Operação Sompo-Fator cria vice-liderança consolidada com 8,5% de market share corporativo e agropecuário.",
+      "Portaria da Casa Civil formaliza vacância no comando da Susep com matérias estratégicas pendentes.",
+      "Pressão contra sinistros ilícitos mobiliza seguradoras a investir em inteligência transfronteiriça contra fraudes cibernéticas."
     ],
     "radar_alert": {
-      "label": "CICLO 2027",
-      "text": "As decisões regulatórias e fiscais tomadas no encerramento de 2026 redefinem as premissas de precificação atuarial para grandes riscos e seguros de mobilidade urbana."
+      "label": "RADAR SEMANAL",
+      "text": "Com a virada de ano, o mercado segurador direciona o foco para a nomeação do novo comando da Susep e a adequação das seguradoras às resoluções recentes de registro e corretagem."
     }
   },
   "monthly_briefing": {
@@ -80,77 +81,85 @@
   },
   "top_day": [
     {
-      "id": "c5_111ccd",
-      "title": "Sompo conclui compra da Fator Seguradora e assume vice-liderança em seguros corporativos e agro",
-      "source": "Sonho Seguro",
-      "url": "https://www.sonhoseguro.com.br/2026/12/sompo-conclui-compra-da-fator-seguradora-e-assume-vice-lideranca-em-seguros-corporativos-e-agro",
-      "published_at": "2026-12-31T12:31:42-03:00",
+      "id": "c1_0df867",
+      "title": "Sompo conclui aquisição da Fator Seguradora",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2027/01/sompo-conclui-aquisicao-da-fator-seguradora",
+      "published_at": "2027-01-01T13:24:30-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Sompo concluiu a aquisição da Fator Seguradora no final de dezembro de 2026. Com a transação, o grupo japonês assume a vice-liderança em seguros corporativos e agronegócio.",
+      "summary": "A Sompo Seguros concluiu a compra da Fator Seguradora após aprovação dos órgãos reguladores. A operação eleva os prêmios emitidos conjuntos para R$ 3,4 bilhões nos segmentos de Seguros Corporativos e Agronegócio.",
       "body_paragraphs": [
-        "Anunciada originalmente em julho e dependente de aval regulatório, a operação foi finalizada e reconfigura o posicionamento de mercado da Sompo no Brasil. O movimento consolida a estratégia de expansão em linhas comerciais.",
-        "A integração das carteiras deve gerar sinergias operacionais e ampliar a oferta de produtos especializados para empresas e produtores rurais."
+        "A Sompo International Holdings Ltd. confirmou a conclusão da aquisição da Fator Seguradora por intermédio de sua subsidiária Sompo Seguros S/A. O negócio, formalizado originalmente em 21 de julho, recebeu o aval integral dos órgãos reguladores, permitindo à companhia expandir sua escala operacional em grandes riscos, soluções especializadas e agronegócio.",
+        "Com base nos dados apurados pela Superintendência de Seguros Privados (SUSEP) no acumulado de doze meses entre outubro de 2025 e setembro de 2026, a Sompo ocupava a quarta posição no ranking dos ramos corporativos e agro, com 6,4% de mercado e R$ 2,57 bilhões em prêmios. A integração dos R$ 835 milhões emitidos pela Fator projeta a receita conjunta para R$ 3,4 bilhões, elevando a fatia estimada de mercado para 8,5%."
       ],
       "key_facts": [
-        "Negócio foi anunciado em 21 de julho de 2026 e concluído em 30 de dezembro."
+        "Volume conjunto de prêmios emitidos atinge R$ 3,4 bilhões no período de referência da SUSEP.",
+        "Participação de mercado combinada estimada em 8,5% nos ramos corporativo e agronegócio.",
+        "Carteira da Fator Seguradora agregou R$ 835 milhões em prêmios à operação da Sompo.",
+        "Acordo inicial de aquisição havia sido assinado em 21 de julho."
       ],
-      "sector_impact": "A consolidação altera o cenário competitivo no segmento corporativo e agro, exigindo ajustes estratégicos dos concorrentes."
+      "sector_impact": "A incorporação altera a distribuição de market share no atacado segurador, elevando a capacidade de retenção de grandes riscos corporativos e acirrando a disputa por apólices de alta complexidade técnica."
     },
     {
-      "id": "c1_c71b39",
+      "id": "c2_c71b39",
       "title": "Seguradoras apostam na tecnologia para ampliar acesso em 20% até 2030",
       "source": "Revista Cobertura",
       "url": "https://www.revistacobertura.com.br/noticias/tecnologia-servicos/seguradoras-apostam-na-tecnologia-para-ampliar-acesso-em-20-ate-2030",
       "published_at": "2026-12-31T10:01:29-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "O mercado de seguros automotivos busca ampliar a base de clientes e alcançar 20% a mais da população até 2030. A estratégia envolve a digitalização e a expansão de produtos para públicos de menor renda.",
+      "summary": "O mercado segurador trabalha com meta de expandir o acesso em 20% e levar a arrecadação a 10% do PIB até 2030. No segmento de automóveis, 27,8% da frota nacional contava com cobertura securitária em dezembro de 2025.",
       "body_paragraphs": [
-        "O seguro automotivo no Brasil visa ampliar o acesso para faixas de menor poder aquisitivo nos próximos anos, conforme diretrizes da Confederação Nacional das Seguradoras (CNseg). A meta é atingir uma penetração que cubra uma fatia significativamente maior da frota nacional.",
-        "Segundo dados da CNseg referentes a dezembro de 2025, apenas 27,8% da frota de automóveis contava com cobertura securitária, demonstrando o potencial inexplorado para novos entrantes e modelos de negócios voltados à inclusão."
+        "Segundo diretrizes do Plano de Desenvolvimento do Mercado de Seguros da Confederação Nacional das Seguradoras (CNseg), o setor pretende ampliar em 20% a população coberta até 2030, atingindo faturamento equivalente a 10% do Produto Interno Bruto. A estratégia apoia-se em modalidades simplificadas, processos de contratação digitais e redução de atritos burocráticos.",
+        "O ramo de veículos destaca-se como campo central dessa expansão. Dados da CNseg apontam que apenas 27,8% da frota de automóveis brasileira estava segurada em dezembro de 2025. Operadores como a Loovi, por meio do CEO Quézide Cunha, destacam que a captura de novos segurados dependerá da viabilização de preços competitivos voltados às faixas de menor poder aquisitivo."
       ],
       "key_facts": [
-        "Meta de ampliar em 20% a parcela da população atendida por seguros até 2030.",
-        "Apenas 27,8% da frota de automóveis contava com seguro em dezembro de 2025."
+        "CNseg projeta elevar a fatia da população atendida por seguros em 20% até 2030.",
+        "Setor persegue meta de arrecadação correspondente a 10% do PIB brasileiro até o final da década.",
+        "Frota de automóveis com seguro no Brasil fechou dezembro de 2025 em 27,8%."
       ],
-      "sector_impact": "O crescimento da frota segurada impacta diretamente a capilaridade da rede credenciada de oficinas e o volume de acionamento de assistências 24h e vidros."
+      "sector_impact": "O déficit de cobertura veicular em mais de 72% dos veículos estimula a proliferação de apólices on-demand, coberturas reduzidas e modelos digitais com baixo custo de intermediação e regulação remota."
     },
     {
-      "id": "c2_c32427",
-      "title": "FenSeg defende cooperação entre setores e autoridades contra fraudes sem fronteiras",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/fenseg-defende-cooperacao-entre-setores-e-autoridades-contra-fraudes-sem-fronteiras",
-      "published_at": "2026-12-31T09:40:08-03:00",
-      "pillar": "seguros",
-      "impact_level": "alto",
-      "summary": "A Federação Nacional de Seguros Gerais (FenSeg) destacou a importância da cooperação intersetorial no combate a fraudes. As fraudes comprovadas no setor alcançaram a marca de R$ 1,3 bilhão em 2025.",
-      "body_paragraphs": [
-        "Representantes da FenSeg participaram de discussões em Foz do Iguaçu (PR) para debater o avanço de quadrilhas digitais e crimes sem fronteiras. A entidade ressaltou que a troca de inteligência entre empresas e autoridades públicas é essencial para mitigar perdas.",
-        "O volume expressivo de fraudes mapeadas reforça a necessidade de ferramentas analíticas avançadas e validação cadastral rigorosa pelas seguradoras e prestadoras de serviços."
-      ],
-      "key_facts": [
-        "Fraudes comprovadas no setor de seguros somaram R$ 1,3 bilhão em 2025."
-      ],
-      "sector_impact": "O cerco às fraudes reduz a sinistralidade artificial e otimiza o fluxo de liquidação de sinistros para os segurados legítimos."
-    },
-    {
-      "id": "c4_b425eb",
+      "id": "c5_b425eb",
       "title": "Octaviani deixa o comando da Susep",
       "source": "CQCS",
       "url": "https://cqcs.com.br/noticia/octaviani-deixa-o-comando-da-susep",
       "published_at": "2026-12-31T09:23:11-03:00",
       "pillar": "seguros",
       "impact_level": "alto",
-      "summary": "A Casa Civil oficializou a exoneração, a pedido, de Alessandro Serafin Octaviani Luis do cargo de superintendente da Susep. A saída ocorreu após mais de três anos e meio de gestão na autarquia.",
+      "summary": "Alessandro Octaviani foi exonerado a pedido do cargo de superintendente da Susep por ato da Casa Civil. A medida retroage a 28 de dezembro de 2026 e encerra uma liderança iniciada em março de 2023.",
       "body_paragraphs": [
-        "A Portaria nº 1.215, assinada pela ministra Miriam Belchior, oficializou a saída de Octaviani com efeitos a partir de 28 de dezembro de 2026. Durante seu mandato iniciado em março de 2023, o executivo conduziu debates sobre o Marco Legal dos Seguros e normas de autorregulação da corretagem.",
-        "Até o momento, o governo federal não anunciou o nome do substituto para o comando do órgão regulador do mercado de seguros brasileiro."
+        "A Casa Civil da Presidência da República publicou a Portaria nº 1.215, assinada pela ministra Miriam Belchior, oficializando a exoneração a pedido de Alessandro Serafin Octaviani Luis da chefia da Superintendência de Seguros Privados (Susep). Os efeitos do desligamento foram estabelecidos a partir de 28 de dezembro de 2026, sem indicação oficial de um sucessor até o momento.",
+        "Octaviani permaneceu à frente do Conselho Diretor da autarquia por mais de três anos e meio. Ao longo do mandato, sua gestão coordenou debates sobre a regulamentação do novo Marco Legal dos Seguros e normas recentes do setor, como as regras relativas às entidades autorreguladoras do mercado de corretagem e o cadastro de corretores sob a Resolução CNSP nº 493/2026."
       ],
       "key_facts": [
-        "Gestão de Alessandro Octaviani à frente da Susep durou mais de três anos e meio."
+        "Exoneração formalizada pela Portaria nº 1.215 da Casa Civil com vigência a partir de 28 de dezembro de 2026.",
+        "Superintendente assumiu a liderança da Susep em março de 2023.",
+        "Ciclo contemplou a estruturação do novo Marco Legal dos Seguros e a Resolução CNSP nº 493/2026."
       ],
-      "sector_impact": "A transição na autarquia pode influenciar o cronograma de implementação de novas resoluções do CNSP e da Susep."
+      "sector_impact": "A vacância no órgão regulador gera compasso de espera entre seguradoras, resseguradoras e entidades de corretagem quanto à continuidade do cronograma regulatório e resoluções do CNSP."
+    },
+    {
+      "id": "c4_afb62a",
+      "title": "Octaviani deixa a Susep com pacote regulatório e Universal Life pendente para aprovação da Receita",
+      "source": "Sonho Seguro",
+      "url": "https://www.sonhoseguro.com.br/2026/12/octaviani-deixa-a-susep-com-pacote-regulatorio-e-universal-life-pendente",
+      "published_at": "2026-12-31T12:42:55-03:00",
+      "pillar": "seguros",
+      "impact_level": "medio",
+      "summary": "A saída de Alessandro Octaviani da Susep coincidiu com um pacote de normas de encerramento de ano da autarquia. Contudo, a regulamentação do produto Universal Life segue pendente de aprovação pela Receita Federal.",
+      "body_paragraphs": [
+        "Em alinhamento ao padrão histórico do órgão regulador, a Superintendência de Seguros Privados concentrou nas últimas semanas de dezembro a publicação de diretrizes técnicas e estudos aguardados pelo mercado. A divulgação do pacote regulatório ocorreu paralelamente à publicação da exoneração de Alessandro Octaviani no Diário Oficial da União na quinta-feira, 31 de dezembro.",
+        "Apesar dos atos expedidos pela autarquia, a formatação definitiva do Universal Life permanece em aberto no cenário nacional. O produto, que visa oferecer flexibilidade contratual e proteção em seguros de pessoas, ainda depende de chancela e alinhamentos tributários com a Receita Federal para que possa ser plenamente comercializado pelas seguradoras."
+      ],
+      "key_facts": [
+        "Exoneração do superintendente circulou no Diário Oficial da União em 31 de dezembro.",
+        "Susep concentrou normas e orientações nas semanas finais do exercício de 2026.",
+        "Normatização do produto Universal Life segue sem conclusão perante a Receita Federal."
+      ],
+      "sector_impact": "O atraso na definição tributária e regulatória do Universal Life trava a oferta de planos flexíveis de acumulação pelas seguradoras de vida e previdência, limitando a diversificação de portfólio."
     },
     {
       "id": "c8_769d64",
@@ -158,48 +167,39 @@
       "source": "Revista Cobertura",
       "url": "https://www.revistacobertura.com.br/noticias/saude-e-odonto-noticias/yia-lanca-agencia-de-negocios-e-marketing-especializada-em-corretores-de-planos-de-saude-e-seguros",
       "published_at": "2026-12-31T09:55:21-03:00",
-      "pillar": "seguros",
+      "pillar": "players",
       "impact_level": "medio",
-      "summary": "A plataforma YIA lançou a agência MetodologYIA para apoiar a profissionalização de corretoras de seguros e saúde. A nova marca oferece serviços de gestão, marketing e terceirização.",
+      "summary": "A plataforma YIA lançou a agência MetodologYIA para prestar serviços de gestão, marketing e terceirização a corretores de saúde e seguros. O projeto foi divulgado durante o encerramento do encontro Casa YIA 2026.",
       "body_paragraphs": [
-        "A iniciativa foi apresentada durante o encerramento da Casa YIA 2026, em São Paulo. O objetivo é guiar corretores na transição de um modelo focado apenas em vendas para uma estrutura empresarial sólida.",
-        "O suporte abrange aspectos estratégicos e operacionais para impulsionar o crescimento dos parceiros de distribuição."
-      ],
-      "sector_impact": "A profissionalização da corretagem contribui para a expansão de canais de distribuição qualificados e maior eficiência na captação de clientes."
-    },
-    {
-      "id": "c6_3d55d8",
-      "title": "Compras de fim de ano pela internet: como identificar golpes e proteger seu cartão",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/seguros-gerais/compras-de-fim-de-ano-pela-internet-como-identificar-golpes-e-proteger-seu-cartao",
-      "published_at": "2026-12-30T12:28:45-03:00",
-      "pillar": "dados-ia",
-      "impact_level": "medio",
-      "summary": "O aquecimento das compras online no fim de ano eleva os alertas de segurança digital e proteção de cartões. O uso de inteligência artificial por golpistas impulsiona a demanda por seguros específicos.",
-      "body_paragraphs": [
-        "Com metade da população engajada em compras pela internet no período festivo, entidades e seguradoras intensificam orientações de prevenção a fraudes. Dados da Serasa Experian apontam dezenas de milhares de tentativas de fraude bloqueadas.",
-        "A adoção de tecnologias de IA por criminosos torna os ataques mais sofisticados, elevando a relevância de proteções financeiras e assistências contra roubo de identidade e cartões."
+        "Criada para apoiar a aceleração de intermediários, a YIA apresentou a MetodologYIA, agência focada na profissionalização e estruturação empresarial de corretoras de planos de saúde e seguros. A proposta busca oferecer suporte estratégico e operacional para migrar as operações da dependência estrita de vendas diretas para uma rotina corporativa escalável.",
+        "O lançamento ocorreu no dia 22 de dezembro durante a Casa YIA 2026, realizada na sede do TSA Advogados, em São Paulo. O modelo prevê a terceirização de rotinas administrativas e pacotes comerciais para que as corretoras parceiras ampliem sua capacidade de atendimento e retenção de carteira sem inflacionar seus custos fixos."
       ],
       "key_facts": [
-        "50% das pessoas pretendiam realizar compras online no período, segundo a CNDL.",
-        "Serasa Experian registrou 86.228 tentativas de fraude bloqueadas até 24 de novembro."
+        "Lançamento da MetodologYIA ocorreu no dia 22 de dezembro no encerramento da Casa YIA 2026.",
+        "Iniciativa oferece marketing, gestão e BPO voltados a corretores de seguros e planos de saúde.",
+        "Apresentação foi sediada nas instalações do TSA Advogados, no Jardim América, em São Paulo."
       ],
-      "sector_impact": "Cresce a venda de seguros massificados focados em transações digitais, exigindo sistemas antifraude integrados."
+      "sector_impact": "A profissionalização operacional e a governança nas corretoras de médio porte aprimoram a conversão comercial e reduzem atritos de pós-venda na interface entre clientes e companhias seguradoras."
     },
     {
-      "id": "c3_afb62a",
-      "title": "Octaviani deixa a Susep com pacote regulatório e Universal Life pendente",
-      "source": "Sonho Seguro",
-      "url": "https://www.sonhoseguro.com.br/2026/12/octaviani-deixa-a-susep-com-pacote-regulatorio-e-universal-life-pendente",
-      "published_at": "2026-12-31T12:42:55-03:00",
+      "id": "c3_c32427",
+      "title": "FenSeg defende cooperação entre setores e autoridades contra fraudes sem fronteiras",
+      "source": "Revista Cobertura",
+      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/fenseg-defende-cooperacao-entre-setores-e-autoridades-contra-fraudes-sem-fronteiras",
+      "published_at": "2026-12-31T09:40:08-03:00",
       "pillar": "seguros",
-      "impact_level": "monitorar",
-      "summary": "A Susep concentrou a publicação de normas e estudos em dezembro, coincidindo com o final da gestão de Alessandro Octaviani. O pacote regulatório deixa tópicos em aberto para o próximo superintendente.",
+      "impact_level": "medio",
+      "summary": "As fraudes comprovadas contra o setor segurador somaram R$ 1,3 bilhão em 2025, impulsionando a defesa de cooperação internacional. A FenSeg defendeu a integração de dados durante workshop em Foz do Iguaçu.",
       "body_paragraphs": [
-        "O encerramento do ano regulatório na Susep veio acompanhado de orientações aguardadas pelo mercado. A transição na liderança da autarquia coloca em evidência o andamento de pautas normativas complexas.",
-        "Especialistas acompanham de perto quais diretrizes serão priorizadas pela nova gestão a partir de 2027."
+        "Durante o painel 'Fraudes Além das Fronteiras', integrante do Workshop de Investigações Digitais realizado em Foz do Iguaçu nos dias 2 e 3 de dezembro, a Federação Nacional de Seguros Gerais (FenSeg) sustentou que o combate a quadrilhas digitais exige compartilhamento contínuo de inteligência entre companhias e forças de segurança.",
+        "O encontro contou com a presença de Fábio Korb, presidente da Comissão de Prevenção e Combate à Fraude da FenSeg e da CNseg, ao lado dos integrantes Júlio Mendes e Welthon Guilherme da Silva. Os representantes alertaram para a atuação transfronteiriça de esquemas cibernéticos que atingem os resultados do segmento segurador, justificando investimentos conjuntos em tecnologia de rastreio."
       ],
-      "sector_impact": "Mudanças na cúpula da Susep exigem monitoramento contínuo de compliance por parte das seguradoras e corretoras reguladas."
+      "key_facts": [
+        "Fraudes comprovadas contra seguradoras brasileiras atingiram R$ 1,3 bilhão em 2025.",
+        "Painel setorial foi conduzido durante o Workshop de Investigações Digitais em Foz do Iguaçu (PR).",
+        "Comissão de Prevenção e Combate à Fraude é liderada conjuntamente pela FenSeg e CNseg sob comando de Fábio Korb."
+      ],
+      "sector_impact": "A proliferação de fraudes eletrônicas onera diretamente os índices de sinistralidade em seguros de automóveis e patrimoniais, acelerando a demanda por soluções analíticas e perícia digital compartilhada."
     },
     {
       "id": "c7_1871fc",
@@ -209,51 +209,61 @@
       "published_at": "2026-12-31T10:07:10-03:00",
       "pillar": "seguros",
       "impact_level": "monitorar",
-      "summary": "O Sindicato das Seguradoras Norte e Nordeste (Sindsegnne) destacou o balanço de suas iniciativas de comunicação em 2026. A entidade expandiu sua presença digital e disseminação da cultura do seguro.",
+      "summary": "O Sindsegnne encerrou o balanço do ano de 2026 destacando iniciativas de comunicação e presença digital para difundir a cultura de proteção. A entidade alcançou 4 mil seguidores no Instagram.",
       "body_paragraphs": [
-        "O Sindsegnne investiu em canais de comunicação ao longo do ano para aproximar o setor da sociedade. A estratégia resultou em crescimento na audiência de plataformas digitais.",
-        "A iniciativa reflete um movimento mais amplo das entidades regionais para fortalecer a conscientização sobre a importância dos produtos securitários."
+        "Em balanço anual divulgado pelo Sindicato das Seguradoras Norte e Nordeste (Sindsegnne), o diretor de Comunicação Leandro Vasco ressaltou as iniciativas voltadas a estreitar relacionamentos com a sociedade e expandir a consciência sobre coberturas de seguros nas regiões abrangidas pela entidade.",
+        "Um dos marcos reportados pela organização foi o crescimento nas redes sociais, com a página no Instagram superando a marca de 4 mil seguidores, o que consolida o maior perfil entre os sindicatos estaduais e regionais de seguradoras no território nacional."
       ],
       "key_facts": [
-        "Sindsegnne alcançou a marca de 4 mil seguidores no Instagram."
+        "Sindsegnne reportou base de 4 mil seguidores em seu perfil institucional no Instagram.",
+        "Entidade atingiu o maior canal digital entre os sindicatos regionais de seguradoras do país.",
+        "Balanço institucional de 2026 foi conduzido pelo diretor Leandro Vasco."
       ],
-      "sector_impact": "O fortalecimento da comunicação regional favorece o engajamento de novos públicos e o fortalecimento da imagem institucional do mercado."
-    },
-    {
-      "id": "c10_4446a6",
-      "title": "Franquia do seguro auto: o que muda na nova proposta e no meio do contrato",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaURlQzNUbjVmVG5qSUxXMThNQ0lOdUxiVEtkUEtuRExuSy12emNNOERwS1VQaHRiUlVuX3g0NnE2S1VPckQ2c09BSmNSLVZwRUNKNkZsTXBIN3BDWGNfTGpoYWpxT2h1MGlraHMzcUJHSE5udEszLXo0R0pyemgzVnEza1pmUWtBLXNFSkFvRWpYSVJYcFNidnFTOTg5bWVUOUNQYzgxZmt1NEkxOVNGT3h3?oc=5",
-      "published_at": "2026-12-31T05:00:04-03:00",
-      "pillar": "seguros",
-      "impact_level": "monitorar",
-      "summary": "A CNN Brasil abordou as mudanças nas regras de franquia de seguro automotivo e sua aplicação durante a vigência dos contratos.",
-      "body_paragraphs": [
-        "A matéria detalhou os impactos práticos das variações de franquia para os motoristas que contratam proteções veiculares. O tema é central na relação de consumo entre segurados e seguradoras.",
-        "A clareza nas condições contratuais evita conflitos na hora da regulação de sinistros."
-      ],
-      "sector_impact": "Exige transparência redobrada das companhias no momento da emissão da apólice e na comunicação com o segurado."
-    },
-    {
-      "id": "c9_39ac99",
-      "title": "ENS conquista selo de “Instituição Socialmente Responsável” pela oitava vez",
-      "source": "Revista Cobertura",
-      "url": "https://www.revistacobertura.com.br/noticias/instituicoes/ens-conquista-selo-de-instituicao-socialmente-responsavel-pela-oitava-vez",
-      "published_at": "2026-12-30T12:34:17-03:00",
-      "pillar": "seguros",
-      "impact_level": "monitorar",
-      "summary": "A Escola de Negócios e Seguros (ENS) recebeu o selo de Instituição Socialmente Responsável pela oitava vez consecutiva. A certificação reconhece projetos educacionais e de saúde.",
-      "body_paragraphs": [
-        "A premiação foi concedida pela ABMES com base na participação da ENS em campanhas de responsabilidade social. Entre as iniciativas destacadas estão parcerias com o Hemorio e o INCA.",
-        "A instituição também mantém programas de inclusão educacional voltados à formação profissional."
-      ],
-      "key_facts": [
-        "Oitava vez consecutiva que a ENS recebe o selo da ABMES."
-      ],
-      "sector_impact": "Reforça o compromisso educacional e institucional com o desenvolvimento de talentos para o mercado de seguros."
+      "sector_impact": "A disseminação da cultura do seguro em praças fora do eixo Centro-Sul é elemento prévio para viabilizar expansão de canais de atendimento, oficinas credenciadas e redes assistenciais nas regiões Norte e Nordeste."
     }
   ],
   "top_week": [
+    {
+      "id": "c1_0df867",
+      "title": "Sompo conclui aquisição da Fator Seguradora",
+      "source": "Revista Apólice",
+      "url": "https://revistaapolice.com.br/2027/01/sompo-conclui-aquisicao-da-fator-seguradora",
+      "published_at": "2027-01-01T13:24:30-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "A Sompo Seguros concluiu a compra da Fator Seguradora após aprovação dos órgãos reguladores. A operação eleva os prêmios emitidos conjuntos para R$ 3,4 bilhões nos segmentos de Seguros Corporativos e Agronegócio.",
+      "body_paragraphs": [
+        "A Sompo International Holdings Ltd. confirmou a conclusão da aquisição da Fator Seguradora por intermédio de sua subsidiária Sompo Seguros S/A. O negócio, formalizado originalmente em 21 de julho, recebeu o aval integral dos órgãos reguladores, permitindo à companhia expandir sua escala operacional em grandes riscos, soluções especializadas e agronegócio.",
+        "Com base nos dados apurados pela Superintendência de Seguros Privados (SUSEP) no acumulado de doze meses entre outubro de 2025 e setembro de 2026, a Sompo ocupava a quarta posição no ranking dos ramos corporativos e agro, com 6,4% de mercado e R$ 2,57 bilhões em prêmios. A integração dos R$ 835 milhões emitidos pela Fator projeta a receita conjunta para R$ 3,4 bilhões, elevando a fatia estimada de mercado para 8,5%."
+      ],
+      "key_facts": [
+        "Volume conjunto de prêmios emitidos atinge R$ 3,4 bilhões no período de referência da SUSEP.",
+        "Participação de mercado combinada estimada em 8,5% nos ramos corporativo e agronegócio.",
+        "Carteira da Fator Seguradora agregou R$ 835 milhões em prêmios à operação da Sompo.",
+        "Acordo inicial de aquisição havia sido assinado em 21 de julho."
+      ],
+      "highlight_reason": "Conclusão da aquisição da Fator Seguradora pela Sompo consolida carteira conjunta de R$ 3,4 bilhões e 8,5% de market share corporativo e agro."
+    },
+    {
+      "id": "c5_b425eb",
+      "title": "Octaviani deixa o comando da Susep",
+      "source": "CQCS",
+      "url": "https://cqcs.com.br/noticia/octaviani-deixa-o-comando-da-susep",
+      "published_at": "2026-12-31T09:23:11-03:00",
+      "pillar": "seguros",
+      "impact_level": "alto",
+      "summary": "Alessandro Octaviani foi exonerado a pedido do cargo de superintendente da Susep por ato da Casa Civil. A medida retroage a 28 de dezembro de 2026 e encerra uma liderança iniciada em março de 2023.",
+      "body_paragraphs": [
+        "A Casa Civil da Presidência da República publicou a Portaria nº 1.215, assinada pela ministra Miriam Belchior, oficializando a exoneração a pedido de Alessandro Serafin Octaviani Luis da chefia da Superintendência de Seguros Privados (Susep). Os efeitos do desligamento foram estabelecidos a partir de 28 de dezembro de 2026, sem indicação oficial de um sucessor até o momento.",
+        "Octaviani permaneceu à frente do Conselho Diretor da autarquia por mais de três anos e meio. Ao longo do mandato, sua gestão coordenou debates sobre a regulamentação do novo Marco Legal dos Seguros e normas recentes do setor, como as regras relativas às entidades autorreguladoras do mercado de corretagem e o cadastro de corretores sob a Resolução CNSP nº 493/2026."
+      ],
+      "key_facts": [
+        "Exoneração formalizada pela Portaria nº 1.215 da Casa Civil com vigência a partir de 28 de dezembro de 2026.",
+        "Superintendente assumiu a liderança da Susep em março de 2023.",
+        "Ciclo contemplou a estruturação do novo Marco Legal dos Seguros e a Resolução CNSP nº 493/2026."
+      ],
+      "highlight_reason": "Exoneração a pedido de Alessandro Octaviani encerra gestão de mais de três anos e meio na Susep, abrindo transição regulatória."
+    },
     {
       "id": "c10_b37ce8",
       "title": "Mastercard Platinum corta seguro viagem e ganha assistência pet, casa e tecnologia",
@@ -332,26 +342,6 @@
         "Estados do Norte e Nordeste lideram o ritmo percentual de expansão da frota eletrificada no país."
       ],
       "highlight_reason": "Fornece dados concretos sobre a rápida descentralização da frota elétrica para estados periféricos (Acre, Amapá e Paraíba), expondo gargalos estruturais de assistência 24h fora dos grandes centros."
-    },
-    {
-      "id": "c7_b62502",
-      "title": "Governo endurece regras para importar autopeças com imposto zero a partir de 2027",
-      "source": "Guru dos Carros",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTB4Yjl5cDZlVjU1YVd2VnNGWjg4NmtuQl9ERFctcDJVYnNMNjc3ZDlQMm5GeTQ2U3BERFgxN2JrMkFTLVdSMldYZEFJV01GbmZUWkoxQU8zcFVIaVA2SUhXN1pjbFhMejBOaEdNRGFBRWFNZjZjSEExS0pIZDJqbldNVW1fMThEa0tEWkYyV3BBUC1ZanlPTG84WU51ZmdBMm4xNFZrOFlqRkwxZC13R0l4ZXZodnZ3MXU1SWVFWQ?oc=5",
-      "published_at": "2026-12-25T07:00:00-03:00",
-      "pillar": "aftermarket",
-      "impact_level": "alto",
-      "summary": "O governo federal estabeleceu critérios mais rigorosos para a importação de autopeças com isenção tarifária a partir de 2027. O endurecimento busca restringir o benefício fiscal e estimular o fornecimento doméstico.",
-      "body_paragraphs": [
-        "O governo federal determinou que as regras para importação de autopeças ao amparo do regime de imposto zero passem por critérios mais restritivos a partir do início de 2027. A determinação altera as exigências para enquadramento de peças automotivas sem produção nacional equivalente, reduzindo a flexibilidade tarifária até então utilizada por montadoras e importadores.",
-        "A alteração ocorre no momento em que a cadeia nacional de reposição automotiva e frotistas enfrentam mudanças na matriz de componentes veiculares. A restrição tende a afetar principalmente itens mecânicos e componentes eletroeletrônicos importados para suprir as linhas de manutenção e montagem."
-      ],
-      "key_facts": [
-        "Entrada em vigor das regras mais rígidas confirmada para 2027.",
-        "Fim de facilidades na importação de autopeças sob alíquota zero.",
-        "Foco no controle de itens sem similaridade fabril nacional declarada."
-      ],
-      "highlight_reason": "Fim da isenção facilitada de autopeças importadas para 2027 impacta severamente a sinistralidade do seguro Auto e cadeias de reparação."
     }
   ],
   "top_month": [
@@ -659,17 +649,6 @@
         "Oficinas especializadas ainda não acompanham o ritmo da frota"
       ],
       "highlight_reason": "Alta de 125% nas vendas de eletrificados no semestre e defasagem das oficinas desenham o maior gargalo técnico do pós-venda no mês."
-    },
-    {
-      "id": "c15_c25cc0",
-      "title": "TOKIO MARINE desenvolve agente de IA para análise de sinistros de invalidez e projeta economia de R$ 570...",
-      "source": "SEGS Portal Nacional",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM2NTQkRJTmZIR0NCeFc1OTMySmVoOTVpZGQtN3VDUDFGdGgtRjVxXzZGbjFueXVYdjJERG9SUTZ0ZkVEeF95WTg4dWVjSVlTejBXV1I5TVpjTHFjREVTMEZHa0NPeXRXWUFhMExDbU5PcGUyYnl2VnowcDRJOEpUYjFBcnJzb2FGbzd3NFRzSUg1eEtvcUtuR29ieU1yZ0x2SjFWaElLbFJmVXRlLWNILTAtdXpLd1IzM1FORTNEX0QtbDI3czVzWjJrU000aGExOHdPOTlHcWZMelNxRTdF0gHkAUFVX3lxTE5kdkZWYXRkaWxIQnhITGx3SF9KNWE4bDhpUnJsa21BOUs3R0lVeVRjTGRQb2RQUk81TS1KeTZScENrbEVOOWswZDJOYkZlazFqS0RPZVl1ZVZlLW5KNFVvYWdqTDJJYWRUcFFyUzRQVkF4clQ0cHBtY2NFYk9sQXJLQmJ2NnZQeWJ5RjRsejM5UElHcWF4Nm5jMW9LODhHUnh3NzZaeVlvVk1CT1JUclplb2FSWW5qRWRkVVkxajZ2QXVJQ1RQaEFQZW9CQlg0VFR5ZkNFSVpHLU1MYldTaE9aOWNMNw?oc=5",
-      "published_at": "2026-12-02T20:00:38-03:00",
-      "pillar": "dados-ia",
-      "impact_level": "alto",
-      "summary": "A Tokio Marine desenvolveu um agente de inteligência artificial para análise de sinistros de invalidez, projetando ganhos relevantes de eficiência e economia operacional.",
-      "highlight_reason": "Caso concreto de agente de IA aplicado diretamente à análise técnica de sinistros em grande seguradora brasileira."
     }
   ],
   "top_year": [

@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-31T14:49:49-03:00",
+  "updated_at": "2027-01-01T15:04:54-03:00",
   "editions": [
+    {
+      "edition_date": "2027-01-01",
+      "edition_number": 10,
+      "headline": "Sompo conclui compra da Fator e Octaviani deixa a Susep na virada regulatória para 2027",
+      "file": "data/editions/2027-01-01.json"
+    },
     {
       "edition_date": "2026-12-31",
       "edition_number": 9,
